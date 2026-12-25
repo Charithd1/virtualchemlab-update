@@ -1,0 +1,67 @@
+{
+  "benchmark_id": "B1D",
+  "capability_id": "vlab.quantum.single_point_ab_initio",
+  "evidence_sha256": "ff7a25bc938800069cd59e12c896ca0f0881556725caaa234926f5d1dfd89ef0",
+  "executed_at": "2026-12-18T19:32:32.349913+00:00",
+  "kernel_lock_sha256": "e1bdfa3fd5e59f7c7996beab3b7db25fb787edf8122f6b4837a0a72c18ed4ae9",
+  "method_key": "b3lyp/def2-svp",
+  "metrics": {
+    "cases": [
+      {
+        "abs_error_eh": 2.4674034193594707e-07,
+        "computed_energy_eh": -76.3563141,
+        "molecule": "water",
+        "psi4_default_grid_energy_eh": -76.3563145559437,
+        "reference_energy_eh": -76.35631434674035,
+        "status": "PASS",
+        "tolerance_eh": 0.0001
+      },
+      {
+        "abs_error_eh": 2.6130072612318145e-06,
+        "computed_energy_eh": -40.48698099,
+        "molecule": "methane",
+        "psi4_default_grid_energy_eh": -40.48698097137741,
+        "reference_energy_eh": -40.48697837699274,
+        "status": "PASS",
+        "tolerance_eh": 0.0001
+      },
+      {
+        "abs_error_eh": 5.680102077576521e-08,
+        "computed_energy_eh": -56.50849454,
+        "molecule": "ammonia",
+        "psi4_default_grid_energy_eh": -56.50849458767142,
+        "reference_energy_eh": -56.50849459680102,
+        "status": "PASS",
+        "tolerance_eh": 0.0001
+      }
+    ],
+    "engine_versions": {
+      "platform": "Windows-11-10.0.26300-SP0",
+      "pyscf_engine_that_ran": "2.14.0",
+      "pyscf_in_this_interpreter": null,
+      "python": "3.13.15"
+    },
+    "grids": {
+      "psi4_default_grid_energy_recorded": true,
+      "psi4_reference": "99 radial (Treutler) x 590 Lebedev, Psi4 1.11 default nuclear scheme",
+      "pyscf_product": "PySCF 2.14.0 default dft.Grids level 3 (Treutler-Ahlrichs radial, Becke partition, NWChem pruning)"
+    }
+  },
+  "qualification_status": "QUALIFIED",
+  "reason": "all 3 cases within 0.0001 Eh of Psi4 B3LYP/def2-SVP",
+  "reference": {
+    "citation": "Psi4 1.11 (conda-forge build; qcengine 0.52.0, qcelemental 0.51.4) run by scripts/reference/psi4_reference_values.py in the owner-approved A2/A2b Psi4 environment on 2026-12-14; raw output tests/scientific/reference_data/vlab2/psi4_reference_values_2026-12-14.json. Psi4: D. G. A. Smith et al., J. Chem. Phys. 152, 184108 (2020)",
+    "doi_or_url": "https://doi.org/10.1063/5.0006002",
+    "file": "tests/scientific/reference_data/vlab2/b1d_b3lyp_def2svp.json",
+    "licence": "Psi4 LGPL-3.0 (program); values computed by VLab qualification",
+    "retrieved_at": "2026-12-14T11:39:00Z"
+  },
+  "source_head": "25bcc2028d45095d3cfad7ac598ed054c7b9569e",
+  "source_tree_clean": true,
+  "status": "PASS",
+  "tolerance": {
+    "basis": "Spec 16 \u00a74 B1d: grids are not matched exactly (PySCF level-3 default grid vs Psi4 99/590), so <= 1e-4 Eh applies",
+    "max_abs_error_eh": 0.0001
+  },
+  "version": "1.0.0"
+}

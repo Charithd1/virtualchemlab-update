@@ -1,0 +1,682 @@
+{
+  "objective": "Make 120 mL of 20 mM acetate buffer at pH 4.8",
+  "http": 200,
+  "body": {
+    "workflow_id": "wf_ed1fd1b718cd103c",
+    "objective": "Make 120 mL of 20 mM acetate buffer at pH 4.8",
+    "title": "Make 120 mL of pH 4.8 acetate buffer",
+    "family": "buffer",
+    "support": "PARTIAL",
+    "summary": "A buffer is a mixture of a weak acid and its partner base. One soaks up added base and the other soaks up added acid, so the pH stays nearly still. The proportions decide which pH it holds.",
+    "questions": [],
+    "gaps": [
+      {
+        "what": "Checking that everything dissolves",
+        "why": "VLab has no cited solubility for these buffer salts together, so it assumes that they dissolve completely."
+      }
+    ],
+    "alternatives": [],
+    "materials": [
+      {
+        "name": "acetic acid",
+        "formula": "C2H4O2",
+        "smiles": "CC(=O)O",
+        "cas": "64-19-7",
+        "phase": "liquid",
+        "role": "buffer component",
+        "amount": {
+          "value": 0.064678,
+          "unit": "g"
+        },
+        "how_calculated": "The mix of components that gives pH 4.8 at 0.02 mol/L in 120 mL, solved from the acidity constants.",
+        "sources": [
+          "ionisation constant of water: Bandura & Lvov, J. Phys. Chem. Ref. Data 35, 15 (2006) (IAPWS) via thermo.electrochem.Kweq_IAPWS",
+          "Davies equation, log g = -A z^2 (sqrt(I)/(1 + sqrt(I)) - 0.3 I): IUPAC Compendium of Analytical Nomenclature, ch. 3, eq. 3.10 (described there as successful up to 0.15 mol/kg); A(T) from the IAPWS dielectric constant and density of water",
+          "R. N. Goldberg, N. Kishore, R. M. Lennen, 'Thermodynamic Quantities for the Ionization Reactions of Buffers', J. Phys. Chem. Ref. Data 31, 231 (2002), doi:10.1063/1.1416902",
+          "M. Laliberte, J. Chem. Eng. Data 54, 1725 (2009), doi:10.1021/je8008123, coefficients and validity windows as distributed with thermo.electrochem"
+        ],
+        "hazard_status": "CAUTION",
+        "hazard_statements": [
+          {
+            "code": "H226",
+            "text": "Flammable liquid and vapor"
+          },
+          {
+            "code": "H303",
+            "text": "May be harmful if swallowed"
+          },
+          {
+            "code": "H312+H332",
+            "text": "Harmful in contact with skin; Harmful if inhaled"
+          },
+          {
+            "code": "H314",
+            "text": "Causes severe skin burns and eye damage"
+          },
+          {
+            "code": "H335",
+            "text": "May cause respiratory irritation"
+          },
+          {
+            "code": "H372",
+            "text": "Causes damage to organs through prolonged or repeated exposure"
+          },
+          {
+            "code": "H402",
+            "text": "Harmful to aquatic life"
+          }
+        ]
+      },
+      {
+        "name": "sodium acetate",
+        "formula": "NaC2H3O2",
+        "smiles": "CC(=O)[O-].[Na+]",
+        "cas": "127-09-3",
+        "phase": "solid",
+        "role": "buffer component",
+        "amount": {
+          "value": 0.108528,
+          "unit": "g"
+        },
+        "how_calculated": "The mix of components that gives pH 4.8 at 0.02 mol/L in 120 mL, solved from the acidity constants.",
+        "sources": [
+          "ionisation constant of water: Bandura & Lvov, J. Phys. Chem. Ref. Data 35, 15 (2006) (IAPWS) via thermo.electrochem.Kweq_IAPWS",
+          "Davies equation, log g = -A z^2 (sqrt(I)/(1 + sqrt(I)) - 0.3 I): IUPAC Compendium of Analytical Nomenclature, ch. 3, eq. 3.10 (described there as successful up to 0.15 mol/kg); A(T) from the IAPWS dielectric constant and density of water",
+          "R. N. Goldberg, N. Kishore, R. M. Lennen, 'Thermodynamic Quantities for the Ionization Reactions of Buffers', J. Phys. Chem. Ref. Data 31, 231 (2002), doi:10.1063/1.1416902",
+          "M. Laliberte, J. Chem. Eng. Data 54, 1725 (2009), doi:10.1021/je8008123, coefficients and validity windows as distributed with thermo.electrochem"
+        ],
+        "hazard_status": "NO_HAZARD_STATEMENTS_FOUND",
+        "hazard_statements": []
+      },
+      {
+        "name": "water",
+        "formula": "H2O",
+        "smiles": "O",
+        "cas": "7732-18-5",
+        "phase": "liquid",
+        "role": "solvent",
+        "amount": {
+          "value": 119.539,
+          "unit": "g"
+        },
+        "how_calculated": "Enough to reach the mark.",
+        "sources": [
+          "ionisation constant of water: Bandura & Lvov, J. Phys. Chem. Ref. Data 35, 15 (2006) (IAPWS) via thermo.electrochem.Kweq_IAPWS",
+          "Davies equation, log g = -A z^2 (sqrt(I)/(1 + sqrt(I)) - 0.3 I): IUPAC Compendium of Analytical Nomenclature, ch. 3, eq. 3.10 (described there as successful up to 0.15 mol/kg); A(T) from the IAPWS dielectric constant and density of water",
+          "R. N. Goldberg, N. Kishore, R. M. Lennen, 'Thermodynamic Quantities for the Ionization Reactions of Buffers', J. Phys. Chem. Ref. Data 31, 231 (2002), doi:10.1063/1.1416902",
+          "M. Laliberte, J. Chem. Eng. Data 54, 1725 (2009), doi:10.1021/je8008123, coefficients and validity windows as distributed with thermo.electrochem"
+        ],
+        "hazard_status": "NO_HAZARD_STATEMENTS_FOUND",
+        "hazard_statements": []
+      }
+    ],
+    "equipment": [
+      {
+        "equipment_id": "balance",
+        "kind": "balance",
+        "label": "Balance",
+        "purpose": "Weighs each substance"
+      },
+      {
+        "equipment_id": "volumetric_flask",
+        "kind": "volumetric_flask",
+        "label": "Volumetric flask",
+        "purpose": "Holds an exact volume when filled to its mark"
+      },
+      {
+        "equipment_id": "ph_meter",
+        "kind": "ph_meter",
+        "label": "pH meter",
+        "purpose": "Reads how acidic a solution is"
+      }
+    ],
+    "vessels": [
+      {
+        "vessel_id": "flask",
+        "label": "120 mL volumetric flask",
+        "kind": "volumetric_flask",
+        "capacity_ml": 134.4
+      }
+    ],
+    "steps": [
+      {
+        "step_id": "s1_charge",
+        "order": 1,
+        "operation": "charge",
+        "title": "Measure 0.06468 g of acetic acid",
+        "why": "The ratio between the components sets the pH.",
+        "instructions": [
+          "Put the empty 120 mL volumetric flask on the balance and set it to zero.",
+          "Add acetic acid until the display reads 0.06468 g."
+        ],
+        "parameters": [
+          {
+            "key": "mass_g",
+            "label": "Mass of acetic acid",
+            "value": 0.064678,
+            "unit": "g",
+            "min": 0.0129356,
+            "max": 0.129356,
+            "step": 0.0001,
+            "editable": true,
+            "help": "Changing this changes everything that follows, and the later steps will show it."
+          }
+        ],
+        "equipment_id": "balance",
+        "vessel_id": "flask",
+        "target_vessel_id": null,
+        "expected": [
+          {
+            "key": "mass_added_g",
+            "label": "Acetic acid added",
+            "value": 0.064678,
+            "unit": "g"
+          },
+          {
+            "key": "moles_added",
+            "label": "Amount added",
+            "value": 0.00107703,
+            "unit": "mol"
+          },
+          {
+            "key": "vessel_mass_g",
+            "label": "Contents now",
+            "value": 0.064678,
+            "unit": "g"
+          }
+        ],
+        "watch_for": "The number on the balance.",
+        "done_when": "The balance reads the amount you want (0.06468 g is planned).",
+        "hybrid_actor": "you",
+        "status": "READY",
+        "blockers": [],
+        "evidence": {
+          "evidence_class": "CITED_REFERENCE",
+          "model": "Mass and amount bookkeeping (n = m / M)",
+          "sources": [
+            "Molar mass from standard atomic weights (RDKit)"
+          ],
+          "assumptions": [],
+          "limits": [
+            "Weighing error is not simulated."
+          ],
+          "uncertainty": {
+            "model": "Mass and amount bookkeeping (n = m / M)",
+            "applicability": {
+              "status": "INSIDE_CITED_DOMAIN",
+              "reasons": [],
+              "cited_sources": [
+                "Molar mass from standard atomic weights (RDKit)"
+              ],
+              "declared_domain": null
+            },
+            "uncertainty": null,
+            "uncertainty_status": "NONE_CITED",
+            "statement": "VLab worked this out with Mass and amount bookkeeping (n = m / M). Every component is inside the range the cited sources describe. This is a model result; no uncertainty is cited for it.",
+            "value": null
+          }
+        }
+      },
+      {
+        "step_id": "s2_charge",
+        "order": 2,
+        "operation": "charge",
+        "title": "Weigh 0.1085 g of sodium acetate",
+        "why": "The ratio between the components sets the pH.",
+        "instructions": [
+          "Set the balance to zero with the vessel on it.",
+          "Add sodium acetate until the display reads 0.1085 g."
+        ],
+        "parameters": [
+          {
+            "key": "mass_g",
+            "label": "Mass of sodium acetate",
+            "value": 0.108528,
+            "unit": "g",
+            "min": 0.0217056,
+            "max": 0.217056,
+            "step": 0.001,
+            "editable": true,
+            "help": "Changing this changes everything that follows, and the later steps will show it."
+          }
+        ],
+        "equipment_id": "balance",
+        "vessel_id": "flask",
+        "target_vessel_id": null,
+        "expected": [
+          {
+            "key": "mass_added_g",
+            "label": "Sodium acetate added",
+            "value": 0.108528,
+            "unit": "g"
+          },
+          {
+            "key": "moles_added",
+            "label": "Amount added",
+            "value": 0.00132296,
+            "unit": "mol"
+          },
+          {
+            "key": "vessel_mass_g",
+            "label": "Contents now",
+            "value": 0.173206,
+            "unit": "g"
+          }
+        ],
+        "watch_for": "The number on the balance.",
+        "done_when": "The balance reads the amount you want (0.1085 g is planned).",
+        "hybrid_actor": "you",
+        "status": "READY",
+        "blockers": [],
+        "evidence": {
+          "evidence_class": "CITED_REFERENCE",
+          "model": "Mass and amount bookkeeping (n = m / M)",
+          "sources": [
+            "Molar mass from standard atomic weights (RDKit)"
+          ],
+          "assumptions": [],
+          "limits": [
+            "Weighing error is not simulated."
+          ],
+          "uncertainty": {
+            "model": "Mass and amount bookkeeping (n = m / M)",
+            "applicability": {
+              "status": "INSIDE_CITED_DOMAIN",
+              "reasons": [],
+              "cited_sources": [
+                "Molar mass from standard atomic weights (RDKit)"
+              ],
+              "declared_domain": null
+            },
+            "uncertainty": null,
+            "uncertainty_status": "NONE_CITED",
+            "statement": "VLab worked this out with Mass and amount bookkeeping (n = m / M). Every component is inside the range the cited sources describe. This is a model result; no uncertainty is cited for it.",
+            "value": null
+          }
+        }
+      },
+      {
+        "step_id": "s3_charge",
+        "order": 3,
+        "operation": "charge",
+        "title": "Measure 83.68 g of water",
+        "why": "Dissolve in part of the water first.",
+        "instructions": [
+          "Set the balance to zero with the vessel on it.",
+          "Add water until the display reads 83.68 g.",
+          "Stay well below the mark."
+        ],
+        "parameters": [
+          {
+            "key": "mass_g",
+            "label": "Mass of water",
+            "value": 83.6772,
+            "unit": "g",
+            "min": 16.7354,
+            "max": 167.354,
+            "step": 0.1,
+            "editable": true,
+            "help": "Changing this changes everything that follows, and the later steps will show it."
+          }
+        ],
+        "equipment_id": "volumetric_flask",
+        "vessel_id": "flask",
+        "target_vessel_id": null,
+        "expected": [
+          {
+            "key": "mass_added_g",
+            "label": "Water added",
+            "value": 83.6772,
+            "unit": "g"
+          },
+          {
+            "key": "moles_added",
+            "label": "Amount added",
+            "value": 4.64486,
+            "unit": "mol"
+          },
+          {
+            "key": "vessel_mass_g",
+            "label": "Contents now",
+            "value": 83.8504,
+            "unit": "g"
+          }
+        ],
+        "watch_for": "The number on the balance.",
+        "done_when": "The balance reads the amount you want (83.68 g is planned).",
+        "hybrid_actor": "vlab",
+        "status": "READY",
+        "blockers": [],
+        "evidence": {
+          "evidence_class": "CITED_REFERENCE",
+          "model": "Mass and amount bookkeeping (n = m / M)",
+          "sources": [
+            "Molar mass from standard atomic weights (RDKit)"
+          ],
+          "assumptions": [],
+          "limits": [
+            "Weighing error is not simulated."
+          ],
+          "uncertainty": {
+            "model": "Mass and amount bookkeeping (n = m / M)",
+            "applicability": {
+              "status": "INSIDE_CITED_DOMAIN",
+              "reasons": [],
+              "cited_sources": [
+                "Molar mass from standard atomic weights (RDKit)"
+              ],
+              "declared_domain": null
+            },
+            "uncertainty": null,
+            "uncertainty_status": "NONE_CITED",
+            "statement": "VLab worked this out with Mass and amount bookkeeping (n = m / M). Every component is inside the range the cited sources describe. This is a model result; no uncertainty is cited for it.",
+            "value": null
+          }
+        }
+      },
+      {
+        "step_id": "s4_set_temperature",
+        "order": 4,
+        "operation": "set_temperature",
+        "title": "Swirl until clear",
+        "why": "All of it must be dissolved before the volume is set.",
+        "instructions": [
+          "Swirl the flask until no solid is left."
+        ],
+        "parameters": [],
+        "equipment_id": "volumetric_flask",
+        "vessel_id": "flask",
+        "target_vessel_id": null,
+        "expected": [
+          {
+            "key": "temperature_c",
+            "label": "Temperature",
+            "value": 25.0,
+            "unit": "\u00b0C"
+          }
+        ],
+        "watch_for": "Solid disappearing.",
+        "done_when": "The liquid is clear.",
+        "hybrid_actor": "vlab",
+        "status": "READY",
+        "blockers": [],
+        "evidence": {
+          "evidence_class": "APPROXIMATION_MODEL",
+          "model": "Heat balance and equilibrium solubility",
+          "sources": [],
+          "assumptions": [
+            "Complete dissolution of acetic acid, sodium acetate is assumed; no cited solubility was available to check it."
+          ],
+          "limits": [
+            "Heating and stirring time are not simulated: the result is the state once nothing changes any more."
+          ],
+          "uncertainty": {
+            "model": "Heat balance and equilibrium solubility",
+            "applicability": {
+              "status": "NOT_ESTABLISHED",
+              "reasons": [
+                "Complete dissolution of acetic acid, sodium acetate is assumed; no cited solubility was available to check it."
+              ],
+              "cited_sources": [],
+              "declared_domain": null
+            },
+            "uncertainty": null,
+            "uncertainty_status": "NONE_CITED",
+            "statement": "VLab worked this out with Heat balance and equilibrium solubility. How far this can be trusted is not established here: complete dissolution of acetic acid, sodium acetate is assumed; no cited solubility was available to check it.. This is a model result; no uncertainty is cited for it.",
+            "value": null
+          }
+        }
+      },
+      {
+        "step_id": "s5_make_up",
+        "order": 5,
+        "operation": "make_up",
+        "title": "Fill to the mark",
+        "why": "This sets the concentration.",
+        "instructions": [
+          "Add water to the mark.",
+          "Mix well."
+        ],
+        "parameters": [
+          {
+            "key": "water_g",
+            "label": "Water to add",
+            "value": 35.8616,
+            "unit": "g",
+            "min": 0.1,
+            "max": 46.6201,
+            "step": 0.1,
+            "editable": true,
+            "help": ""
+          }
+        ],
+        "equipment_id": "volumetric_flask",
+        "vessel_id": "flask",
+        "target_vessel_id": null,
+        "expected": [
+          {
+            "key": "volume_ml",
+            "label": "Volume",
+            "value": 120.0,
+            "unit": "mL"
+          }
+        ],
+        "watch_for": "The liquid surface meeting the line.",
+        "done_when": "The bottom of the curve sits on the line.",
+        "hybrid_actor": "vlab",
+        "status": "READY",
+        "blockers": [],
+        "evidence": {
+          "evidence_class": "APPROXIMATION_MODEL",
+          "model": "Solution density and amount of substance",
+          "sources": [
+            "Solution density: Lalibert\u00e9 correlation / IAPWS-95 water"
+          ],
+          "assumptions": [],
+          "limits": [],
+          "uncertainty": {
+            "model": "Solution density and amount of substance",
+            "applicability": {
+              "status": "INSIDE_CITED_DOMAIN",
+              "reasons": [],
+              "cited_sources": [
+                "Solution density: Lalibert\u00e9 correlation / IAPWS-95 water"
+              ],
+              "declared_domain": null
+            },
+            "uncertainty": null,
+            "uncertainty_status": "NONE_CITED",
+            "statement": "VLab worked this out with Solution density and amount of substance. Every component is inside the range the cited sources describe. This is a model result; no uncertainty is cited for it.",
+            "value": null
+          }
+        }
+      },
+      {
+        "step_id": "s6_measure_ph",
+        "order": 6,
+        "operation": "measure_ph",
+        "title": "Check the pH",
+        "why": "This shows whether the proportions were right.",
+        "instructions": [
+          "Rinse the probe and put it in the flask.",
+          "Wait for a steady reading."
+        ],
+        "parameters": [],
+        "equipment_id": "ph_meter",
+        "vessel_id": "flask",
+        "target_vessel_id": null,
+        "expected": [
+          {
+            "key": "ph",
+            "label": "pH",
+            "value": 4.8,
+            "unit": ""
+          }
+        ],
+        "watch_for": "The pH display.",
+        "done_when": "The reading is steady.",
+        "hybrid_actor": "you",
+        "status": "READY",
+        "blockers": [],
+        "evidence": {
+          "evidence_class": "APPROXIMATION_MODEL",
+          "model": "aqueous acid-base equilibrium: charge balance on the molality scale with Davies activity coefficients",
+          "sources": [
+            "ionisation constant of water: Bandura & Lvov, J. Phys. Chem. Ref. Data 35, 15 (2006) (IAPWS) via thermo.electrochem.Kweq_IAPWS",
+            "Davies equation, log g = -A z^2 (sqrt(I)/(1 + sqrt(I)) - 0.3 I): IUPAC Compendium of Analytical Nomenclature, ch. 3, eq. 3.10 (described there as successful up to 0.15 mol/kg); A(T) from the IAPWS dielectric constant and density of water",
+            "R. N. Goldberg, N. Kishore, R. M. Lennen, 'Thermodynamic Quantities for the Ionization Reactions of Buffers', J. Phys. Chem. Ref. Data 31, 231 (2002), doi:10.1063/1.1416902",
+            "M. Laliberte, J. Chem. Eng. Data 54, 1725 (2009), doi:10.1021/je8008123, coefficients and validity windows as distributed with thermo.electrochem"
+          ],
+          "assumptions": [
+            "all acid-base reactions are at equilibrium",
+            "activity coefficient 1 for uncharged species; activity of water 1",
+            "no carbon dioxide is absorbed from the air"
+          ],
+          "limits": [
+            "pH is -log10 of the hydrogen-ion activity (molality scale); a glass electrode adds its own calibration error",
+            "ion pairs and complexes are not included"
+          ],
+          "uncertainty": {
+            "model": "aqueous acid-base equilibrium: charge balance on the molality scale with Davies activity coefficients",
+            "applicability": {
+              "status": "INSIDE_CITED_DOMAIN",
+              "reasons": [],
+              "cited_sources": [
+                "ionisation constant of water: Bandura & Lvov, J. Phys. Chem. Ref. Data 35, 15 (2006) (IAPWS) via thermo.electrochem.Kweq_IAPWS",
+                "Davies equation, log g = -A z^2 (sqrt(I)/(1 + sqrt(I)) - 0.3 I): IUPAC Compendium of Analytical Nomenclature, ch. 3, eq. 3.10 (described there as successful up to 0.15 mol/kg); A(T) from the IAPWS dielectric constant and density of water",
+                "R. N. Goldberg, N. Kishore, R. M. Lennen, 'Thermodynamic Quantities for the Ionization Reactions of Buffers', J. Phys. Chem. Ref. Data 31, 231 (2002), doi:10.1063/1.1416902",
+                "M. Laliberte, J. Chem. Eng. Data 54, 1725 (2009), doi:10.1021/je8008123, coefficients and validity windows as distributed with thermo.electrochem"
+              ],
+              "declared_domain": null
+            },
+            "uncertainty": null,
+            "uncertainty_status": "NONE_CITED",
+            "statement": "VLab worked this out with aqueous acid-base equilibrium: charge balance on the molality scale with Davies activity coefficients. Every component is inside the range the cited sources describe. This is a model result; no uncertainty is cited for it.",
+            "value": null
+          }
+        }
+      }
+    ],
+    "reading_notes": [],
+    "hazards": {
+      "overall": "CAUTION",
+      "materials": [
+        {
+          "name": "acetic acid",
+          "status": "CAUTION",
+          "signal_word": "Danger",
+          "statements": [
+            {
+              "code": "H226",
+              "text": "Flammable liquid and vapor",
+              "hazard_class": "Flammable liquids"
+            },
+            {
+              "code": "H303",
+              "text": "May be harmful if swallowed",
+              "hazard_class": "Acute toxicity, oral"
+            },
+            {
+              "code": "H312+H332",
+              "text": "Harmful in contact with skin; Harmful if inhaled",
+              "hazard_class": "Acute toxicity, dermal; Acute toxicity, inhalation"
+            },
+            {
+              "code": "H314",
+              "text": "Causes severe skin burns and eye damage",
+              "hazard_class": "Skin corrosion"
+            },
+            {
+              "code": "H335",
+              "text": "May cause respiratory irritation",
+              "hazard_class": "Specific target organ toxicity, single exposure (respiratory irritation)"
+            },
+            {
+              "code": "H372",
+              "text": "Causes damage to organs through prolonged or repeated exposure",
+              "hazard_class": "Specific target organ toxicity, repeated exposure"
+            },
+            {
+              "code": "H402",
+              "text": "Harmful to aquatic life",
+              "hazard_class": "Hazardous to the aquatic environment, acute"
+            }
+          ],
+          "handling": [
+            "Corrosive: chemical splash goggles, suitable gloves and a lab coat; emergency eyewash at hand.",
+            "Toxic or harmful: never taste or smell; no food or drink nearby; wash hands afterwards.",
+            "Vapour or dust is harmful: work in a fume hood.",
+            "Can damage organs: keep exposure as low as possible.",
+            "Flammable: no open flame, sparks or hot surfaces; ventilate.",
+            "Harmful to the environment: collect as chemical waste, not down the drain.",
+            "Read the supplier's safety data sheet first."
+          ],
+          "source": {
+            "title": "ICSC 0363 - Acetic acid (ILO/WHO International Chemical Safety Card, May 2010)",
+            "url": "https://chemicalsafety.ilo.org/dyn/icsc/showcard.display?p_card_id=0363&p_version=2&p_lang=en",
+            "retrieved_utc": "2026-12-22"
+          },
+          "additional_sources": [],
+          "identified_as": "acetic acid",
+          "identified_by": [
+            "CAS number",
+            "name",
+            "structure"
+          ],
+          "notes": [],
+          "other_classifications": []
+        },
+        {
+          "name": "sodium acetate",
+          "status": "NO_HAZARD_STATEMENTS_FOUND",
+          "signal_word": null,
+          "statements": [],
+          "handling": [],
+          "source": {
+            "title": "PubChem CID 517045 GHS Classification: ECHA C&L Inventory notifications - Sodium acetate (EC: 204-823-8), 1383 reports",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/517045/JSON?heading=GHS+Classification",
+            "retrieved_utc": "2026-12-22"
+          },
+          "additional_sources": [],
+          "identified_as": "sodium acetate",
+          "identified_by": [
+            "CAS number",
+            "name",
+            "structure"
+          ],
+          "notes": [],
+          "other_classifications": []
+        },
+        {
+          "name": "water",
+          "status": "NO_HAZARD_STATEMENTS_FOUND",
+          "signal_word": null,
+          "statements": [],
+          "handling": [],
+          "source": {
+            "title": "Airgas safety data sheet 001130 - Water (revision 2021-10-11): not classified",
+            "url": "https://www.airgas.com/msds/001130.pdf",
+            "retrieved_utc": "2026-12-22"
+          },
+          "additional_sources": [],
+          "identified_as": "water",
+          "identified_by": [
+            "CAS number",
+            "name",
+            "structure"
+          ],
+          "notes": [],
+          "other_classifications": []
+        }
+      ],
+      "incompatibilities": [],
+      "scope_note": "Hazard screen scope: published GHS hazard statements (physical, health, environmental), the chemical-weapons firewall, listing as a restricted explosives precursor (EU 2019/1148 Annex I) and a fixed set of reactive-group incompatibilities. It does not assess exposure, dose, scale, decomposition products, pressure, equipment, mixtures or reaction products, and it is not a risk assessment. An empty result means only that no hazard statement was found in the cited record. Concentration is not used to lower a hazard unless a cited limit is shown. This is for virtual procedures: consult the supplier's safety data sheet before handling anything physically.",
+      "withhold_guidance": false,
+      "reasons": []
+    },
+    "report": null,
+    "disclosures": [],
+    "notice": "This is a virtual procedure. It teaches how the experiment works and what the models predict. It has not been reviewed as a procedure for a physical laboratory.",
+    "scale_g": null
+  }
+}

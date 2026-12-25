@@ -1,0 +1,149 @@
+{
+  "objective": "Make 25 g of calcium alginate hydrogel beads from sodium alginate and calcium chloride",
+  "http": 200,
+  "body": {
+    "blueprint_id": "compiled_d92237948317",
+    "guided_procedure": {
+      "procedure_id": "proc_aa634179b25f",
+      "version": 1,
+      "title": "Compiled Lab: Make 25 g of calcium alginate hydrogel beads from sodium alginat",
+      "objective": "Make 25 g of calcium alginate hydrogel beads from sodium alginate and calcium chloride",
+      "feasibility": "clarification_needed",
+      "beginner_overview": "This objective ('Make 25 g of calcium alginate hydrogel beads from sodium alginate and calcium chloride') currently has feasibility 'clarification_needed'. To preserve scientific honesty, VLab has disabled execution and did not fabricate materials, operating conditions, or simulation steps.",
+      "epistemic_summary": {
+        "VALIDATED_REFERENCE": "Established chemical identity, molecular formula, or physical constant resolved from RDKit or curated reference tables.",
+        "COMPUTATIONAL_ESTIMATE": "Quantity, spectrum, thermodynamic flash, hydraulic sizing, or reactor trajectory computed by a numerical model or screening correlation; subject to model assumptions and qualification scope.",
+        "VIRTUAL_INSTRUCTION": "Interactive step telling you how to operate the 3D Virtual Lab controls (charging vessels, stepping solvers, transferring virtual samples, logging notes).",
+        "UNAVAILABLE": "Information, capability, or physical process not supported by the current host simulation engines or missing required user specification."
+      },
+      "safety_and_hazards": [
+        "VIRTUAL SIMULATION ONLY \u2014 NOT A VALIDATED WET-LAB SOP. This guided procedure is generated strictly for interactive computational exploration inside the VLab virtual laboratory. It must NEVER be used as physical laboratory instructions, especially by beginners. Any real-world chemical or engineering work requires qualified supervision, institutional EHS review, primary peer-reviewed literature, and official GHS Safety Data Sheets (SDS).",
+        "Physical workup, crystallization, and filtration are NOT physics-simulated on the host runtime (marked PLANNED_ONLY) and must not be executed as physical instructions.",
+        "Execution is disabled because plan feasibility is 'clarification_needed'. No physical or virtual execution steps have been fabricated."
+      ],
+      "virtual_only_notice": "VIRTUAL SIMULATION ONLY \u2014 NOT A VALIDATED WET-LAB SOP. This guided procedure is generated strictly for interactive computational exploration inside the VLab virtual laboratory. It must NEVER be used as physical laboratory instructions, especially by beginners. Any real-world chemical or engineering work requires qualified supervision, institutional EHS review, primary peer-reviewed literature, and official GHS Safety Data Sheets (SDS).",
+      "materials": [
+        {
+          "name": "calcium",
+          "formula": "Ca",
+          "role": "target_species",
+          "target_mass_g": null,
+          "moles": null,
+          "mw_g_mol": 40.078,
+          "smiles": "[Ca]",
+          "hazard_note": "Virtual target species material (calcium). Consult official GHS SDS and institutional safety guidelines before any physical handling.",
+          "provenance": "VALIDATED_REFERENCE"
+        },
+        {
+          "name": "hydrogen",
+          "formula": "H2",
+          "role": "target_species",
+          "target_mass_g": null,
+          "moles": null,
+          "mw_g_mol": 2.016,
+          "smiles": "[HH]",
+          "hazard_note": "Virtual target species material (hydrogen). Consult official GHS SDS and institutional safety guidelines before any physical handling.",
+          "provenance": "VALIDATED_REFERENCE"
+        },
+        {
+          "name": "sodium",
+          "formula": "Na",
+          "role": "target_species",
+          "target_mass_g": null,
+          "moles": null,
+          "mw_g_mol": 22.99,
+          "smiles": "[Na]",
+          "hazard_note": "Virtual target species material (sodium). Consult official GHS SDS and institutional safety guidelines before any physical handling.",
+          "provenance": "VALIDATED_REFERENCE"
+        },
+        {
+          "name": "calcium chloride",
+          "formula": "CaCl2",
+          "role": "target_species",
+          "target_mass_g": null,
+          "moles": null,
+          "mw_g_mol": 110.984,
+          "smiles": "[Ca+2].[Cl-].[Cl-]",
+          "hazard_note": "Virtual target species material (calcium chloride). Consult official GHS SDS and institutional safety guidelines before any physical handling.",
+          "provenance": "VALIDATED_REFERENCE"
+        }
+      ],
+      "apparatus": [],
+      "steps": [
+        {
+          "step_id": "proc_step_1_clarification_needed",
+          "step_number": 1,
+          "title": "Clarify Objective Parameters Before Execution",
+          "phase": "clarification",
+          "target_equipment_kind": "overview",
+          "camera_preset": "overview",
+          "inspector_tab": "reagents",
+          "purpose": "Resolve ambiguous chemical species, mixture composition, or operating conditions so the compiler can ground the workflow without guessing.",
+          "interaction_controls": [
+            "Review clarification questions in the Guided Procedure panel",
+            "Edit the objective prompt with explicit chemical names and conditions",
+            "Re-compile the virtual laboratory blueprint"
+          ],
+          "required_inputs": [
+            {
+              "label": "Clarification Question 1",
+              "value": "The requested product 'calcium alginate hydrogel beads' is not a single registered substance: the closest identity, calcium (Ca), does not account for the whole name. Give the product as a chemical name, formula or SMILES, or state its composition (component names with mass or volume fractions) if it is a formulation or a mixture.",
+              "unit": null,
+              "provenance": "UNAVAILABLE"
+            },
+            {
+              "label": "Clarification Question 2",
+              "value": "Your objective is ambiguous. Please specify: (1) whether you want solution/mixture preparation, chemical synthesis, physical separation, or analytical characterization; (2) the exact chemical species (names or SMILES) and composition/scale (e.g., 125 g, 30 wt%); and (3) what property or analysis you want to measure.",
+              "unit": null,
+              "provenance": "UNAVAILABLE"
+            }
+          ],
+          "prerequisites": [],
+          "expected_observations": [
+            "Once missing species/conditions are supplied, the compiler will generate an executable virtual workflow."
+          ],
+          "completion_criteria_key": "clarification_required",
+          "completion_criteria_text": "Provide the requested clarifications and re-compile the objective.",
+          "executability": "BLOCKED",
+          "epistemic_label": "UNAVAILABLE",
+          "delegatable_in_hybrid": false,
+          "blocked_reason": "Execution is disabled until the objective is clarified. Missing details: (1) The requested product 'calcium alginate hydrogel beads' is not a single registered substance: the closest identity, calcium (Ca), does not account for the whole name. Give the product as a chemical name, formula or SMILES, or state its composition (component names with mass or volume fractions) if it is a formulation or a mixture. (2) Your objective is ambiguous. Please specify: (1) whether you want solution/mixture preparation, chemical synthesis, physical separation, or analytical characterization; (2) the exact chemical species (names or SMILES) and composition/scale (e.g., 125 g, 30 wt%); and (3) what property or analysis you want to measure."
+        }
+      ],
+      "references": [
+        {
+          "title": "RDKit Cheminformatics & Curated Chemical Reference Table",
+          "source_type": "VALIDATED_REFERENCE",
+          "note": "Molecular formulas, exact molecular weights, and curated physical densities."
+        },
+        {
+          "title": "VLab Analytical Predictors (1H-NMR & ESI-TOF Mass Spec)",
+          "source_type": "COMPUTATIONAL_ESTIMATE",
+          "note": "In-silico proton shift/multiplet prediction and monoisotopic isotopic distribution from SMILES."
+        }
+      ],
+      "unsupported_gaps": [
+        {
+          "code": "CAPABILITY_GAP",
+          "domain": "objective_understanding",
+          "reason": "The requested product 'calcium alginate hydrogel beads' was not identified as a single registered substance (PRODUCT_DISCORDANT). VLab refuses to treat a starting material, solvent or partial name match as the product.",
+          "supported_alternatives": [
+            "Name the product as a chemical name, formula or SMILES (e.g. 'sodium acetate trihydrate', 'CuSO4.5H2O', 'CC(=O)Oc1ccccc1C(=O)O').",
+            "If it is a formulation, material or mixture, state its components with mass or volume fractions (e.g. '70 wt% ethanol, 29 wt% water, 1 wt% carbomer')."
+          ]
+        }
+      ],
+      "honesty_disclosures": [
+        "Applied conservative spelling correction: 'hydrogel' -> 'hydrogen' (fuzzy match; verify intended substance).",
+        "Objective did not specify a chemical identity or laboratory operation class; pausing for domain-neutral clarification rather than presupposing synthesis.",
+        "VLab refuses to treat calcium as the product of 'calcium alginate hydrogel beads': concordance violations [\"Resolved identity 'calcium' does not account for requested word(s) ['alginate', 'hydrogel']; the request names more than this single substance.\"]."
+      ],
+      "clarification_needed": true,
+      "clarification_questions": [
+        "The requested product 'calcium alginate hydrogel beads' is not a single registered substance: the closest identity, calcium (Ca), does not account for the whole name. Give the product as a chemical name, formula or SMILES, or state its composition (component names with mass or volume fractions) if it is a formulation or a mixture.",
+        "Your objective is ambiguous. Please specify: (1) whether you want solution/mixture preparation, chemical synthesis, physical separation, or analytical characterization; (2) the exact chemical species (names or SMILES) and composition/scale (e.g., 125 g, 30 wt%); and (3) what property or analysis you want to measure."
+      ]
+    },
+    "markdown": "# Compiled Lab: Make 25 g of calcium alginate hydrogel beads from sodium alginat\n\n- **Procedure ID:** `proc_aa634179b25f`\n- **Version:** `v1`\n- **Feasibility:** `clarification_needed`\n- **Objective:** Make 25 g of calcium alginate hydrogel beads from sodium alginate and calcium chloride\n\n> **VIRTUAL-SIMULATION-ONLY SAFETY NOTICE**\n> VIRTUAL SIMULATION ONLY \u2014 NOT A VALIDATED WET-LAB SOP. This guided procedure is generated strictly for interactive computational exploration inside the VLab virtual laboratory. It must NEVER be used as physical laboratory instructions, especially by beginners. Any real-world chemical or engineering work requires qualified supervision, institutional EHS review, primary peer-reviewed literature, and official GHS Safety Data Sheets (SDS).\n\n## Overview\n\nThis objective ('Make 25 g of calcium alginate hydrogel beads from sodium alginate and calcium chloride') currently has feasibility 'clarification_needed'. To preserve scientific honesty, VLab has disabled execution and did not fabricate materials, operating conditions, or simulation steps.\n\n## Epistemic Distinctions\n\n- **`VALIDATED_REFERENCE`**: Established chemical identity, molecular formula, or physical constant resolved from RDKit or curated reference tables.\n- **`COMPUTATIONAL_ESTIMATE`**: Quantity, spectrum, thermodynamic flash, hydraulic sizing, or reactor trajectory computed by a numerical model or screening correlation; subject to model assumptions and qualification scope.\n- **`VIRTUAL_INSTRUCTION`**: Interactive step telling you how to operate the 3D Virtual Lab controls (charging vessels, stepping solvers, transferring virtual samples, logging notes).\n- **`UNAVAILABLE`**: Information, capability, or physical process not supported by the current host simulation engines or missing required user specification.\n\n## Safety & Hazards\n\n- VIRTUAL SIMULATION ONLY \u2014 NOT A VALIDATED WET-LAB SOP. This guided procedure is generated strictly for interactive computational exploration inside the VLab virtual laboratory. It must NEVER be used as physical laboratory instructions, especially by beginners. Any real-world chemical or engineering work requires qualified supervision, institutional EHS review, primary peer-reviewed literature, and official GHS Safety Data Sheets (SDS).\n- Physical workup, crystallization, and filtration are NOT physics-simulated on the host runtime (marked PLANNED_ONLY) and must not be executed as physical instructions.\n- Execution is disabled because plan feasibility is 'clarification_needed'. No physical or virtual execution steps have been fabricated.\n\n## Materials & Reagents\n\n| Name | Formula | Role | Target Mass (g) | Moles | MW (g/mol) | Provenance | Hazard Note |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| calcium | `Ca` | target_species | N/A | N/A | 40.0780 | `VALIDATED_REFERENCE` | Virtual target species material (calcium). Consult official GHS SDS and institutional safety guidelines before any physical handling. |\n| hydrogen | `H2` | target_species | N/A | N/A | 2.0160 | `VALIDATED_REFERENCE` | Virtual target species material (hydrogen). Consult official GHS SDS and institutional safety guidelines before any physical handling. |\n| sodium | `Na` | target_species | N/A | N/A | 22.9900 | `VALIDATED_REFERENCE` | Virtual target species material (sodium). Consult official GHS SDS and institutional safety guidelines before any physical handling. |\n| calcium chloride | `CaCl2` | target_species | N/A | N/A | 110.9840 | `VALIDATED_REFERENCE` | Virtual target species material (calcium chloride). Consult official GHS SDS and institutional safety guidelines before any physical handling. |\n\n## Ordered Procedure Steps\n\n### Step 1: Clarify Objective Parameters Before Execution [`BLOCKED` | `UNAVAILABLE`]\n\n- **Phase:** `clarification` | **Equipment:** `overview` | **Delegatable in Hybrid:** `False`\n- **Purpose:** Resolve ambiguous chemical species, mixture composition, or operating conditions so the compiler can ground the workflow without guessing.\n- **Blocked / Limitation Reason:** Execution is disabled until the objective is clarified. Missing details: (1) The requested product 'calcium alginate hydrogel beads' is not a single registered substance: the closest identity, calcium (Ca), does not account for the whole name. Give the product as a chemical name, formula or SMILES, or state its composition (component names with mass or volume fractions) if it is a formulation or a mixture. (2) Your objective is ambiguous. Please specify: (1) whether you want solution/mixture preparation, chemical synthesis, physical separation, or analytical characterization; (2) the exact chemical species (names or SMILES) and composition/scale (e.g., 125 g, 30 wt%); and (3) what property or analysis you want to measure.\n- **Operating Conditions / Inputs:**\n  - Clarification Question 1: `The requested product 'calcium alginate hydrogel beads' is not a single registered substance: the closest identity, calcium (Ca), does not account for the whole name. Give the product as a chemical name, formula or SMILES, or state its composition (component names with mass or volume fractions) if it is a formulation or a mixture.` (`UNAVAILABLE`)\n  - Clarification Question 2: `Your objective is ambiguous. Please specify: (1) whether you want solution/mixture preparation, chemical synthesis, physical separation, or analytical characterization; (2) the exact chemical species (names or SMILES) and composition/scale (e.g., 125 g, 30 wt%); and (3) what property or analysis you want to measure.` (`UNAVAILABLE`)\n- **Controls:** Review clarification questions in the Guided Procedure panel; Edit the objective prompt with explicit chemical names and conditions; Re-compile the virtual laboratory blueprint\n- **Expected Observations:** Once missing species/conditions are supplied, the compiler will generate an executable virtual workflow.\n- **Completion Criteria (`clarification_required`):** Provide the requested clarifications and re-compile the objective.\n\n## Clarification Needed\n\n- The requested product 'calcium alginate hydrogel beads' is not a single registered substance: the closest identity, calcium (Ca), does not account for the whole name. Give the product as a chemical name, formula or SMILES, or state its composition (component names with mass or volume fractions) if it is a formulation or a mixture.\n- Your objective is ambiguous. Please specify: (1) whether you want solution/mixture preparation, chemical synthesis, physical separation, or analytical characterization; (2) the exact chemical species (names or SMILES) and composition/scale (e.g., 125 g, 30 wt%); and (3) what property or analysis you want to measure.\n\n## Unsupported Capability Gaps\n\n- **`objective_understanding`** (CAPABILITY_GAP): The requested product 'calcium alginate hydrogel beads' was not identified as a single registered substance (PRODUCT_DISCORDANT). VLab refuses to treat a starting material, solvent or partial name match as the product.\n\n## Honesty Disclosures\n\n- Applied conservative spelling correction: 'hydrogel' -> 'hydrogen' (fuzzy match; verify intended substance).\n- Objective did not specify a chemical identity or laboratory operation class; pausing for domain-neutral clarification rather than presupposing synthesis.\n- VLab refuses to treat calcium as the product of 'calcium alginate hydrogel beads': concordance violations [\"Resolved identity 'calcium' does not account for requested word(s) ['alginate', 'hydrogel']; the request names more than this single substance.\"].\n\n## References & Models\n\n- **RDKit Cheminformatics & Curated Chemical Reference Table** (`VALIDATED_REFERENCE`): Molecular formulas, exact molecular weights, and curated physical densities.\n- **VLab Analytical Predictors (1H-NMR & ESI-TOF Mass Spec)** (`COMPUTATIONAL_ESTIMATE`): In-silico proton shift/multiplet prediction and monoisotopic isotopic distribution from SMILES.\n"
+  }
+}

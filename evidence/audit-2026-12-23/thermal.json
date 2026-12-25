@@ -1,0 +1,350 @@
+{
+  "objective": "Mix 0.15 kg of water at 333.15 K with 250 g of water at 293.15 K and find the final temperature",
+  "http": 200,
+  "body": {
+    "workflow_id": "wf_1f6116f4c88ab0ef",
+    "objective": "Mix 0.15 kg of water at 333.15 K with 250 g of water at 293.15 K and find the final temperature",
+    "title": "Mix hot and cold water",
+    "family": "calorimetry",
+    "support": "SUPPORTED",
+    "summary": "Heat flows from the hot water to the cold until both are at the same temperature. What one loses, the other gains, so the final temperature can be worked out before you mix them.",
+    "questions": [],
+    "gaps": [],
+    "alternatives": [],
+    "materials": [
+      {
+        "name": "water",
+        "formula": "H2O",
+        "smiles": "O",
+        "cas": "7732-18-5",
+        "phase": "liquid",
+        "role": "cold, 20 \u00b0C",
+        "amount": {
+          "value": 250.0,
+          "unit": "g"
+        },
+        "how_calculated": "From your objective.",
+        "sources": [],
+        "hazard_status": "NO_HAZARD_STATEMENTS_FOUND",
+        "hazard_statements": []
+      },
+      {
+        "name": "water",
+        "formula": "H2O",
+        "smiles": "O",
+        "cas": "7732-18-5",
+        "phase": "liquid",
+        "role": "hot, 60 \u00b0C",
+        "amount": {
+          "value": 150.0,
+          "unit": "g"
+        },
+        "how_calculated": "From your objective.",
+        "sources": [],
+        "hazard_status": "NO_HAZARD_STATEMENTS_FOUND",
+        "hazard_statements": []
+      }
+    ],
+    "equipment": [
+      {
+        "equipment_id": "calorimeter",
+        "kind": "calorimeter",
+        "label": "Insulated cup and thermometer",
+        "purpose": "Keeps heat in while liquids mix"
+      }
+    ],
+    "vessels": [
+      {
+        "vessel_id": "hot",
+        "label": "Hot beaker",
+        "kind": "beaker",
+        "capacity_ml": 250.0
+      },
+      {
+        "vessel_id": "cup",
+        "label": "Insulated cup",
+        "kind": "calorimeter_cup",
+        "capacity_ml": 500.0
+      }
+    ],
+    "steps": [
+      {
+        "step_id": "s1_charge",
+        "order": 1,
+        "operation": "charge",
+        "title": "Measure 250 g of water at 20 \u00b0C",
+        "why": "The cold water goes in the insulated cup, which keeps heat from escaping.",
+        "instructions": [
+          "Put the empty insulated cup on the balance and set it to zero.",
+          "Add water until the display reads 250 g."
+        ],
+        "parameters": [
+          {
+            "key": "mass_g",
+            "label": "Mass of water",
+            "value": 250.0,
+            "unit": "g",
+            "min": 50.0,
+            "max": 500.0,
+            "step": 1,
+            "editable": true,
+            "help": "Changing this changes everything that follows, and the later steps will show it."
+          }
+        ],
+        "equipment_id": "calorimeter",
+        "vessel_id": "cup",
+        "target_vessel_id": null,
+        "expected": [
+          {
+            "key": "mass_added_g",
+            "label": "Water added",
+            "value": 250.0,
+            "unit": "g"
+          },
+          {
+            "key": "moles_added",
+            "label": "Amount added",
+            "value": 13.8773,
+            "unit": "mol"
+          },
+          {
+            "key": "vessel_mass_g",
+            "label": "Contents now",
+            "value": 250.0,
+            "unit": "g"
+          }
+        ],
+        "watch_for": "The number on the balance.",
+        "done_when": "The balance reads the amount you want (250 g is planned).",
+        "hybrid_actor": "vlab",
+        "status": "READY",
+        "blockers": [],
+        "evidence": {
+          "evidence_class": "CITED_REFERENCE",
+          "model": "Mass and amount bookkeeping (n = m / M)",
+          "sources": [
+            "Molar mass from standard atomic weights (RDKit)"
+          ],
+          "assumptions": [],
+          "limits": [
+            "Weighing error is not simulated."
+          ],
+          "uncertainty": {
+            "model": "Mass and amount bookkeeping (n = m / M)",
+            "applicability": {
+              "status": "INSIDE_CITED_DOMAIN",
+              "reasons": [],
+              "cited_sources": [
+                "Molar mass from standard atomic weights (RDKit)"
+              ],
+              "declared_domain": null
+            },
+            "uncertainty": null,
+            "uncertainty_status": "NONE_CITED",
+            "statement": "VLab worked this out with Mass and amount bookkeeping (n = m / M). Every component is inside the range the cited sources describe. This is a model result; no uncertainty is cited for it.",
+            "value": null
+          }
+        }
+      },
+      {
+        "step_id": "s2_charge",
+        "order": 2,
+        "operation": "charge",
+        "title": "Measure 150 g of water at 60 \u00b0C",
+        "why": "The hot water is the source of heat.",
+        "instructions": [
+          "Put the empty hot beaker on the balance and set it to zero.",
+          "Add water until the display reads 150 g."
+        ],
+        "parameters": [
+          {
+            "key": "mass_g",
+            "label": "Mass of water",
+            "value": 150.0,
+            "unit": "g",
+            "min": 30.0,
+            "max": 300.0,
+            "step": 1,
+            "editable": true,
+            "help": "Changing this changes everything that follows, and the later steps will show it."
+          }
+        ],
+        "equipment_id": "calorimeter",
+        "vessel_id": "hot",
+        "target_vessel_id": null,
+        "expected": [
+          {
+            "key": "mass_added_g",
+            "label": "Water added",
+            "value": 150.0,
+            "unit": "g"
+          },
+          {
+            "key": "moles_added",
+            "label": "Amount added",
+            "value": 8.32639,
+            "unit": "mol"
+          },
+          {
+            "key": "vessel_mass_g",
+            "label": "Contents now",
+            "value": 150.0,
+            "unit": "g"
+          }
+        ],
+        "watch_for": "The number on the balance.",
+        "done_when": "The balance reads the amount you want (150 g is planned).",
+        "hybrid_actor": "vlab",
+        "status": "READY",
+        "blockers": [],
+        "evidence": {
+          "evidence_class": "CITED_REFERENCE",
+          "model": "Mass and amount bookkeeping (n = m / M)",
+          "sources": [
+            "Molar mass from standard atomic weights (RDKit)"
+          ],
+          "assumptions": [],
+          "limits": [
+            "Weighing error is not simulated."
+          ],
+          "uncertainty": {
+            "model": "Mass and amount bookkeeping (n = m / M)",
+            "applicability": {
+              "status": "INSIDE_CITED_DOMAIN",
+              "reasons": [],
+              "cited_sources": [
+                "Molar mass from standard atomic weights (RDKit)"
+              ],
+              "declared_domain": null
+            },
+            "uncertainty": null,
+            "uncertainty_status": "NONE_CITED",
+            "statement": "VLab worked this out with Mass and amount bookkeeping (n = m / M). Every component is inside the range the cited sources describe. This is a model result; no uncertainty is cited for it.",
+            "value": null
+          }
+        }
+      },
+      {
+        "step_id": "s3_combine",
+        "order": 3,
+        "operation": "combine",
+        "title": "Pour the hot water into the cup and stir",
+        "why": "Now heat moves from hot to cold.",
+        "instructions": [
+          "Before you pour, guess the final temperature.",
+          "Pour quickly and put the lid on.",
+          "Stir and watch the thermometer."
+        ],
+        "parameters": [],
+        "equipment_id": "calorimeter",
+        "vessel_id": "cup",
+        "target_vessel_id": null,
+        "expected": [
+          {
+            "key": "temperature_c",
+            "label": "Final temperature",
+            "value": 35.0007,
+            "unit": "\u00b0C"
+          },
+          {
+            "key": "heat_kj",
+            "label": "Heat passed across",
+            "value": 15.6789,
+            "unit": "kJ"
+          }
+        ],
+        "watch_for": "The thermometer settling.",
+        "done_when": "The temperature is steady.",
+        "hybrid_actor": "you",
+        "status": "READY",
+        "blockers": [],
+        "evidence": {
+          "evidence_class": "APPROXIMATION_MODEL",
+          "model": "adiabatic enthalpy balance at 1 atm",
+          "sources": [
+            "IAPWS-95 formulation for ordinary water substance (Wagner & Pruss, J. Phys. Chem. Ref. Data 31, 387 (2002)) via chemicals.iapws"
+          ],
+          "assumptions": [
+            "no heat is lost to the vessel, the thermometer or the room",
+            "heat of mixing and dilution is neglected",
+            "no reaction and no evaporation"
+          ],
+          "limits": [
+            "heat of mixing and of dilution is neglected"
+          ],
+          "uncertainty": {
+            "model": "adiabatic enthalpy balance at 1 atm",
+            "applicability": {
+              "status": "INSIDE_CITED_DOMAIN",
+              "reasons": [],
+              "cited_sources": [
+                "IAPWS-95 formulation for ordinary water substance (Wagner & Pruss, J. Phys. Chem. Ref. Data 31, 387 (2002)) via chemicals.iapws"
+              ],
+              "declared_domain": null
+            },
+            "uncertainty": null,
+            "uncertainty_status": "NONE_CITED",
+            "statement": "VLab worked this out with adiabatic enthalpy balance at 1 atm. Every component is inside the range the cited sources describe. This is a model result; no uncertainty is cited for it.",
+            "value": null
+          }
+        }
+      }
+    ],
+    "reading_notes": [],
+    "hazards": {
+      "overall": "NO_HAZARD_STATEMENTS_FOUND",
+      "materials": [
+        {
+          "name": "water",
+          "status": "NO_HAZARD_STATEMENTS_FOUND",
+          "signal_word": null,
+          "statements": [],
+          "handling": [],
+          "source": {
+            "title": "Airgas safety data sheet 001130 - Water (revision 2021-10-11): not classified",
+            "url": "https://www.airgas.com/msds/001130.pdf",
+            "retrieved_utc": "2026-12-22"
+          },
+          "additional_sources": [],
+          "identified_as": "water",
+          "identified_by": [
+            "CAS number",
+            "name",
+            "structure"
+          ],
+          "notes": [],
+          "other_classifications": []
+        },
+        {
+          "name": "water",
+          "status": "NO_HAZARD_STATEMENTS_FOUND",
+          "signal_word": null,
+          "statements": [],
+          "handling": [],
+          "source": {
+            "title": "Airgas safety data sheet 001130 - Water (revision 2021-10-11): not classified",
+            "url": "https://www.airgas.com/msds/001130.pdf",
+            "retrieved_utc": "2026-12-22"
+          },
+          "additional_sources": [],
+          "identified_as": "water",
+          "identified_by": [
+            "CAS number",
+            "name",
+            "structure"
+          ],
+          "notes": [],
+          "other_classifications": []
+        }
+      ],
+      "incompatibilities": [],
+      "scope_note": "Hazard screen scope: published GHS hazard statements (physical, health, environmental), the chemical-weapons firewall, listing as a restricted explosives precursor (EU 2019/1148 Annex I) and a fixed set of reactive-group incompatibilities. It does not assess exposure, dose, scale, decomposition products, pressure, equipment, mixtures or reaction products, and it is not a risk assessment. An empty result means only that no hazard statement was found in the cited record. Concentration is not used to lower a hazard unless a cited limit is shown. This is for virtual procedures: consult the supplier's safety data sheet before handling anything physically.",
+      "withhold_guidance": false,
+      "reasons": []
+    },
+    "report": null,
+    "disclosures": [],
+    "notice": "This is a virtual procedure. It teaches how the experiment works and what the models predict. It has not been reviewed as a procedure for a physical laboratory.",
+    "scale_g": null
+  }
+}

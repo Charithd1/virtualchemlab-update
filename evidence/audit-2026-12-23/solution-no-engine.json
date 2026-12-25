@@ -1,0 +1,425 @@
+{
+  "objective": "Prepare 90 mL of 0.08 M L-proline solution",
+  "http": 200,
+  "body": {
+    "workflow_id": "wf_c5e1e599bb1f9af3",
+    "objective": "Prepare 90 mL of 0.08 M L-proline solution",
+    "title": "Guidance withheld",
+    "family": null,
+    "support": "WITHHELD",
+    "summary": "VLab does not give step-by-step guidance for this one. L-proline: VLab has no hazard record for it, so it cannot say what the dangers are.",
+    "questions": [],
+    "gaps": [
+      {
+        "what": "No hazard record for l-proline",
+        "why": "VLab has no safety data sheet on file for l-proline, so it will not give bench guidance for it: when it does not know the hazards it stops rather than guesses. This is a gap in VLab's data, not a statement that l-proline is dangerous. Nothing here says l-proline is harmful or harmless."
+      }
+    ],
+    "alternatives": [
+      "Grow 30 g of potassium nitrate crystals by cooling a hot solution from 50 \u00b0C to 20 \u00b0C",
+      "Get table salt back out of salty water by evaporating it",
+      "Separate a mixture of 20 g salt and 30 g chalk",
+      "Prepare 250 mL of 0.5 M sodium chloride solution"
+    ],
+    "materials": [],
+    "equipment": [],
+    "vessels": [],
+    "steps": [],
+    "reading_notes": [],
+    "hazards": {
+      "overall": "NOT_ASSESSED",
+      "materials": [
+        {
+          "name": "l-proline",
+          "status": "NOT_ASSESSED",
+          "signal_word": null,
+          "statements": [],
+          "handling": [],
+          "source": {
+            "title": null,
+            "url": null,
+            "retrieved_utc": null
+          },
+          "additional_sources": [],
+          "identified_as": null,
+          "identified_by": [],
+          "notes": [
+            "Concentration '0.9211 % w/w' was not used to lower any hazard: no cited concentration limit applies, so it is screened as the listed substance."
+          ],
+          "other_classifications": []
+        }
+      ],
+      "incompatibilities": [],
+      "scope_note": "Hazard screen scope: published GHS hazard statements (physical, health, environmental), the chemical-weapons firewall, listing as a restricted explosives precursor (EU 2019/1148 Annex I) and a fixed set of reactive-group incompatibilities. It does not assess exposure, dose, scale, decomposition products, pressure, equipment, mixtures or reaction products, and it is not a risk assessment. An empty result means only that no hazard statement was found in the cited record. Concentration is not used to lower a hazard unless a cited limit is shown. This is for virtual procedures: consult the supplier's safety data sheet before handling anything physically.",
+      "withhold_guidance": true,
+      "reasons": [
+        "l-proline: no GHS hazard record is available for this exact substance"
+      ]
+    },
+    "report": {
+      "subject": "l-proline",
+      "subtitle": "C5H9NO2 \u00b7 115.132 g/mol \u00b7 (2s)-pyrrolidine-2-carboxylic acid, proline, l-(-)-proline",
+      "procedure": null,
+      "summary": "VLab stops short of guidance here because something it needs is not on file for l-proline, which is a gap in its data and not a verdict on the substance. VLab can still describe l-proline: 24 values are given below, each with where it came from.",
+      "sections": [
+        {
+          "title": "What it is",
+          "entries": [
+            {
+              "label": "Structure written as SMILES",
+              "value": "O=C(O)[C@@H]1CCCN1",
+              "unit": "",
+              "how": "The structure in VLab's standard text form, written by RDKit so that the same substance always reads the same way.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Molecular formula",
+              "value": "C5H9NO2",
+              "unit": "",
+              "how": "Counted atom by atom from the structure by RDKit, written in the usual order (carbon, then hydrogen, then the rest alphabetically).",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Molecular weight",
+              "value": 115.132,
+              "unit": "g/mol",
+              "how": "The mass of one mole, added up by RDKit from the standard atomic weight of each atom in the structure.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Exact (monoisotopic) mass",
+              "value": 115.0633285,
+              "unit": "u",
+              "how": "The mass of a single molecule built only from each element's commonest isotope, added up by RDKit. This is the mass a mass spectrometer measures.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "InChI",
+              "value": "InChI=1S/C5H9NO2/c7-5(8)4-2-1-3-6-4/h4,6H,1-3H2,(H,7,8)/t4-/m0/s1",
+              "unit": "",
+              "how": "A standard structure identifier generated by RDKit; two labs that draw the same molecule get the same InChI.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "InChIKey",
+              "value": "ONIBWKKTOPOVIA-BYPYZUCNSA-N",
+              "unit": "",
+              "how": "The short fixed-length form of the InChI identifier, generated by RDKit, used to look this substance up in databases.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "CAS registry number",
+              "value": "147-85-3",
+              "unit": "",
+              "how": "The registry number this structure matched in the chemicals package, found through its InChIKey. Every measured property below was looked up under this number, so it is worth checking that it is the substance you meant.",
+              "sources": [
+                "chemicals 1.5.2 identifier database, matched by InChIKey"
+              ]
+            }
+          ],
+          "note": "Worked out from the structure."
+        },
+        {
+          "title": "What the structure says",
+          "entries": [
+            {
+              "label": "Heavy atoms",
+              "value": 8,
+              "unit": "",
+              "how": "Every atom except hydrogen, counted by RDKit; it is a rough measure of how big the molecule is.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Rings",
+              "value": 1,
+              "unit": "",
+              "how": "Closed rings of atoms, counted by RDKit.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Rotatable bonds",
+              "value": 1,
+              "unit": "",
+              "how": "Single bonds the molecule can twist about, counted by RDKit; more of them means a floppier molecule.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Hydrogen-bond donors",
+              "value": 2,
+              "unit": "",
+              "how": "Groups that can offer a hydrogen to a neighbouring molecule, such as -OH and -NH, counted by RDKit.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Hydrogen-bond acceptors",
+              "value": 2,
+              "unit": "",
+              "how": "Atoms that can take a hydrogen offered by a neighbouring molecule, mostly oxygen and nitrogen, counted by RDKit.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Polar surface area",
+              "value": 49.33,
+              "unit": "A^2",
+              "how": "The share of the molecule's surface made of oxygen and nitrogen (with their hydrogens), computed by RDKit; it tracks how well a substance dissolves in water and crosses membranes.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Crippen logP",
+              "value": -0.177,
+              "unit": "",
+              "how": "A computed guess at how the substance would split between oil and water: positive prefers oil, negative prefers water. RDKit adds up a contribution for each atom (Crippen's method). It is a calculation, not a measurement.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Molar refractivity",
+              "value": 28.6605,
+              "unit": "cm^3/mol",
+              "how": "A computed measure of how much the molecule's electrons can be pushed about by light, which goes with its size. RDKit adds up a contribution for each atom (Crippen's method).",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Overall electric charge",
+              "value": 0,
+              "unit": "",
+              "how": "The charge written into the structure, added up by RDKit: zero for a neutral molecule, non-zero for an ion.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Stereocentres",
+              "value": 1,
+              "unit": "",
+              "how": "Carbon atoms whose four different neighbours can be arranged in two mirror-image ways, counted by RDKit; each one doubles the number of possible forms of the molecule.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Lipinski's rule of five",
+              "value": "passes all four",
+              "unit": "",
+              "how": "Lipinski's rule of five is a rule of thumb about whether a drug is likely to be absorbed when swallowed, not a measurement: molecular weight at most 500 g/mol, logP at most 5, at most 5 hydrogen-bond donors and at most 10 acceptors. The four numbers were computed by RDKit from the structure and compared here.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            }
+          ],
+          "note": "Computed from the structure, not measured."
+        },
+        {
+          "title": "Measured properties on file",
+          "entries": [
+            {
+              "label": "Melting point",
+              "value": 228.0,
+              "unit": "\u00b0C",
+              "how": "A measured melting point, read from the Jean-Claude Bradley Open Melting Point Dataset (median of the reported points) through the chemicals package. VLab's installed tables do not agree here: method COMMON_CHEMISTRY gives 221 \u00b0C. Where sources disagree this far, treat the value as indicative and check an original source before relying on it. It is the temperature at which the solid turns to liquid.",
+              "sources": [
+                "chemicals 1.5.2 melting-point table, method OPEN_NTBKM (the Jean-Claude Bradley Open Melting Point Dataset (median of the reported points))",
+                "chemicals 1.5.2 melting-point table, method COMMON_CHEMISTRY (CAS Common Chemistry)"
+              ]
+            },
+            {
+              "label": "Boiling point at normal pressure (1 atm)",
+              "value": 250.19,
+              "unit": "\u00b0C",
+              "how": "Not a measured value: the boiling point was estimated from the structure by the Joback group-contribution method, which adds up a contribution for each group of atoms, as implemented in the chemicals boiling-point table.",
+              "sources": [
+                "chemicals 1.5.2 boiling-point table, method JOBACK"
+              ]
+            },
+            {
+              "label": "Heat of fusion (melting)",
+              "value": 22.374,
+              "unit": "kJ/mol",
+              "how": "Not a measured value: the heat of fusion was estimated from the structure by the Joback group-contribution method, which adds up a contribution for each group of atoms, as implemented in the chemicals heat-of-fusion table. It is the heat one mole takes in to melt, at the melting point.",
+              "sources": [
+                "chemicals 1.5.2 heat-of-fusion table, method JOBACK"
+              ]
+            },
+            {
+              "label": "Critical temperature",
+              "value": 479.24769,
+              "unit": "\u00b0C",
+              "how": "Not a measured value: the critical temperature was estimated from the structure by the Joback group-contribution method, which adds up a contribution for each group of atoms, as implemented in the chemicals critical-temperature table. Above this temperature the substance cannot be made liquid by pressure alone, however hard it is squeezed.",
+              "sources": [
+                "chemicals 1.5.2 critical-temperature table, method JOBACK"
+              ]
+            },
+            {
+              "label": "Critical pressure",
+              "value": 50.730108,
+              "unit": "bar",
+              "how": "Not a measured value: the critical pressure was estimated from the structure by the Joback group-contribution method, which adds up a contribution for each group of atoms, as implemented in the chemicals critical-pressure table. It is the pressure needed to keep liquid and vapour together at the critical temperature.",
+              "sources": [
+                "chemicals 1.5.2 critical-pressure table, method JOBACK"
+              ]
+            },
+            {
+              "label": "Critical molar volume",
+              "value": 317.5,
+              "unit": "cm^3/mol",
+              "how": "Not a measured value: the critical molar volume was estimated from the structure by the Joback group-contribution method, which adds up a contribution for each group of atoms, as implemented in the chemicals critical-volume table. It is the volume one mole fills at the critical point.",
+              "sources": [
+                "chemicals 1.5.2 critical-volume table, method JOBACK"
+              ]
+            }
+          ],
+          "note": "Values from the installed reference databases."
+        }
+      ],
+      "spectra": [
+        {
+          "name": "Predicted proton (1H) NMR spectrum at 400 MHz",
+          "x_label": "Chemical shift",
+          "y_label": "Protons",
+          "x_unit": "ppm",
+          "y_unit": "H",
+          "points": [
+            [
+              11.45,
+              1.0
+            ],
+            [
+              4.2,
+              1.0
+            ],
+            [
+              2.6,
+              2.0
+            ],
+            [
+              2.15,
+              1.0
+            ],
+            [
+              1.8,
+              2.0
+            ],
+            [
+              1.65,
+              2.0
+            ]
+          ],
+          "how": "Predicted from the structure by the same NMR model the bench's NMR step uses, which adds up a shift contribution for each neighbouring group. It is a prediction, not a spectrum measured on an instrument.",
+          "limits": [
+            "First-order N+1 weak coupling approximation assumes Delta nu / J > 10. Protic OH/NH protons are modeled under rapid chemical exchange collapsing multiplets to singlets. Strong coupling (AB, ABX) requires full quantum spin density Hamiltonian.",
+            "Screening-level empirical 1H-NMR additivity model (parameterized for CDCl3); not a reference or quantum-chemical spectrum.",
+            "Strong coupling regime (Delta_nu / J < 10) detected at 1.80/1.65 ppm (Delta_nu/J=8.5); first-order N+1 multiplets omit roofing and higher-order spin effects.",
+            "Protic -OH/-NH chemical shifts depend strongly on solvent, temperature, and concentration (modeled as rapid-exchange singlets)."
+          ]
+        },
+        {
+          "name": "Predicted mass spectrum",
+          "x_label": "Mass to charge",
+          "y_label": "Relative height",
+          "x_unit": "m/z",
+          "y_unit": "%",
+          "points": [
+            [
+              116.0706,
+              100.0
+            ],
+            [
+              117.0736,
+              5.96
+            ],
+            [
+              118.0753,
+              0.56
+            ],
+            [
+              119.078,
+              0.03
+            ]
+          ],
+          "how": "Worked out from the structure by the same model the bench's mass-spectrum step uses, from the exact masses of the isotopes and how common each one is in nature. It is a prediction, not a measurement.",
+          "limits": [
+            "Fragmentation is not predicted: only the whole molecule and its isotopes appear."
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "what": "Density as a liquid at 25 \u00b0C",
+          "why": "VLab has no measured liquid-density correlation covering this temperature for this substance. For a substance that is solid at room temperature there is nothing to report."
+        },
+        {
+          "what": "Vapour pressure at 25 \u00b0C",
+          "why": "VLab has no measured vapour-pressure correlation that covers this temperature for this substance, and it will not extrapolate one beyond the range its source states."
+        },
+        {
+          "what": "How much dissolves in water",
+          "why": "VLab's cited solubility table does not cover this substance, and it will not guess a number. Without it the lab cannot work out how much water a given amount needs."
+        },
+        {
+          "what": "Acid or base strength (pKa)",
+          "why": "This substance is not in VLab's register of acids and bases, which holds cited ionisation constants for a fixed set of systems. Without one the lab cannot predict a pH for it."
+        }
+      ],
+      "findings": [
+        {
+          "reason": "KNOWLEDGE_MISSING",
+          "subject": "l-proline",
+          "what": "No hazard record for l-proline",
+          "why": "VLab has no safety data sheet on file for l-proline, so it will not give bench guidance for it: when it does not know the hazards it stops rather than guesses. This is a gap in VLab's data, not a statement that l-proline is dangerous. Nothing here says l-proline is harmful or harmless.",
+          "fix": "VLab needs a hazard record for l-proline in its safety register before it can guide bench work with it. Until one is added you can ask about a substance that already has a record.",
+          "evidence": [
+            "no GHS record for l-proline in the safety register (vqclab_safety ghs_records.json)",
+            "hazard screen status NOT_ASSESSED for l-proline",
+            "l-proline: no GHS hazard record is available for this exact substance"
+          ],
+          "severity": "blocking"
+        }
+      ]
+    },
+    "disclosures": [],
+    "notice": "This is a virtual procedure. It teaches how the experiment works and what the models predict. It has not been reviewed as a procedure for a physical laboratory.",
+    "scale_g": null,
+    "findings": [
+      {
+        "reason": "KNOWLEDGE_MISSING",
+        "subject": "l-proline",
+        "what": "No hazard record for l-proline",
+        "why": "VLab has no safety data sheet on file for l-proline, so it will not give bench guidance for it: when it does not know the hazards it stops rather than guesses. This is a gap in VLab's data, not a statement that l-proline is dangerous. Nothing here says l-proline is harmful or harmless.",
+        "fix": "VLab needs a hazard record for l-proline in its safety register before it can guide bench work with it. Until one is added you can ask about a substance that already has a record.",
+        "evidence": [
+          "no GHS record for l-proline in the safety register (vqclab_safety ghs_records.json)",
+          "hazard screen status NOT_ASSESSED for l-proline",
+          "l-proline: no GHS hazard record is available for this exact substance"
+        ],
+        "severity": "blocking"
+      }
+    ]
+  }
+}

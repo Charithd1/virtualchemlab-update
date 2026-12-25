@@ -1,0 +1,130 @@
+{
+  "objective": "Separate 12 g sodium chloride and 8 g sand, recover dry salt, then prepare 100 mL of 0.5 M solution from it",
+  "http": 200,
+  "body": {
+    "workflow_id": "wf_a16a31fb14660d3b",
+    "objective": "Separate 12 g sodium chloride and 8 g sand, recover dry salt, then prepare 100 mL of 0.5 M solution from it",
+    "title": "Guidance withheld",
+    "family": null,
+    "support": "WITHHELD",
+    "summary": "VLab does not give step-by-step guidance for this one. Quartz: may cause cancer.",
+    "questions": [],
+    "gaps": [
+      {
+        "what": "Guidance withheld for quartz",
+        "why": "Quartz has a hazard record on file, and it states Carcinogenicity. VLab withholds step-by-step bench guidance for it on purpose. That is a safety decision about a hazard that was actually read from a record, not a gap in VLab's data. The statements that withhold it are H350."
+      }
+    ],
+    "alternatives": [
+      "Grow 20 g of sodium chloride crystals",
+      "Measure how much sodium chloride dissolves in water",
+      "Grow 30 g of potassium nitrate crystals by cooling a hot solution from 50 \u00b0C to 20 \u00b0C",
+      "Get table salt back out of salty water by evaporating it"
+    ],
+    "materials": [],
+    "equipment": [],
+    "vessels": [],
+    "steps": [],
+    "reading_notes": [],
+    "hazards": {
+      "overall": "RESTRICTED",
+      "materials": [
+        {
+          "name": "sodium chloride",
+          "status": "NO_HAZARD_STATEMENTS_FOUND",
+          "signal_word": null,
+          "statements": [],
+          "handling": [],
+          "source": {
+            "title": "PubChem CID 5234 GHS Classification: ECHA C&L Inventory notifications - Sodium chloride (EC: 231-598-3), 2063 reports",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/5234/JSON?heading=GHS+Classification",
+            "retrieved_utc": "2026-12-22"
+          },
+          "additional_sources": [],
+          "identified_as": "sodium chloride",
+          "identified_by": [
+            "CAS number",
+            "name",
+            "structure"
+          ],
+          "notes": [
+            "Most reports state that the GHS criteria are not met; a minority reports H319.",
+            "Concentration '2.922 % w/w' was not used to lower any hazard: no cited concentration limit applies, so it is screened as the listed substance."
+          ],
+          "other_classifications": [
+            {
+              "source": "PubChem CID 5234 GHS Classification: EU harmonised classification (CLP Annex VI) - product-by-process definition polyazodyestuff obtained by coupling... (Index 611-142-00-3)",
+              "codes": [
+                "H318",
+                "H412"
+              ],
+              "excluded_reason": "PubChem attaches this EU entry for a polyazo dyestuff to the sodium chloride page; its name is not sodium chloride"
+            }
+          ]
+        },
+        {
+          "name": "quartz",
+          "status": "RESTRICTED",
+          "signal_word": "Danger",
+          "statements": [
+            {
+              "code": "H350",
+              "text": "May cause cancer",
+              "hazard_class": "Carcinogenicity"
+            },
+            {
+              "code": "H372",
+              "text": "Causes damage to organs through prolonged or repeated exposure",
+              "hazard_class": "Specific target organ toxicity, repeated exposure"
+            }
+          ],
+          "handling": [
+            "Suspected or known long-term health hazard (cancer, genetic or reproductive): trained supervision and exposure control.",
+            "Can damage organs: keep exposure as low as possible.",
+            "Read the supplier's safety data sheet first."
+          ],
+          "source": {
+            "title": "ICSC 0808 - Quartz (ILO/WHO International Chemical Safety Card, November 2016); both statements are for inhaled dust",
+            "url": "https://chemicalsafety.ilo.org/dyn/icsc/showcard.display?p_card_id=0808&p_version=2&p_lang=en",
+            "retrieved_utc": "2026-12-22"
+          },
+          "additional_sources": [],
+          "identified_as": "quartz",
+          "identified_by": [
+            "CAS number",
+            "name",
+            "structure"
+          ],
+          "notes": [],
+          "other_classifications": []
+        }
+      ],
+      "incompatibilities": [],
+      "scope_note": "Hazard screen scope: published GHS hazard statements (physical, health, environmental), the chemical-weapons firewall, listing as a restricted explosives precursor (EU 2019/1148 Annex I) and a fixed set of reactive-group incompatibilities. It does not assess exposure, dose, scale, decomposition products, pressure, equipment, mixtures or reaction products, and it is not a risk assessment. An empty result means only that no hazard statement was found in the cited record. Concentration is not used to lower a hazard unless a cited limit is shown. This is for virtual procedures: consult the supplier's safety data sheet before handling anything physically.",
+      "withhold_guidance": true,
+      "reasons": [
+        "quartz: H350 May cause cancer (category 1 carcinogen)"
+      ]
+    },
+    "report": null,
+    "disclosures": [],
+    "notice": "This is a virtual procedure. It teaches how the experiment works and what the models predict. It has not been reviewed as a procedure for a physical laboratory.",
+    "scale_g": null,
+    "findings": [
+      {
+        "reason": "SAFETY_REFUSED",
+        "subject": "quartz",
+        "what": "Guidance withheld for quartz",
+        "why": "Quartz has a hazard record on file, and it states Carcinogenicity. VLab withholds step-by-step bench guidance for it on purpose. That is a safety decision about a hazard that was actually read from a record, not a gap in VLab's data. The statements that withhold it are H350.",
+        "fix": null,
+        "evidence": [
+          "hazard screen status RESTRICTED for quartz",
+          "H350 (Carcinogenicity) in the record for quartz",
+          "quartz: H350 May cause cancer (category 1 carcinogen)",
+          "record source: ICSC 0808 - Quartz (ILO/WHO International Chemical Safety Card, November 2016); both statements are for inhaled dust"
+        ],
+        "severity": "blocking"
+      }
+    ]
+  }
+}

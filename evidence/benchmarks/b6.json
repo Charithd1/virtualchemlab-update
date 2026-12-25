@@ -1,0 +1,67 @@
+{
+  "benchmark_id": "B6",
+  "capability_id": "vlab.instrument.nmr_1h",
+  "evidence_sha256": "c091de8a03ce22c5ac4f1fae69329c15101cf24f8f6a6742faf05f0926a1f4a5",
+  "executed_at": "2026-12-18T19:33:35.310635+00:00",
+  "kernel_lock_sha256": "e1bdfa3fd5e59f7c7996beab3b7db25fb787edf8122f6b4837a0a72c18ed4ae9",
+  "method_key": "vlab.method.empirical_nmr_rules",
+  "metrics": {
+    "aspirin_benchmark": {
+      "acetyl_shift_ppm": 2.23,
+      "aromatic_peaks_count": 4,
+      "cooh_shift_ppm": 11.45,
+      "m_plus_1_abundance_pct": 9.98,
+      "monoisotopic_mass_da": 180.042259,
+      "monoisotopic_mass_error_da": 0.0,
+      "peaks_count": 6,
+      "total_protons": 8
+    },
+    "cases": [
+      {
+        "failures": [],
+        "molecule": "Ethanol",
+        "passed": true,
+        "peaks_count": 3,
+        "smiles": "CCO",
+        "total_protons": 6
+      },
+      {
+        "failures": [],
+        "molecule": "Aspirin",
+        "passed": true,
+        "peaks_count": 6,
+        "smiles": "CC(=O)Oc1ccccc1C(=O)O",
+        "total_protons": 8
+      }
+    ],
+    "ethanol_benchmark": {
+      "m_plus_1_abundance_pct": 2.27,
+      "methyl_multiplicity": "t",
+      "methyl_shift_ppm": 1.17,
+      "methylene_multiplicity": "q",
+      "methylene_shift_ppm": 3.65,
+      "monoisotopic_mass_da": 46.041865,
+      "monoisotopic_mass_error_da": 0.0,
+      "oh_shift_ppm": 2.65,
+      "peaks_count": 3,
+      "total_protons": 6
+    }
+  },
+  "qualification_status": "QUALIFIED_LIMITED",
+  "reason": "All B6 empirical 1H-NMR checks passed",
+  "reference": {
+    "citation": "VQCLab AnalyticalBenchmarks (Pascual-Meier-Simon / empirical 1H-NMR increment rules)",
+    "doi_or_url": "internal:vqclab_analytical.benchmarks.AnalyticalBenchmarks",
+    "file": "tests/scientific/reference_data/vlab2/b6_nmr_references.json",
+    "licence": "VQCLab Internal Regression Reference",
+    "retrieved_at": "2026-12-10T00:00:00Z"
+  },
+  "source_head": "25bcc2028d45095d3cfad7ac598ed054c7b9569e",
+  "source_tree_clean": true,
+  "status": "PASS",
+  "tolerance": {
+    "basis": "Spec 16 \u00a74 B6 existing empirical 1H rule tests",
+    "shift_window_check": "AnalyticalBenchmarks shift intervals and exact multiplet/integral checks"
+  },
+  "version": "2.0.0"
+}

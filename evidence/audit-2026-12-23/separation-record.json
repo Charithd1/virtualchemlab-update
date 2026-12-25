@@ -1,0 +1,1290 @@
+{
+  "http": 200,
+  "body": {
+    "markdown": "# Lab record: Separate sodium chloride from calcium carbonate\n\n**Objective.** Separate 9 g sodium chloride from 6 g calcium carbonate using water and recover both solids\n\n**Experiment** `vx_75997ba99da9410a`, started 2026-12-23T03:17:28.394943+00:00. Status: completed.\n\n> This is a virtual procedure. It teaches how the experiment works and what the models predict. It has not been reviewed as a procedure for a physical laboratory.\n\nSodium chloride dissolves in water and calcium carbonate does not. You will wash the sodium chloride out with warm water, filter off the calcium carbonate, and then drive the water off to get the sodium chloride back.\n\n## Result\n\n**You recovered 8.667 g of sodium chloride, 96.3% of what was in the mixture.**\n\n| Finding | Value | What it means |\n|---|---|---|\n| Sodium chloride recovered | 8.667 g | What was left when the water had gone. |\n| Sodium chloride left on the calcium carbonate | 0.33303 g | It was dissolved in the water that stayed on the calcium carbonate. Rinsing with a little clean water would recover most of it. |\n\n## Materials\n\n| Substance | Planned amount | How it was calculated | Hazards |\n|---|---|---|---|\n| sodium chloride (NaCl), soluble part of the mixture | 9 g | From your objective. | no hazard statements found |\n| calcium carbonate (CaCO3), insoluble part of the mixture | 6 g | From your objective. | no hazard statements found |\n| water (H2O), solvent | 31.5364 g | 30% more than the least water that dissolves 9 g at 60 \u00b0C (37.1 g per 100 g water). | no hazard statements found |\n\n## What was done\n\n### 1. Weigh 9 g of sodium chloride\n\nVLab, hybrid mode, 2026-12-23T03:17:28.480333+00:00. Settings: mass of sodium chloride 9 g.\n\nThe balance reads 9 g of sodium chloride, which is 0.154 mol. The beaker now holds 9 g.\n\n| Observed | Value | Planned |\n|---|---|---|\n| Sodium chloride added | 9.0 g | 9.0 |\n| Amount added | 0.153996 mol | 0.153996 |\n| Contents now | 9.0 g | 9.0 |\n\n*Computed with:* Mass and amount bookkeeping (n = m / M) (cited reference). *Run:* `run_6ecba88d927b440b`\n- Sources: Molar mass from standard atomic weights (RDKit)\n- Not covered: Weighing error is not simulated.\n\n### 2. Weigh 6 g of calcium carbonate\n\nVLab, hybrid mode, 2026-12-23T03:17:28.586953+00:00. Settings: mass of calcium carbonate 6 g.\n\nThe balance reads 6 g of calcium carbonate, which is 0.0599 mol. The beaker now holds 15 g.\n\n| Observed | Value | Planned |\n|---|---|---|\n| Calcium carbonate added | 6.0 g | 6.0 |\n| Amount added | 0.0599484 mol | 0.0599484 |\n| Contents now | 15.0 g | 15.0 |\n\n*Computed with:* Mass and amount bookkeeping (n = m / M) (cited reference). *Run:* `run_07b5866df8d5467f`\n- Sources: Molar mass from standard atomic weights (RDKit)\n- Not covered: Weighing error is not simulated.\n\n### 3. Measure 31.54 g of water\n\nVLab, hybrid mode, 2026-12-23T03:17:28.651624+00:00. Settings: mass of water 31.5364 g.\n\nThe balance reads 31.54 g of water, which is 1.75 mol. The beaker now holds 46.54 g.\n\n| Observed | Value | Planned |\n|---|---|---|\n| Water added | 31.5364 g | 31.5364 |\n| Amount added | 1.75056 mol | 1.75056 |\n| Contents now | 46.5364 g | 46.5364 |\n\n*Computed with:* Mass and amount bookkeeping (n = m / M) (cited reference). *Run:* `run_83653ff688004f6a`\n- Sources: Molar mass from standard atomic weights (RDKit)\n- Not covered: Weighing error is not simulated.\n\n### 4. Warm to 60 \u00b0C and stir\n\nYou, hybrid mode, 2026-12-23T03:17:28.738847+00:00. Settings: temperature 60 \u00b0C.\n\nThe beaker is now at 60 \u00b0C. That takes about 5.07 kJ of heat. 9 g of sodium chloride has dissolved; the calcium carbonate has not.\n\n| Observed | Value | Planned |\n|---|---|---|\n| Temperature | 60.0 \u00b0C | 60.0 |\n| Heat supplied | 5.06744 kJ | \u2014 |\n| Dissolved sodium chloride | 9.0 g | 9.0 |\n| Solid sodium chloride | 0.0 g | 0.0 |\n| Most the water can hold here | 37.1 g per 100 g water | \u2014 |\n\n*Computed with:* Heat balance and equilibrium solubility (approximation model). *Run:* `run_1e8c497c7c2a4f69`\n- Sources: thermo/chemicals pure-component data correlations: solid 'sodium chloride' heat capacity, method WEBBOOK_SHOMATE thermo/chemicals pure-component data correlations: solid 'calcium carbonate' heat capacity, method PERRY151 IAPWS-95 formulation for ordinary water substance (Wagner & Pruss, J. Phys. Chem. Ref. Data 31, 387 (2002)) via chemicals.iapws CRC Handbook of Chemistry and Physics (aqueous NaCl solubility in g/100 g H2O) (linear interpolation)\n- Assumptions: the contents are at one uniform temperature no phase change and no reaction\n- Not covered: Heating and stirring time are not simulated: the result is the state once nothing changes any more. Nucleation, crystal size, supersaturation and trapped liquid are not simulated.\n\n### 5. Filter off the calcium carbonate\n\nYou, hybrid mode, 2026-12-23T03:17:28.830543+00:00. Settings: liquid left on the solid 0.25 g per g solid, solid caught by the filter 1 fraction.\n\nThe filter holds 7.5 g: 6 g of solid, still wet with 1.5 g of liquid. 39.04 g ran through.\n\n| Observed | Value | Planned |\n|---|---|---|\n| Wet solid on the filter | 7.5 g | \u2014 |\n| of which solid | 6.0 g | 6.0 |\n| Liquid collected | 39.0364 g | 39.0364 |\n\n*Computed with:* Filtration mass balance (approximation model). *Run:* `run_0c4bfc9123aa451e`\n- Assumptions: The wet solid keeps 0.25 g of liquid per gram of solid, and 100% of the solid is caught. These are assumed values, not measurements of any equipment.\n- Not covered: Filtration speed, pressure and particle size are not simulated. The solid is not washed.\n\n### 6. Boil the water away and weigh the sodium chloride\n\nVLab, hybrid mode, 2026-12-23T03:17:28.879512+00:00. Settings: moisture left 0.5 %.\n\n30.3 g of water has gone and 8.711 g of solid is left. It came out of solution as the water left.\n\n| Observed | Value | Planned |\n|---|---|---|\n| Dry solid | 8.71052 g | 8.71052 |\n| Water removed | 30.3259 g | 30.3259 |\n| Loss on drying | 77.6862 % | \u2014 |\n| Moisture left | 0.5 % | \u2014 |\n\n*Computed with:* Drying mass balance (approximation model). *Run:* `run_206ef33a8fec41eb`\n- Assumptions: Drying stops at the moisture you set; nothing decomposes.\n- Not covered: Drying time and oven temperature are not simulated.\n\n## Mass check\n\nPut in 46.5364 g; in vessels 16.210519 g; left as vapour 30.325881 g; difference 0.0 g.\n\n## Timeline\n\n- 2026-12-23T03:17:28.394943+00:00 (you, hybrid): Started \u201cSeparate sodium chloride from calcium carbonate\u201d.\n- 2026-12-23T03:17:28.480333+00:00 (vlab, hybrid): Weigh 9 g of sodium chloride. The balance reads 9 g of sodium chloride, which is 0.154 mol. The beaker now holds 9 g.\n- 2026-12-23T03:17:28.586953+00:00 (vlab, hybrid): Weigh 6 g of calcium carbonate. The balance reads 6 g of calcium carbonate, which is 0.0599 mol. The beaker now holds 15 g.\n- 2026-12-23T03:17:28.651624+00:00 (vlab, hybrid): Measure 31.54 g of water. The balance reads 31.54 g of water, which is 1.75 mol. The beaker now holds 46.54 g.\n- 2026-12-23T03:17:28.738847+00:00 (you, hybrid): Warm to 60 \u00b0C and stir. The beaker is now at 60 \u00b0C. That takes about 5.07 kJ of heat. 9 g of sodium chloride has dissolved; the calcium carbonate has not.\n- 2026-12-23T03:17:28.830543+00:00 (you, hybrid): Filter off the calcium carbonate. The filter holds 7.5 g: 6 g of solid, still wet with 1.5 g of liquid. 39.04 g ran through.\n- 2026-12-23T03:17:28.879512+00:00 (vlab, hybrid): Boil the water away and weigh the sodium chloride. 30.3 g of water has gone and 8.711 g of solid is left. It came out of solution as the water left.\n",
+    "json": {
+      "experiment_id": "vx_75997ba99da9410a",
+      "bench_id": "vx_75997ba99da9410a",
+      "mode": "hybrid",
+      "status": "COMPLETED",
+      "revision": 7,
+      "created_at_utc": "2026-12-23T03:17:28.394943+00:00",
+      "workflow": {
+        "workflow_id": "wf_339810194d4b64b6",
+        "objective": "Separate 9 g sodium chloride from 6 g calcium carbonate using water and recover both solids",
+        "title": "Separate sodium chloride from calcium carbonate",
+        "family": "separation",
+        "support": "SUPPORTED",
+        "summary": "Sodium chloride dissolves in water and calcium carbonate does not. You will wash the sodium chloride out with warm water, filter off the calcium carbonate, and then drive the water off to get the sodium chloride back.",
+        "questions": [],
+        "gaps": [],
+        "alternatives": [],
+        "materials": [
+          {
+            "name": "sodium chloride",
+            "formula": "NaCl",
+            "smiles": "[Cl-].[Na+]",
+            "cas": "7647-14-5",
+            "phase": "solid",
+            "role": "soluble part of the mixture",
+            "amount": {
+              "value": 9.0,
+              "unit": "g"
+            },
+            "how_calculated": "From your objective.",
+            "sources": [],
+            "hazard_status": "NO_HAZARD_STATEMENTS_FOUND",
+            "hazard_statements": []
+          },
+          {
+            "name": "calcium carbonate",
+            "formula": "CaCO3",
+            "smiles": "O=C([O-])[O-].[Ca+2]",
+            "cas": "471-34-1",
+            "phase": "solid",
+            "role": "insoluble part of the mixture",
+            "amount": {
+              "value": 6.0,
+              "unit": "g"
+            },
+            "how_calculated": "From your objective.",
+            "sources": [],
+            "hazard_status": "NO_HAZARD_STATEMENTS_FOUND",
+            "hazard_statements": []
+          },
+          {
+            "name": "water",
+            "formula": "H2O",
+            "smiles": "O",
+            "cas": "7732-18-5",
+            "phase": "liquid",
+            "role": "solvent",
+            "amount": {
+              "value": 31.5364,
+              "unit": "g"
+            },
+            "how_calculated": "30% more than the least water that dissolves 9 g at 60 \u00b0C (37.1 g per 100 g water).",
+            "sources": [
+              "CRC Handbook of Chemistry and Physics (aqueous NaCl solubility in g/100 g H2O) (linear interpolation)"
+            ],
+            "hazard_status": "NO_HAZARD_STATEMENTS_FOUND",
+            "hazard_statements": []
+          }
+        ],
+        "equipment": [
+          {
+            "equipment_id": "balance",
+            "kind": "balance",
+            "label": "Balance",
+            "purpose": "Weighs each substance"
+          },
+          {
+            "equipment_id": "beaker_hotplate",
+            "kind": "beaker_hotplate",
+            "label": "Beaker on a stirring hotplate",
+            "purpose": "Heats, cools and stirs"
+          },
+          {
+            "equipment_id": "filter_funnel",
+            "kind": "filter_funnel",
+            "label": "Filter funnel",
+            "purpose": "Catches solid and lets liquid through"
+          },
+          {
+            "equipment_id": "drying_oven",
+            "kind": "drying_oven",
+            "label": "Drying oven",
+            "purpose": "Removes the last of the water"
+          }
+        ],
+        "vessels": [
+          {
+            "vessel_id": "beaker",
+            "label": "Beaker",
+            "kind": "beaker",
+            "capacity_ml": 100.0
+          },
+          {
+            "vessel_id": "filter",
+            "label": "Filter paper",
+            "kind": "filter_cake",
+            "capacity_ml": 50.0
+          },
+          {
+            "vessel_id": "filtrate",
+            "label": "Evaporating dish",
+            "kind": "evaporating_dish",
+            "capacity_ml": 100.0
+          },
+          {
+            "vessel_id": "recovered",
+            "label": "Watch glass",
+            "kind": "watch_glass",
+            "capacity_ml": 50.0
+          }
+        ],
+        "steps": [
+          {
+            "step_id": "s1_charge",
+            "order": 1,
+            "operation": "charge",
+            "title": "Weigh 9 g of sodium chloride",
+            "why": "This is the soluble half of your mixture.",
+            "instructions": [
+              "Put the empty beaker on the balance and set it to zero.",
+              "Add sodium chloride until the display reads 9 g."
+            ],
+            "parameters": [
+              {
+                "key": "mass_g",
+                "label": "Mass of sodium chloride",
+                "value": 9.0,
+                "unit": "g",
+                "min": 1.8,
+                "max": 18.0,
+                "step": 0.1,
+                "editable": true,
+                "help": "Changing this changes everything that follows, and the later steps will show it."
+              }
+            ],
+            "equipment_id": "balance",
+            "vessel_id": "beaker",
+            "target_vessel_id": null,
+            "expected": [
+              {
+                "key": "mass_added_g",
+                "label": "Sodium chloride added",
+                "value": 9.0,
+                "unit": "g"
+              },
+              {
+                "key": "moles_added",
+                "label": "Amount added",
+                "value": 0.153996,
+                "unit": "mol"
+              },
+              {
+                "key": "vessel_mass_g",
+                "label": "Contents now",
+                "value": 9.0,
+                "unit": "g"
+              }
+            ],
+            "watch_for": "The number on the balance.",
+            "done_when": "The balance reads the amount you want (9 g is planned).",
+            "hybrid_actor": "vlab",
+            "status": "READY",
+            "blockers": [],
+            "evidence": {
+              "evidence_class": "CITED_REFERENCE",
+              "model": "Mass and amount bookkeeping (n = m / M)",
+              "sources": [
+                "Molar mass from standard atomic weights (RDKit)"
+              ],
+              "assumptions": [],
+              "limits": [
+                "Weighing error is not simulated."
+              ],
+              "uncertainty": {
+                "model": "Mass and amount bookkeeping (n = m / M)",
+                "applicability": {
+                  "status": "INSIDE_CITED_DOMAIN",
+                  "reasons": [],
+                  "cited_sources": [
+                    "Molar mass from standard atomic weights (RDKit)"
+                  ],
+                  "declared_domain": null
+                },
+                "uncertainty": null,
+                "uncertainty_status": "NONE_CITED",
+                "statement": "VLab worked this out with Mass and amount bookkeeping (n = m / M). Every component is inside the range the cited sources describe. This is a model result; no uncertainty is cited for it.",
+                "value": null
+              }
+            }
+          },
+          {
+            "step_id": "s2_charge",
+            "order": 2,
+            "operation": "charge",
+            "title": "Weigh 6 g of calcium carbonate",
+            "why": "This is the half that will not dissolve.",
+            "instructions": [
+              "Set the balance to zero with the vessel on it.",
+              "Add calcium carbonate until the display reads 6 g."
+            ],
+            "parameters": [
+              {
+                "key": "mass_g",
+                "label": "Mass of calcium carbonate",
+                "value": 6.0,
+                "unit": "g",
+                "min": 1.2,
+                "max": 12.0,
+                "step": 0.1,
+                "editable": true,
+                "help": "Changing this changes everything that follows, and the later steps will show it."
+              }
+            ],
+            "equipment_id": "balance",
+            "vessel_id": "beaker",
+            "target_vessel_id": null,
+            "expected": [
+              {
+                "key": "mass_added_g",
+                "label": "Calcium carbonate added",
+                "value": 6.0,
+                "unit": "g"
+              },
+              {
+                "key": "moles_added",
+                "label": "Amount added",
+                "value": 0.0599484,
+                "unit": "mol"
+              },
+              {
+                "key": "vessel_mass_g",
+                "label": "Contents now",
+                "value": 15.0,
+                "unit": "g"
+              }
+            ],
+            "watch_for": "The number on the balance.",
+            "done_when": "The balance reads the amount you want (6 g is planned).",
+            "hybrid_actor": "vlab",
+            "status": "READY",
+            "blockers": [],
+            "evidence": {
+              "evidence_class": "CITED_REFERENCE",
+              "model": "Mass and amount bookkeeping (n = m / M)",
+              "sources": [
+                "Molar mass from standard atomic weights (RDKit)"
+              ],
+              "assumptions": [],
+              "limits": [
+                "Weighing error is not simulated."
+              ],
+              "uncertainty": {
+                "model": "Mass and amount bookkeeping (n = m / M)",
+                "applicability": {
+                  "status": "INSIDE_CITED_DOMAIN",
+                  "reasons": [],
+                  "cited_sources": [
+                    "Molar mass from standard atomic weights (RDKit)"
+                  ],
+                  "declared_domain": null
+                },
+                "uncertainty": null,
+                "uncertainty_status": "NONE_CITED",
+                "statement": "VLab worked this out with Mass and amount bookkeeping (n = m / M). Every component is inside the range the cited sources describe. This is a model result; no uncertainty is cited for it.",
+                "value": null
+              }
+            }
+          },
+          {
+            "step_id": "s3_charge",
+            "order": 3,
+            "operation": "charge",
+            "title": "Measure 31.54 g of water",
+            "why": "Water picks up one solid and leaves the other.",
+            "instructions": [
+              "Set the balance to zero with the vessel on it.",
+              "Add water until the display reads 31.54 g."
+            ],
+            "parameters": [
+              {
+                "key": "mass_g",
+                "label": "Mass of water",
+                "value": 31.5364,
+                "unit": "g",
+                "min": 6.30728,
+                "max": 63.0728,
+                "step": 0.1,
+                "editable": true,
+                "help": "Changing this changes everything that follows, and the later steps will show it."
+              }
+            ],
+            "equipment_id": "balance",
+            "vessel_id": "beaker",
+            "target_vessel_id": null,
+            "expected": [
+              {
+                "key": "mass_added_g",
+                "label": "Water added",
+                "value": 31.5364,
+                "unit": "g"
+              },
+              {
+                "key": "moles_added",
+                "label": "Amount added",
+                "value": 1.75056,
+                "unit": "mol"
+              },
+              {
+                "key": "vessel_mass_g",
+                "label": "Contents now",
+                "value": 46.5364,
+                "unit": "g"
+              }
+            ],
+            "watch_for": "The number on the balance.",
+            "done_when": "The balance reads the amount you want (31.54 g is planned).",
+            "hybrid_actor": "vlab",
+            "status": "READY",
+            "blockers": [],
+            "evidence": {
+              "evidence_class": "CITED_REFERENCE",
+              "model": "Mass and amount bookkeeping (n = m / M)",
+              "sources": [
+                "Molar mass from standard atomic weights (RDKit)"
+              ],
+              "assumptions": [],
+              "limits": [
+                "Weighing error is not simulated."
+              ],
+              "uncertainty": {
+                "model": "Mass and amount bookkeeping (n = m / M)",
+                "applicability": {
+                  "status": "INSIDE_CITED_DOMAIN",
+                  "reasons": [],
+                  "cited_sources": [
+                    "Molar mass from standard atomic weights (RDKit)"
+                  ],
+                  "declared_domain": null
+                },
+                "uncertainty": null,
+                "uncertainty_status": "NONE_CITED",
+                "statement": "VLab worked this out with Mass and amount bookkeeping (n = m / M). Every component is inside the range the cited sources describe. This is a model result; no uncertainty is cited for it.",
+                "value": null
+              }
+            }
+          },
+          {
+            "step_id": "s4_set_temperature",
+            "order": 4,
+            "operation": "set_temperature",
+            "title": "Warm to 60 \u00b0C and stir",
+            "why": "Warm water dissolves all the sodium chloride. The calcium carbonate stays at the bottom.",
+            "instructions": [
+              "Turn on the stirrer and the heat.",
+              "Stir until the solid stops disappearing."
+            ],
+            "parameters": [
+              {
+                "key": "temperature_c",
+                "label": "Temperature",
+                "value": 60.0,
+                "unit": "\u00b0C",
+                "min": 25.0,
+                "max": 100.0,
+                "step": 1,
+                "editable": true,
+                "help": ""
+              }
+            ],
+            "equipment_id": "beaker_hotplate",
+            "vessel_id": "beaker",
+            "target_vessel_id": null,
+            "expected": [
+              {
+                "key": "temperature_c",
+                "label": "Temperature",
+                "value": 60.0,
+                "unit": "\u00b0C"
+              },
+              {
+                "key": "dissolved_g",
+                "label": "Dissolved sodium chloride",
+                "value": 9.0,
+                "unit": "g"
+              },
+              {
+                "key": "solid_g",
+                "label": "Solid sodium chloride",
+                "value": 0.0,
+                "unit": "g"
+              }
+            ],
+            "watch_for": "Some solid vanishing while the rest stays.",
+            "done_when": "The amount of solid no longer changes.",
+            "hybrid_actor": "you",
+            "status": "READY",
+            "blockers": [],
+            "evidence": {
+              "evidence_class": "APPROXIMATION_MODEL",
+              "model": "Heat balance and equilibrium solubility",
+              "sources": [
+                "thermo/chemicals pure-component data correlations: solid 'sodium chloride' heat capacity, method WEBBOOK_SHOMATE",
+                "thermo/chemicals pure-component data correlations: solid 'calcium carbonate' heat capacity, method PERRY151",
+                "IAPWS-95 formulation for ordinary water substance (Wagner & Pruss, J. Phys. Chem. Ref. Data 31, 387 (2002)) via chemicals.iapws",
+                "CRC Handbook of Chemistry and Physics (aqueous NaCl solubility in g/100 g H2O) (linear interpolation)"
+              ],
+              "assumptions": [
+                "the contents are at one uniform temperature",
+                "no phase change and no reaction"
+              ],
+              "limits": [
+                "Heating and stirring time are not simulated: the result is the state once nothing changes any more.",
+                "Nucleation, crystal size, supersaturation and trapped liquid are not simulated."
+              ],
+              "uncertainty": {
+                "model": "Heat balance and equilibrium solubility",
+                "applicability": {
+                  "status": "INSIDE_CITED_DOMAIN",
+                  "reasons": [],
+                  "cited_sources": [
+                    "thermo/chemicals pure-component data correlations: solid 'sodium chloride' heat capacity, method WEBBOOK_SHOMATE",
+                    "thermo/chemicals pure-component data correlations: solid 'calcium carbonate' heat capacity, method PERRY151",
+                    "IAPWS-95 formulation for ordinary water substance (Wagner & Pruss, J. Phys. Chem. Ref. Data 31, 387 (2002)) via chemicals.iapws",
+                    "CRC Handbook of Chemistry and Physics (aqueous NaCl solubility in g/100 g H2O) (linear interpolation)"
+                  ],
+                  "declared_domain": null
+                },
+                "uncertainty": null,
+                "uncertainty_status": "NONE_CITED",
+                "statement": "VLab worked this out with Heat balance and equilibrium solubility. Every component is inside the range the cited sources describe. This is a model result; no uncertainty is cited for it.",
+                "value": null
+              }
+            }
+          },
+          {
+            "step_id": "s5_filter",
+            "order": 5,
+            "operation": "filter",
+            "title": "Filter off the calcium carbonate",
+            "why": "The calcium carbonate is caught on the paper. The dissolved sodium chloride goes through with the water.",
+            "instructions": [
+              "Pour the warm mixture through the filter.",
+              "Let it drain."
+            ],
+            "parameters": [
+              {
+                "key": "retention",
+                "label": "Liquid left on the solid",
+                "value": 0.25,
+                "unit": "g per g solid",
+                "min": 0.0,
+                "max": 1.0,
+                "step": 0.05,
+                "editable": true,
+                "help": "This liquid takes some of the dissolved solid with it. An assumed value."
+              },
+              {
+                "key": "recovery",
+                "label": "Solid caught by the filter",
+                "value": 1.0,
+                "unit": "fraction",
+                "min": 0.5,
+                "max": 1.0,
+                "step": 0.01,
+                "editable": true,
+                "help": "Assumed value."
+              }
+            ],
+            "equipment_id": "filter_funnel",
+            "vessel_id": "beaker",
+            "target_vessel_id": "filter",
+            "expected": [
+              {
+                "key": "cake_solid_g",
+                "label": "of which solid",
+                "value": 6.0,
+                "unit": "g"
+              },
+              {
+                "key": "filtrate_g",
+                "label": "Liquid collected",
+                "value": 39.0364,
+                "unit": "g"
+              }
+            ],
+            "watch_for": "Clear liquid in the dish.",
+            "done_when": "No more liquid drips through.",
+            "hybrid_actor": "you",
+            "status": "READY",
+            "blockers": [],
+            "evidence": {
+              "evidence_class": "APPROXIMATION_MODEL",
+              "model": "Filtration mass balance",
+              "sources": [],
+              "assumptions": [
+                "The wet solid keeps 0.25 g of liquid per gram of solid, and 100% of the solid is caught. These are assumed values, not measurements of any equipment."
+              ],
+              "limits": [
+                "Filtration speed, pressure and particle size are not simulated.",
+                "The solid is not washed."
+              ],
+              "uncertainty": {
+                "model": "Filtration mass balance",
+                "applicability": {
+                  "status": "NOT_ESTABLISHED",
+                  "reasons": [
+                    "The wet solid keeps 0.25 g of liquid per gram of solid, and 100% of the solid is caught. These are assumed values, not measurements of any equipment."
+                  ],
+                  "cited_sources": [],
+                  "declared_domain": null
+                },
+                "uncertainty": null,
+                "uncertainty_status": "NONE_CITED",
+                "statement": "VLab worked this out with Filtration mass balance. How far this can be trusted is not established here: the wet solid keeps 0.25 g of liquid per gram of solid, and 100% of the solid is caught. These are assumed values, not measurements of any equipment.. This is a model result; no uncertainty is cited for it.",
+                "value": null
+              }
+            }
+          },
+          {
+            "step_id": "s6_dry",
+            "order": 6,
+            "operation": "dry",
+            "title": "Boil the water away and weigh the sodium chloride",
+            "why": "Only the water evaporates, so the sodium chloride is left.",
+            "instructions": [
+              "Heat the dish gently until it looks dry.",
+              "Finish in the oven, then weigh."
+            ],
+            "parameters": [
+              {
+                "key": "moisture_pct",
+                "label": "Moisture left",
+                "value": 0.5,
+                "unit": "%",
+                "min": 0.1,
+                "max": 3.0,
+                "step": 0.1,
+                "editable": true,
+                "help": ""
+              }
+            ],
+            "equipment_id": "drying_oven",
+            "vessel_id": "filtrate",
+            "target_vessel_id": "recovered",
+            "expected": [
+              {
+                "key": "product_g",
+                "label": "Dry solid",
+                "value": 8.71052,
+                "unit": "g"
+              },
+              {
+                "key": "water_removed_g",
+                "label": "Water removed",
+                "value": 30.3259,
+                "unit": "g"
+              }
+            ],
+            "watch_for": "White solid appearing as the water goes.",
+            "done_when": "The mass stops changing.",
+            "hybrid_actor": "vlab",
+            "status": "READY",
+            "blockers": [],
+            "evidence": {
+              "evidence_class": "APPROXIMATION_MODEL",
+              "model": "Drying mass balance",
+              "sources": [],
+              "assumptions": [
+                "Drying stops at the moisture you set; nothing decomposes."
+              ],
+              "limits": [
+                "Drying time and oven temperature are not simulated."
+              ],
+              "uncertainty": {
+                "model": "Drying mass balance",
+                "applicability": {
+                  "status": "NOT_ESTABLISHED",
+                  "reasons": [
+                    "the step cites no source, so there is no domain to be inside or outside of"
+                  ],
+                  "cited_sources": [],
+                  "declared_domain": null
+                },
+                "uncertainty": null,
+                "uncertainty_status": "NONE_CITED",
+                "statement": "VLab worked this out with Drying mass balance. How far this can be trusted is not established here: the step cites no source, so there is no domain to be inside or outside of. This is a model result; no uncertainty is cited for it.",
+                "value": null
+              }
+            }
+          }
+        ],
+        "reading_notes": [],
+        "hazards": {
+          "overall": "NO_HAZARD_STATEMENTS_FOUND",
+          "materials": [
+            {
+              "name": "sodium chloride",
+              "status": "NO_HAZARD_STATEMENTS_FOUND",
+              "signal_word": null,
+              "statements": [],
+              "handling": [],
+              "source": {
+                "title": "PubChem CID 5234 GHS Classification: ECHA C&L Inventory notifications - Sodium chloride (EC: 231-598-3), 2063 reports",
+                "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/5234/JSON?heading=GHS+Classification",
+                "retrieved_utc": "2026-12-22"
+              },
+              "additional_sources": [],
+              "identified_as": "sodium chloride",
+              "identified_by": [
+                "CAS number",
+                "name",
+                "structure"
+              ],
+              "notes": [
+                "Most reports state that the GHS criteria are not met; a minority reports H319."
+              ],
+              "other_classifications": [
+                {
+                  "source": "PubChem CID 5234 GHS Classification: EU harmonised classification (CLP Annex VI) - product-by-process definition polyazodyestuff obtained by coupling... (Index 611-142-00-3)",
+                  "codes": [
+                    "H318",
+                    "H412"
+                  ],
+                  "excluded_reason": "PubChem attaches this EU entry for a polyazo dyestuff to the sodium chloride page; its name is not sodium chloride"
+                }
+              ]
+            },
+            {
+              "name": "calcium carbonate",
+              "status": "NO_HAZARD_STATEMENTS_FOUND",
+              "signal_word": null,
+              "statements": [],
+              "handling": [],
+              "source": {
+                "title": "ICSC 1193 - Calcium carbonate (ILO/WHO International Chemical Safety Card, June 2012)",
+                "url": "https://chemicalsafety.ilo.org/dyn/icsc/showcard.display?p_card_id=1193&p_version=2&p_lang=en",
+                "retrieved_utc": "2026-12-22"
+              },
+              "additional_sources": [],
+              "identified_as": "calcium carbonate",
+              "identified_by": [
+                "CAS number",
+                "name",
+                "structure"
+              ],
+              "notes": [],
+              "other_classifications": []
+            },
+            {
+              "name": "water",
+              "status": "NO_HAZARD_STATEMENTS_FOUND",
+              "signal_word": null,
+              "statements": [],
+              "handling": [],
+              "source": {
+                "title": "Airgas safety data sheet 001130 - Water (revision 2021-10-11): not classified",
+                "url": "https://www.airgas.com/msds/001130.pdf",
+                "retrieved_utc": "2026-12-22"
+              },
+              "additional_sources": [],
+              "identified_as": "water",
+              "identified_by": [
+                "CAS number",
+                "name",
+                "structure"
+              ],
+              "notes": [],
+              "other_classifications": []
+            }
+          ],
+          "incompatibilities": [],
+          "scope_note": "Hazard screen scope: published GHS hazard statements (physical, health, environmental), the chemical-weapons firewall, listing as a restricted explosives precursor (EU 2019/1148 Annex I) and a fixed set of reactive-group incompatibilities. It does not assess exposure, dose, scale, decomposition products, pressure, equipment, mixtures or reaction products, and it is not a risk assessment. An empty result means only that no hazard statement was found in the cited record. Concentration is not used to lower a hazard unless a cited limit is shown. This is for virtual procedures: consult the supplier's safety data sheet before handling anything physically.",
+          "withhold_guidance": false,
+          "reasons": []
+        },
+        "report": null,
+        "disclosures": [],
+        "notice": "This is a virtual procedure. It teaches how the experiment works and what the models predict. It has not been reviewed as a procedure for a physical laboratory.",
+        "scale_g": null
+      },
+      "current_step_id": null,
+      "step_state": {
+        "s1_charge": {
+          "actor": "vlab",
+          "mode": "hybrid",
+          "params_used": {
+            "mass_g": 9.0
+          },
+          "at_utc": "2026-12-23T03:17:28.480333+00:00",
+          "status": "DONE",
+          "observations": [
+            {
+              "key": "mass_added_g",
+              "label": "Sodium chloride added",
+              "value": 9.0,
+              "unit": "g"
+            },
+            {
+              "key": "moles_added",
+              "label": "Amount added",
+              "value": 0.153996,
+              "unit": "mol"
+            },
+            {
+              "key": "vessel_mass_g",
+              "label": "Contents now",
+              "value": 9.0,
+              "unit": "g"
+            }
+          ],
+          "expected_check": [
+            {
+              "key": "mass_added_g",
+              "expected": 9.0,
+              "observed": 9.0,
+              "within": true
+            },
+            {
+              "key": "moles_added",
+              "expected": 0.153996,
+              "observed": 0.153996,
+              "within": true
+            },
+            {
+              "key": "vessel_mass_g",
+              "expected": 9.0,
+              "observed": 9.0,
+              "within": true
+            }
+          ],
+          "series": [],
+          "narrative": "The balance reads 9 g of sodium chloride, which is 0.154 mol. The beaker now holds 9 g.",
+          "run_id": "run_6ecba88d927b440b",
+          "refusal": null,
+          "evidence": {
+            "evidence_class": "CITED_REFERENCE",
+            "model": "Mass and amount bookkeeping (n = m / M)",
+            "sources": [
+              "Molar mass from standard atomic weights (RDKit)"
+            ],
+            "assumptions": [],
+            "limits": [
+              "Weighing error is not simulated."
+            ]
+          }
+        },
+        "s2_charge": {
+          "actor": "vlab",
+          "mode": "hybrid",
+          "params_used": {
+            "mass_g": 6.0
+          },
+          "at_utc": "2026-12-23T03:17:28.586953+00:00",
+          "status": "DONE",
+          "observations": [
+            {
+              "key": "mass_added_g",
+              "label": "Calcium carbonate added",
+              "value": 6.0,
+              "unit": "g"
+            },
+            {
+              "key": "moles_added",
+              "label": "Amount added",
+              "value": 0.0599484,
+              "unit": "mol"
+            },
+            {
+              "key": "vessel_mass_g",
+              "label": "Contents now",
+              "value": 15.0,
+              "unit": "g"
+            }
+          ],
+          "expected_check": [
+            {
+              "key": "mass_added_g",
+              "expected": 6.0,
+              "observed": 6.0,
+              "within": true
+            },
+            {
+              "key": "moles_added",
+              "expected": 0.0599484,
+              "observed": 0.0599484,
+              "within": true
+            },
+            {
+              "key": "vessel_mass_g",
+              "expected": 15.0,
+              "observed": 15.0,
+              "within": true
+            }
+          ],
+          "series": [],
+          "narrative": "The balance reads 6 g of calcium carbonate, which is 0.0599 mol. The beaker now holds 15 g.",
+          "run_id": "run_07b5866df8d5467f",
+          "refusal": null,
+          "evidence": {
+            "evidence_class": "CITED_REFERENCE",
+            "model": "Mass and amount bookkeeping (n = m / M)",
+            "sources": [
+              "Molar mass from standard atomic weights (RDKit)"
+            ],
+            "assumptions": [],
+            "limits": [
+              "Weighing error is not simulated."
+            ]
+          }
+        },
+        "s3_charge": {
+          "actor": "vlab",
+          "mode": "hybrid",
+          "params_used": {
+            "mass_g": 31.5364
+          },
+          "at_utc": "2026-12-23T03:17:28.651624+00:00",
+          "status": "DONE",
+          "observations": [
+            {
+              "key": "mass_added_g",
+              "label": "Water added",
+              "value": 31.5364,
+              "unit": "g"
+            },
+            {
+              "key": "moles_added",
+              "label": "Amount added",
+              "value": 1.75056,
+              "unit": "mol"
+            },
+            {
+              "key": "vessel_mass_g",
+              "label": "Contents now",
+              "value": 46.5364,
+              "unit": "g"
+            }
+          ],
+          "expected_check": [
+            {
+              "key": "mass_added_g",
+              "expected": 31.5364,
+              "observed": 31.5364,
+              "within": true
+            },
+            {
+              "key": "moles_added",
+              "expected": 1.75056,
+              "observed": 1.75056,
+              "within": true
+            },
+            {
+              "key": "vessel_mass_g",
+              "expected": 46.5364,
+              "observed": 46.5364,
+              "within": true
+            }
+          ],
+          "series": [],
+          "narrative": "The balance reads 31.54 g of water, which is 1.75 mol. The beaker now holds 46.54 g.",
+          "run_id": "run_83653ff688004f6a",
+          "refusal": null,
+          "evidence": {
+            "evidence_class": "CITED_REFERENCE",
+            "model": "Mass and amount bookkeeping (n = m / M)",
+            "sources": [
+              "Molar mass from standard atomic weights (RDKit)"
+            ],
+            "assumptions": [],
+            "limits": [
+              "Weighing error is not simulated."
+            ]
+          }
+        },
+        "s4_set_temperature": {
+          "actor": "you",
+          "mode": "hybrid",
+          "params_used": {
+            "temperature_c": 60.0
+          },
+          "at_utc": "2026-12-23T03:17:28.738847+00:00",
+          "status": "DONE",
+          "observations": [
+            {
+              "key": "temperature_c",
+              "label": "Temperature",
+              "value": 60.0,
+              "unit": "\u00b0C"
+            },
+            {
+              "key": "energy_kj",
+              "label": "Heat supplied",
+              "value": 5.06744,
+              "unit": "kJ"
+            },
+            {
+              "key": "dissolved_g",
+              "label": "Dissolved sodium chloride",
+              "value": 9.0,
+              "unit": "g"
+            },
+            {
+              "key": "solid_g",
+              "label": "Solid sodium chloride",
+              "value": 0.0,
+              "unit": "g"
+            },
+            {
+              "key": "solubility",
+              "label": "Most the water can hold here",
+              "value": 37.1,
+              "unit": "g per 100 g water"
+            }
+          ],
+          "expected_check": [
+            {
+              "key": "temperature_c",
+              "expected": 60.0,
+              "observed": 60.0,
+              "within": true
+            },
+            {
+              "key": "dissolved_g",
+              "expected": 9.0,
+              "observed": 9.0,
+              "within": true
+            },
+            {
+              "key": "solid_g",
+              "expected": 0.0,
+              "observed": 0.0,
+              "within": true
+            }
+          ],
+          "series": [],
+          "narrative": "The beaker is now at 60 \u00b0C. That takes about 5.07 kJ of heat. 9 g of sodium chloride has dissolved; the calcium carbonate has not.",
+          "run_id": "run_1e8c497c7c2a4f69",
+          "refusal": null,
+          "evidence": {
+            "evidence_class": "APPROXIMATION_MODEL",
+            "model": "Heat balance and equilibrium solubility",
+            "sources": [
+              "thermo/chemicals pure-component data correlations: solid 'sodium chloride' heat capacity, method WEBBOOK_SHOMATE",
+              "thermo/chemicals pure-component data correlations: solid 'calcium carbonate' heat capacity, method PERRY151",
+              "IAPWS-95 formulation for ordinary water substance (Wagner & Pruss, J. Phys. Chem. Ref. Data 31, 387 (2002)) via chemicals.iapws",
+              "CRC Handbook of Chemistry and Physics (aqueous NaCl solubility in g/100 g H2O) (linear interpolation)"
+            ],
+            "assumptions": [
+              "the contents are at one uniform temperature",
+              "no phase change and no reaction"
+            ],
+            "limits": [
+              "Heating and stirring time are not simulated: the result is the state once nothing changes any more.",
+              "Nucleation, crystal size, supersaturation and trapped liquid are not simulated."
+            ]
+          }
+        },
+        "s5_filter": {
+          "actor": "you",
+          "mode": "hybrid",
+          "params_used": {
+            "retention": 0.25,
+            "recovery": 1.0
+          },
+          "at_utc": "2026-12-23T03:17:28.830543+00:00",
+          "status": "DONE",
+          "observations": [
+            {
+              "key": "cake_g",
+              "label": "Wet solid on the filter",
+              "value": 7.5,
+              "unit": "g"
+            },
+            {
+              "key": "cake_solid_g",
+              "label": "of which solid",
+              "value": 6.0,
+              "unit": "g"
+            },
+            {
+              "key": "filtrate_g",
+              "label": "Liquid collected",
+              "value": 39.0364,
+              "unit": "g"
+            }
+          ],
+          "expected_check": [
+            {
+              "key": "cake_solid_g",
+              "expected": 6.0,
+              "observed": 6.0,
+              "within": true
+            },
+            {
+              "key": "filtrate_g",
+              "expected": 39.0364,
+              "observed": 39.0364,
+              "within": true
+            }
+          ],
+          "series": [],
+          "narrative": "The filter holds 7.5 g: 6 g of solid, still wet with 1.5 g of liquid. 39.04 g ran through.",
+          "run_id": "run_0c4bfc9123aa451e",
+          "refusal": null,
+          "evidence": {
+            "evidence_class": "APPROXIMATION_MODEL",
+            "model": "Filtration mass balance",
+            "sources": [],
+            "assumptions": [
+              "The wet solid keeps 0.25 g of liquid per gram of solid, and 100% of the solid is caught. These are assumed values, not measurements of any equipment."
+            ],
+            "limits": [
+              "Filtration speed, pressure and particle size are not simulated.",
+              "The solid is not washed."
+            ]
+          }
+        },
+        "s6_dry": {
+          "actor": "vlab",
+          "mode": "hybrid",
+          "params_used": {
+            "moisture_pct": 0.5
+          },
+          "at_utc": "2026-12-23T03:17:28.879512+00:00",
+          "status": "DONE",
+          "observations": [
+            {
+              "key": "product_g",
+              "label": "Dry solid",
+              "value": 8.71052,
+              "unit": "g"
+            },
+            {
+              "key": "water_removed_g",
+              "label": "Water removed",
+              "value": 30.3259,
+              "unit": "g"
+            },
+            {
+              "key": "loss_on_drying_pct",
+              "label": "Loss on drying",
+              "value": 77.6862,
+              "unit": "%"
+            },
+            {
+              "key": "moisture_pct",
+              "label": "Moisture left",
+              "value": 0.5,
+              "unit": "%"
+            }
+          ],
+          "expected_check": [
+            {
+              "key": "product_g",
+              "expected": 8.71052,
+              "observed": 8.71052,
+              "within": true
+            },
+            {
+              "key": "water_removed_g",
+              "expected": 30.3259,
+              "observed": 30.3259,
+              "within": true
+            }
+          ],
+          "series": [],
+          "narrative": "30.3 g of water has gone and 8.711 g of solid is left. It came out of solution as the water left.",
+          "run_id": "run_206ef33a8fec41eb",
+          "refusal": null,
+          "evidence": {
+            "evidence_class": "APPROXIMATION_MODEL",
+            "model": "Drying mass balance",
+            "sources": [],
+            "assumptions": [
+              "Drying stops at the moisture you set; nothing decomposes."
+            ],
+            "limits": [
+              "Drying time and oven temperature are not simulated."
+            ]
+          }
+        }
+      },
+      "vessels": {
+        "beaker": {
+          "label": "Beaker",
+          "kind": "beaker",
+          "capacity_ml": 100.0,
+          "temperature_c": 60.0,
+          "liquid_ml": 0.0,
+          "volume_basis": "none",
+          "solid_g": 0,
+          "total_mass_g": 0,
+          "fill_fraction": 0.0,
+          "phase_state": "empty",
+          "ph": null,
+          "contents": []
+        },
+        "filter": {
+          "label": "Filter paper",
+          "kind": "filter_cake",
+          "capacity_ml": 50.0,
+          "temperature_c": 60.0,
+          "liquid_ml": 1.311,
+          "volume_basis": "cited_correlation",
+          "solid_g": 6.0,
+          "total_mass_g": 7.5,
+          "fill_fraction": 0.1462,
+          "phase_state": "slurry_solid_liquid",
+          "ph": null,
+          "contents": [
+            {
+              "name": "calcium carbonate",
+              "phase": "solid",
+              "mass_g": 6.0,
+              "moles": 0.059948
+            },
+            {
+              "name": "water",
+              "phase": "liquid",
+              "mass_g": 1.167,
+              "moles": 0.064777
+            },
+            {
+              "name": "sodium chloride",
+              "phase": "dissolved",
+              "mass_g": 0.333,
+              "moles": 0.005698
+            }
+          ]
+        },
+        "filtrate": {
+          "label": "Evaporating dish",
+          "kind": "evaporating_dish",
+          "capacity_ml": 100.0,
+          "temperature_c": 60.0,
+          "liquid_ml": 0.0,
+          "volume_basis": "none",
+          "solid_g": 0,
+          "total_mass_g": 0,
+          "fill_fraction": 0.0,
+          "phase_state": "empty",
+          "ph": null,
+          "contents": []
+        },
+        "recovered": {
+          "label": "Watch glass",
+          "kind": "watch_glass",
+          "capacity_ml": 50.0,
+          "temperature_c": 25.0,
+          "liquid_ml": 0.049,
+          "volume_basis": "cited_correlation",
+          "solid_g": 8.6513,
+          "total_mass_g": 8.7105,
+          "fill_fraction": 0.0809,
+          "phase_state": "slurry_solid_liquid",
+          "ph": null,
+          "contents": [
+            {
+              "name": "water",
+              "phase": "liquid",
+              "mass_g": 0.0436,
+              "moles": 0.002418
+            },
+            {
+              "name": "sodium chloride",
+              "phase": "dissolved",
+              "mass_g": 0.0157,
+              "moles": 0.000268
+            },
+            {
+              "name": "sodium chloride",
+              "phase": "solid",
+              "mass_g": 8.6513,
+              "moles": 0.148029
+            }
+          ]
+        }
+      },
+      "conservation": {
+        "charged_g": 46.5364,
+        "in_vessels_g": 16.210519,
+        "removed_as_vapor_g": 30.325881,
+        "residual_g": 0.0,
+        "ok": true
+      },
+      "timeline": [
+        {
+          "at_utc": "2026-12-23T03:17:28.394943+00:00",
+          "actor": "you",
+          "mode": "hybrid",
+          "event": "started",
+          "detail": "Started \u201cSeparate sodium chloride from calcium carbonate\u201d."
+        },
+        {
+          "at_utc": "2026-12-23T03:17:28.480333+00:00",
+          "actor": "vlab",
+          "mode": "hybrid",
+          "event": "done",
+          "detail": "Weigh 9 g of sodium chloride. The balance reads 9 g of sodium chloride, which is 0.154 mol. The beaker now holds 9 g.",
+          "step_id": "s1_charge",
+          "run_id": "run_6ecba88d927b440b"
+        },
+        {
+          "at_utc": "2026-12-23T03:17:28.586953+00:00",
+          "actor": "vlab",
+          "mode": "hybrid",
+          "event": "done",
+          "detail": "Weigh 6 g of calcium carbonate. The balance reads 6 g of calcium carbonate, which is 0.0599 mol. The beaker now holds 15 g.",
+          "step_id": "s2_charge",
+          "run_id": "run_07b5866df8d5467f"
+        },
+        {
+          "at_utc": "2026-12-23T03:17:28.651624+00:00",
+          "actor": "vlab",
+          "mode": "hybrid",
+          "event": "done",
+          "detail": "Measure 31.54 g of water. The balance reads 31.54 g of water, which is 1.75 mol. The beaker now holds 46.54 g.",
+          "step_id": "s3_charge",
+          "run_id": "run_83653ff688004f6a"
+        },
+        {
+          "at_utc": "2026-12-23T03:17:28.738847+00:00",
+          "actor": "you",
+          "mode": "hybrid",
+          "event": "done",
+          "detail": "Warm to 60 \u00b0C and stir. The beaker is now at 60 \u00b0C. That takes about 5.07 kJ of heat. 9 g of sodium chloride has dissolved; the calcium carbonate has not.",
+          "step_id": "s4_set_temperature",
+          "run_id": "run_1e8c497c7c2a4f69"
+        },
+        {
+          "at_utc": "2026-12-23T03:17:28.830543+00:00",
+          "actor": "you",
+          "mode": "hybrid",
+          "event": "done",
+          "detail": "Filter off the calcium carbonate. The filter holds 7.5 g: 6 g of solid, still wet with 1.5 g of liquid. 39.04 g ran through.",
+          "step_id": "s5_filter",
+          "run_id": "run_0c4bfc9123aa451e"
+        },
+        {
+          "at_utc": "2026-12-23T03:17:28.879512+00:00",
+          "actor": "vlab",
+          "mode": "hybrid",
+          "event": "done",
+          "detail": "Boil the water away and weigh the sodium chloride. 30.3 g of water has gone and 8.711 g of solid is left. It came out of solution as the water left.",
+          "step_id": "s6_dry",
+          "run_id": "run_206ef33a8fec41eb"
+        }
+      ],
+      "result": {
+        "headline": "You recovered 8.667 g of sodium chloride, 96.3% of what was in the mixture.",
+        "findings": [
+          {
+            "label": "Sodium chloride recovered",
+            "value": 8.667,
+            "unit": "g",
+            "meaning": "What was left when the water had gone."
+          },
+          {
+            "label": "Sodium chloride left on the calcium carbonate",
+            "value": 0.33303,
+            "unit": "g",
+            "meaning": "It was dissolved in the water that stayed on the calcium carbonate. Rinsing with a little clean water would recover most of it."
+          }
+        ],
+        "limits": [
+          "Weighing error is not simulated.",
+          "Heating and stirring time are not simulated: the result is the state once nothing changes any more.",
+          "Nucleation, crystal size, supersaturation and trapped liquid are not simulated.",
+          "Filtration speed, pressure and particle size are not simulated.",
+          "The solid is not washed.",
+          "Drying time and oven temperature are not simulated."
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "objective": "React 40 mL of 0.1 M calcium chloride with 40 mL of 0.1 M sodium carbonate, then filter the precipitate",
+  "http": 200,
+  "body": {
+    "workflow_id": "wf_4a8fbef8ebb1260b",
+    "objective": "React 40 mL of 0.1 M calcium chloride with 40 mL of 0.1 M sodium carbonate, then filter the precipitate",
+    "title": "React calcium chloride with sodium carbonate",
+    "family": "reaction",
+    "support": "PARTIAL",
+    "summary": "Two substances in the same water either swap partners or pass a proton, and what comes out is decided by the cited constants: which proton transfer is downhill, what will not stay dissolved, and what leaves as gas.",
+    "questions": [],
+    "gaps": [
+      {
+        "what": "Measure 40 mL of 0.1 mol/L sodium carbonate",
+        "why": "The beaker already holds something. Use a clean one."
+      },
+      {
+        "what": "Filtering",
+        "why": "You asked for this, but no step in this experiment does it."
+      }
+    ],
+    "alternatives": [],
+    "materials": [
+      {
+        "name": "calcium chloride",
+        "formula": "CaCl2",
+        "smiles": "[Ca+2].[Cl-].[Cl-]",
+        "cas": "10043-52-4",
+        "phase": "liquid",
+        "role": "reagent",
+        "amount": {
+          "value": 0.443936,
+          "unit": "g"
+        },
+        "how_calculated": "0.1 mol/L of 40 mL.",
+        "sources": [],
+        "hazard_status": "CAUTION",
+        "hazard_statements": [
+          {
+            "code": "H303",
+            "text": "May be harmful if swallowed"
+          },
+          {
+            "code": "H314",
+            "text": "Causes severe skin burns and eye damage"
+          },
+          {
+            "code": "H335",
+            "text": "May cause respiratory irritation"
+          }
+        ]
+      },
+      {
+        "name": "sodium carbonate",
+        "formula": "Na2CO3",
+        "smiles": "O=C([O-])[O-].[Na+].[Na+]",
+        "cas": "497-19-8",
+        "phase": "liquid",
+        "role": "reagent",
+        "amount": {
+          "value": 0.423952,
+          "unit": "g"
+        },
+        "how_calculated": "0.1 mol/L of 40 mL.",
+        "sources": [],
+        "hazard_status": "CAUTION",
+        "hazard_statements": [
+          {
+            "code": "H319",
+            "text": "Causes serious eye irritation"
+          }
+        ]
+      }
+    ],
+    "equipment": [
+      {
+        "equipment_id": "volumetric_flask",
+        "kind": "volumetric_flask",
+        "label": "Volumetric flask",
+        "purpose": "Holds an exact volume when filled to its mark"
+      },
+      {
+        "equipment_id": "beaker_hotplate",
+        "kind": "beaker_hotplate",
+        "label": "Beaker on a stirring hotplate",
+        "purpose": "Heats, cools and stirs"
+      }
+    ],
+    "vessels": [
+      {
+        "vessel_id": "beaker",
+        "label": "Beaker",
+        "kind": "beaker",
+        "capacity_ml": 150.0
+      }
+    ],
+    "steps": [
+      {
+        "step_id": "s1_charge_solution",
+        "order": 1,
+        "operation": "charge_solution",
+        "title": "Measure 40 mL of 0.1 mol/L calcium chloride",
+        "why": "This is one of the two reagents.",
+        "instructions": [
+          "Pour 40 mL into the vessel."
+        ],
+        "parameters": [
+          {
+            "key": "volume_ml",
+            "label": "Amount",
+            "value": 40.0,
+            "unit": "mL",
+            "min": 8.0,
+            "max": 120.0,
+            "step": 0.1,
+            "editable": true,
+            "help": ""
+          }
+        ],
+        "equipment_id": "volumetric_flask",
+        "vessel_id": "beaker",
+        "target_vessel_id": null,
+        "expected": [
+          {
+            "key": "volume_ml",
+            "label": "Volume",
+            "value": 40.0,
+            "unit": "mL"
+          }
+        ],
+        "watch_for": "The liquid level.",
+        "done_when": "The measured amount is in the vessel.",
+        "hybrid_actor": "vlab",
+        "status": "READY",
+        "blockers": [],
+        "evidence": {
+          "evidence_class": "CITED_REFERENCE",
+          "model": "Solution density and amount of substance",
+          "sources": [
+            "M. Laliberte, J. Chem. Eng. Data 54, 1725 (2009), doi:10.1021/je8008123, coefficients and validity windows as distributed with thermo.electrochem"
+          ],
+          "assumptions": [
+            "the flask holds its nominal volume at 25 C",
+            "the solute is pure and dry"
+          ],
+          "limits": [
+            "The stock solution is taken to be exactly the stated strength."
+          ],
+          "uncertainty": {
+            "model": "Solution density and amount of substance",
+            "applicability": {
+              "status": "NOT_ESTABLISHED",
+              "reasons": [
+                "The stock solution is taken to be exactly the stated strength."
+              ],
+              "cited_sources": [
+                "M. Laliberte, J. Chem. Eng. Data 54, 1725 (2009), doi:10.1021/je8008123, coefficients and validity windows as distributed with thermo.electrochem"
+              ],
+              "declared_domain": null
+            },
+            "uncertainty": null,
+            "uncertainty_status": "NONE_CITED",
+            "statement": "VLab worked this out with Solution density and amount of substance. How far this can be trusted is not established here: the stock solution is taken to be exactly the stated strength.. This is a model result; no uncertainty is cited for it.",
+            "value": null
+          }
+        }
+      },
+      {
+        "step_id": "s2_charge_solution",
+        "order": 2,
+        "operation": "charge_solution",
+        "title": "Measure 40 mL of 0.1 mol/L sodium carbonate",
+        "why": "This is one of the two reagents.",
+        "instructions": [
+          "Pour 40 mL into the vessel."
+        ],
+        "parameters": [
+          {
+            "key": "volume_ml",
+            "label": "Amount",
+            "value": 40.0,
+            "unit": "mL",
+            "min": 8.0,
+            "max": 120.0,
+            "step": 0.1,
+            "editable": true,
+            "help": ""
+          }
+        ],
+        "equipment_id": "volumetric_flask",
+        "vessel_id": "beaker",
+        "target_vessel_id": null,
+        "expected": [],
+        "watch_for": "The liquid level.",
+        "done_when": "The measured amount is in the vessel.",
+        "hybrid_actor": "vlab",
+        "status": "BLOCKED",
+        "blockers": [
+          "The beaker already holds something. Use a clean one."
+        ],
+        "evidence": {
+          "evidence_class": null,
+          "model": null,
+          "sources": [],
+          "assumptions": [],
+          "limits": [],
+          "uncertainty": null
+        }
+      },
+      {
+        "step_id": "s3_react",
+        "order": 3,
+        "operation": "react",
+        "title": "Combine the reagents and watch what happens",
+        "why": "This is the reaction itself. VLab works out the products from the balanced equation and the cited data.",
+        "instructions": [
+          "Add the second reagent to the first.",
+          "Stir and watch for bubbles, cloudiness or a solid settling."
+        ],
+        "parameters": [],
+        "equipment_id": "beaker_hotplate",
+        "vessel_id": "beaker",
+        "target_vessel_id": null,
+        "expected": [],
+        "watch_for": "Bubbles, a colour change, or a solid appearing.",
+        "done_when": "Nothing more changes.",
+        "hybrid_actor": "you",
+        "status": "BLOCKED",
+        "blockers": [
+          "This step follows \u201cMeasure 40 mL of 0.1 mol/L sodium carbonate\u201d, which cannot run."
+        ],
+        "evidence": {
+          "evidence_class": null,
+          "model": null,
+          "sources": [],
+          "assumptions": [],
+          "limits": [],
+          "uncertainty": null
+        }
+      }
+    ],
+    "reading_notes": [],
+    "hazards": {
+      "overall": "CAUTION",
+      "materials": [
+        {
+          "name": "calcium chloride",
+          "status": "CAUTION",
+          "signal_word": "Danger",
+          "statements": [
+            {
+              "code": "H303",
+              "text": "May be harmful if swallowed",
+              "hazard_class": "Acute toxicity, oral"
+            },
+            {
+              "code": "H314",
+              "text": "Causes severe skin burns and eye damage",
+              "hazard_class": "Skin corrosion"
+            },
+            {
+              "code": "H335",
+              "text": "May cause respiratory irritation",
+              "hazard_class": "Specific target organ toxicity, single exposure (respiratory irritation)"
+            }
+          ],
+          "handling": [
+            "Corrosive: chemical splash goggles, suitable gloves and a lab coat; emergency eyewash at hand.",
+            "Toxic or harmful: never taste or smell; no food or drink nearby; wash hands afterwards.",
+            "Vapour or dust is harmful: work in a fume hood.",
+            "Read the supplier's safety data sheet first."
+          ],
+          "source": {
+            "title": "ICSC 1184 - Calcium chloride (anhydrous) (ILO/WHO International Chemical Safety Card, June 2012)",
+            "url": "https://chemicalsafety.ilo.org/dyn/icsc/showcard.display?p_card_id=1184&p_version=2&p_lang=en",
+            "retrieved_utc": "2026-12-22"
+          },
+          "additional_sources": [],
+          "identified_as": "calcium chloride",
+          "identified_by": [
+            "CAS number",
+            "name",
+            "structure"
+          ],
+          "notes": [
+            "Concentration '1.103 % w/w' was not used to lower any hazard: no cited concentration limit applies, so it is screened as the listed substance."
+          ],
+          "other_classifications": []
+        },
+        {
+          "name": "sodium carbonate",
+          "status": "CAUTION",
+          "signal_word": "Warning",
+          "statements": [
+            {
+              "code": "H319",
+              "text": "Causes serious eye irritation",
+              "hazard_class": "Eye irritation"
+            }
+          ],
+          "handling": [
+            "Irritant: eye protection and gloves; rinse splashes off with plenty of water.",
+            "Read the supplier's safety data sheet first."
+          ],
+          "source": {
+            "title": "ICSC 1135 - Sodium carbonate (anhydrous) (ILO/WHO International Chemical Safety Card, April 2024)",
+            "url": "https://chemicalsafety.ilo.org/dyn/icsc/showcard.display?p_card_id=1135&p_version=2&p_lang=en",
+            "retrieved_utc": "2026-12-22"
+          },
+          "additional_sources": [],
+          "identified_as": "sodium carbonate",
+          "identified_by": [
+            "CAS number",
+            "name",
+            "structure"
+          ],
+          "notes": [],
+          "other_classifications": []
+        },
+        {
+          "name": "water",
+          "status": "NO_HAZARD_STATEMENTS_FOUND",
+          "signal_word": null,
+          "statements": [],
+          "handling": [],
+          "source": {
+            "title": "Airgas safety data sheet 001130 - Water (revision 2021-10-11): not classified",
+            "url": "https://www.airgas.com/msds/001130.pdf",
+            "retrieved_utc": "2026-12-22"
+          },
+          "additional_sources": [],
+          "identified_as": "water",
+          "identified_by": [
+            "name"
+          ],
+          "notes": [],
+          "other_classifications": []
+        }
+      ],
+      "incompatibilities": [],
+      "scope_note": "Hazard screen scope: published GHS hazard statements (physical, health, environmental), the chemical-weapons firewall, listing as a restricted explosives precursor (EU 2019/1148 Annex I) and a fixed set of reactive-group incompatibilities. It does not assess exposure, dose, scale, decomposition products, pressure, equipment, mixtures or reaction products, and it is not a risk assessment. An empty result means only that no hazard statement was found in the cited record. Concentration is not used to lower a hazard unless a cited limit is shown. This is for virtual procedures: consult the supplier's safety data sheet before handling anything physically.",
+      "withhold_guidance": false,
+      "reasons": [
+        "water: named in a vessel but missing from the material list; it was screened by name."
+      ]
+    },
+    "report": null,
+    "disclosures": [],
+    "notice": "This is a virtual procedure. It teaches how the experiment works and what the models predict. It has not been reviewed as a procedure for a physical laboratory.",
+    "scale_g": null
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "checks": [
+    {
+      "check": "KCl: c V M = .2*.125*74.551 g",
+      "expected": 1.8637750000000002,
+      "observed": 1.86378,
+      "tolerance": 1e-05,
+      "pass_check": true
+    },
+    {
+      "check": "KCl unit equivalence, 200 mM and .125 L",
+      "expected": 1.86378,
+      "observed": 1.86378,
+      "tolerance": 1e-08,
+      "pass_check": true
+    },
+    {
+      "check": "Synonym, .125 M*.080 L*74.551",
+      "expected": 0.74551,
+      "observed": 0.74551,
+      "tolerance": 1e-05,
+      "pass_check": true
+    },
+    {
+      "check": "Hydrate: .1*.100*246.473",
+      "expected": 2.4647300000000008,
+      "observed": 2.46473,
+      "tolerance": 1e-05,
+      "pass_check": true
+    },
+    {
+      "check": "Sucrose mass fraction .075*240",
+      "expected": 18.0,
+      "observed": 18.0,
+      "tolerance": 1e-08,
+      "pass_check": true
+    },
+    {
+      "check": "Water balance for sucrose",
+      "expected": 222,
+      "observed": 222.0,
+      "tolerance": 1e-08,
+      "pass_check": true
+    },
+    {
+      "check": "Dilution, added water 60*.20/.08-60",
+      "expected": 90.0,
+      "observed": 90.0,
+      "tolerance": 1e-08,
+      "pass_check": true
+    },
+    {
+      "check": "Acetate buffer total amount per final volume",
+      "expected": 0.02,
+      "observed": 0.01999997405899281,
+      "tolerance": 1e-06,
+      "pass_check": true
+    },
+    {
+      "check": "Acetate buffer using independently cited pKa 4.756",
+      "expected": 4.8,
+      "observed": 4.845318805257013,
+      "difference": 0.04531880525701304,
+      "note": "Ideal concentration-ratio sanity check only. This is NOT evidence of a defect: bench_physics solution_ph and buffer_recipe explicitly use Davies activity coefficients on the molality scale; non-ideality can account for the difference. No independent reproduction of full activity calculation was performed."
+    },
+    {
+      "check": "Constant-cp thermal sanity check (tolerance covers varying cp)",
+      "expected": 35.0,
+      "observed": 35.0007,
+      "tolerance": 0.05,
+      "pass_check": true
+    },
+    {
+      "check": "Completed KCl mass accounting",
+      "expected": 125.79068,
+      "observed": 125.79068,
+      "tolerance": 1e-06,
+      "pass_check": true
+    },
+    {
+      "check": "Separation total mass incl vapor",
+      "expected": 46.5364,
+      "observed": 46.5364,
+      "tolerance": 2e-06,
+      "pass_check": true
+    }
+  ],
+  "git_head": "d7db6b1d62d90054959618e56e363d8862751657",
+  "git_status": "",
+  "shared_venv_check": "shared venv clean (standalone script exit 0)",
+  "note": "Independent arithmetic uses saved API outputs; agreement checks numerical bookkeeping, not physical validation."
+}

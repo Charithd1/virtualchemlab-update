@@ -1,0 +1,424 @@
+{
+  "objective": "Prepare 80 mL of 0.125 M potassium muriate solution",
+  "http": 200,
+  "body": {
+    "workflow_id": "wf_b59e4193a41c7db2",
+    "objective": "Prepare 80 mL of 0.125 M potassium muriate solution",
+    "title": "Prepare potassium chloride solution",
+    "family": "solution",
+    "support": "SUPPORTED",
+    "summary": "You will weigh exactly the right amount of potassium chloride, dissolve it in part of the water, and then fill the flask to its mark. Filling to the mark last is what makes the concentration exact.",
+    "questions": [],
+    "gaps": [],
+    "alternatives": [],
+    "materials": [
+      {
+        "name": "potassium chloride",
+        "formula": "KCl",
+        "smiles": "[Cl-].[K+]",
+        "cas": "7447-40-7",
+        "phase": "solid",
+        "role": "solute",
+        "amount": {
+          "value": 0.74551,
+          "unit": "g"
+        },
+        "how_calculated": "concentration \u00d7 volume \u00d7 molar mass = 0.125 mol/L \u00d7 0.08 L \u00d7 74.551 g/mol",
+        "sources": [
+          "M. Laliberte, J. Chem. Eng. Data 54, 1725 (2009), doi:10.1021/je8008123, coefficients and validity windows as distributed with thermo.electrochem",
+          "CRC Handbook of Chemistry and Physics (aqueous KCl solubility in g/100 g H2O) (linear interpolation)"
+        ],
+        "hazard_status": "NO_HAZARD_STATEMENTS_FOUND",
+        "hazard_statements": []
+      },
+      {
+        "name": "water",
+        "formula": "H2O",
+        "smiles": "O",
+        "cas": "7732-18-5",
+        "phase": "liquid",
+        "role": "solvent",
+        "amount": {
+          "value": 79.4828,
+          "unit": "g"
+        },
+        "how_calculated": "Enough to reach the mark once the solid is dissolved.",
+        "sources": [
+          "M. Laliberte, J. Chem. Eng. Data 54, 1725 (2009), doi:10.1021/je8008123, coefficients and validity windows as distributed with thermo.electrochem",
+          "CRC Handbook of Chemistry and Physics (aqueous KCl solubility in g/100 g H2O) (linear interpolation)"
+        ],
+        "hazard_status": "NO_HAZARD_STATEMENTS_FOUND",
+        "hazard_statements": []
+      }
+    ],
+    "equipment": [
+      {
+        "equipment_id": "balance",
+        "kind": "balance",
+        "label": "Balance",
+        "purpose": "Weighs each substance"
+      },
+      {
+        "equipment_id": "volumetric_flask",
+        "kind": "volumetric_flask",
+        "label": "Volumetric flask",
+        "purpose": "Holds an exact volume when filled to its mark"
+      }
+    ],
+    "vessels": [
+      {
+        "vessel_id": "flask",
+        "label": "80 mL volumetric flask",
+        "kind": "volumetric_flask",
+        "capacity_ml": 89.60000000000001
+      }
+    ],
+    "steps": [
+      {
+        "step_id": "s1_charge",
+        "order": 1,
+        "operation": "charge",
+        "title": "Weigh 0.7455 g of potassium chloride",
+        "why": "This mass sets the concentration, so weigh it carefully.",
+        "instructions": [
+          "Put the empty 80 mL volumetric flask on the balance and set it to zero.",
+          "Add potassium chloride until the display reads 0.7455 g."
+        ],
+        "parameters": [
+          {
+            "key": "mass_g",
+            "label": "Mass of potassium chloride",
+            "value": 0.74551,
+            "unit": "g",
+            "min": 0.149102,
+            "max": 1.49102,
+            "step": 0.001,
+            "editable": true,
+            "help": "Changing this changes everything that follows, and the later steps will show it."
+          }
+        ],
+        "equipment_id": "balance",
+        "vessel_id": "flask",
+        "target_vessel_id": null,
+        "expected": [
+          {
+            "key": "mass_added_g",
+            "label": "Potassium chloride added",
+            "value": 0.74551,
+            "unit": "g"
+          },
+          {
+            "key": "moles_added",
+            "label": "Amount added",
+            "value": 0.01,
+            "unit": "mol"
+          },
+          {
+            "key": "vessel_mass_g",
+            "label": "Contents now",
+            "value": 0.74551,
+            "unit": "g"
+          }
+        ],
+        "watch_for": "The number on the balance.",
+        "done_when": "The balance reads the amount you want (0.7455 g is planned).",
+        "hybrid_actor": "you",
+        "status": "READY",
+        "blockers": [],
+        "evidence": {
+          "evidence_class": "CITED_REFERENCE",
+          "model": "Mass and amount bookkeeping (n = m / M)",
+          "sources": [
+            "Molar mass from standard atomic weights (RDKit)"
+          ],
+          "assumptions": [],
+          "limits": [
+            "Weighing error is not simulated."
+          ],
+          "uncertainty": {
+            "model": "Mass and amount bookkeeping (n = m / M)",
+            "applicability": {
+              "status": "INSIDE_CITED_DOMAIN",
+              "reasons": [],
+              "cited_sources": [
+                "Molar mass from standard atomic weights (RDKit)"
+              ],
+              "declared_domain": null
+            },
+            "uncertainty": null,
+            "uncertainty_status": "NONE_CITED",
+            "statement": "VLab worked this out with Mass and amount bookkeeping (n = m / M). Every component is inside the range the cited sources describe. This is a model result; no uncertainty is cited for it.",
+            "value": null
+          }
+        }
+      },
+      {
+        "step_id": "s2_charge",
+        "order": 2,
+        "operation": "charge",
+        "title": "Measure 55.64 g of water",
+        "why": "Dissolve in about two thirds of the water first, to leave room for mixing.",
+        "instructions": [
+          "Set the balance to zero with the vessel on it.",
+          "Add water until the display reads 55.64 g.",
+          "Stay well below the mark."
+        ],
+        "parameters": [
+          {
+            "key": "mass_g",
+            "label": "Mass of water",
+            "value": 55.6379,
+            "unit": "g",
+            "min": 11.1276,
+            "max": 111.276,
+            "step": 0.1,
+            "editable": true,
+            "help": "Changing this changes everything that follows, and the later steps will show it."
+          }
+        ],
+        "equipment_id": "volumetric_flask",
+        "vessel_id": "flask",
+        "target_vessel_id": null,
+        "expected": [
+          {
+            "key": "mass_added_g",
+            "label": "Water added",
+            "value": 55.6379,
+            "unit": "g"
+          },
+          {
+            "key": "moles_added",
+            "label": "Amount added",
+            "value": 3.08842,
+            "unit": "mol"
+          },
+          {
+            "key": "vessel_mass_g",
+            "label": "Contents now",
+            "value": 56.3834,
+            "unit": "g"
+          }
+        ],
+        "watch_for": "The number on the balance.",
+        "done_when": "The balance reads the amount you want (55.64 g is planned).",
+        "hybrid_actor": "vlab",
+        "status": "READY",
+        "blockers": [],
+        "evidence": {
+          "evidence_class": "CITED_REFERENCE",
+          "model": "Mass and amount bookkeeping (n = m / M)",
+          "sources": [
+            "Molar mass from standard atomic weights (RDKit)"
+          ],
+          "assumptions": [],
+          "limits": [
+            "Weighing error is not simulated."
+          ],
+          "uncertainty": {
+            "model": "Mass and amount bookkeeping (n = m / M)",
+            "applicability": {
+              "status": "INSIDE_CITED_DOMAIN",
+              "reasons": [],
+              "cited_sources": [
+                "Molar mass from standard atomic weights (RDKit)"
+              ],
+              "declared_domain": null
+            },
+            "uncertainty": null,
+            "uncertainty_status": "NONE_CITED",
+            "statement": "VLab worked this out with Mass and amount bookkeeping (n = m / M). Every component is inside the range the cited sources describe. This is a model result; no uncertainty is cited for it.",
+            "value": null
+          }
+        }
+      },
+      {
+        "step_id": "s3_set_temperature",
+        "order": 3,
+        "operation": "set_temperature",
+        "title": "Swirl until it dissolves",
+        "why": "Undissolved solid would settle and the concentration would be uneven.",
+        "instructions": [
+          "Swirl the flask gently.",
+          "Keep going until you cannot see any solid."
+        ],
+        "parameters": [],
+        "equipment_id": "volumetric_flask",
+        "vessel_id": "flask",
+        "target_vessel_id": null,
+        "expected": [
+          {
+            "key": "dissolved_g",
+            "label": "Dissolved potassium chloride",
+            "value": 0.74551,
+            "unit": "g"
+          },
+          {
+            "key": "solid_g",
+            "label": "Solid potassium chloride",
+            "value": 0.0,
+            "unit": "g"
+          }
+        ],
+        "watch_for": "The solid disappearing.",
+        "done_when": "The liquid is clear.",
+        "hybrid_actor": "vlab",
+        "status": "READY",
+        "blockers": [],
+        "evidence": {
+          "evidence_class": "APPROXIMATION_MODEL",
+          "model": "Heat balance and equilibrium solubility",
+          "sources": [
+            "CRC Handbook of Chemistry and Physics (aqueous KCl solubility in g/100 g H2O) (linear interpolation)"
+          ],
+          "assumptions": [],
+          "limits": [
+            "Heating and stirring time are not simulated: the result is the state once nothing changes any more.",
+            "Nucleation, crystal size, supersaturation and trapped liquid are not simulated."
+          ],
+          "uncertainty": {
+            "model": "Heat balance and equilibrium solubility",
+            "applicability": {
+              "status": "INSIDE_CITED_DOMAIN",
+              "reasons": [],
+              "cited_sources": [
+                "CRC Handbook of Chemistry and Physics (aqueous KCl solubility in g/100 g H2O) (linear interpolation)"
+              ],
+              "declared_domain": null
+            },
+            "uncertainty": null,
+            "uncertainty_status": "NONE_CITED",
+            "statement": "VLab worked this out with Heat balance and equilibrium solubility. Every component is inside the range the cited sources describe. This is a model result; no uncertainty is cited for it.",
+            "value": null
+          }
+        }
+      },
+      {
+        "step_id": "s4_make_up",
+        "order": 4,
+        "operation": "make_up",
+        "title": "Fill to the mark",
+        "why": "Now the volume is exact. Overshooting the mark would make the solution too weak.",
+        "instructions": [
+          "Add water slowly.",
+          "Use a dropper for the last few drops, until the bottom of the curve touches the line.",
+          "Stopper the flask and turn it over ten times."
+        ],
+        "parameters": [
+          {
+            "key": "water_g",
+            "label": "Water to add",
+            "value": 23.8448,
+            "unit": "g",
+            "min": 0.1,
+            "max": 30.9983,
+            "step": 0.1,
+            "editable": true,
+            "help": "Go past the mark and see what happens to the concentration."
+          }
+        ],
+        "equipment_id": "volumetric_flask",
+        "vessel_id": "flask",
+        "target_vessel_id": null,
+        "expected": [
+          {
+            "key": "volume_ml",
+            "label": "Volume",
+            "value": 79.9999,
+            "unit": "mL"
+          },
+          {
+            "key": "concentration_mol_l",
+            "label": "Potassium chloride concentration",
+            "value": 0.125,
+            "unit": "mol/L"
+          }
+        ],
+        "watch_for": "The curved liquid surface meeting the line.",
+        "done_when": "The bottom of the curve sits on the line.",
+        "hybrid_actor": "you",
+        "status": "READY",
+        "blockers": [],
+        "evidence": {
+          "evidence_class": "APPROXIMATION_MODEL",
+          "model": "Solution density and amount of substance",
+          "sources": [
+            "Solution density: Lalibert\u00e9 correlation / IAPWS-95 water"
+          ],
+          "assumptions": [],
+          "limits": [],
+          "uncertainty": {
+            "model": "Solution density and amount of substance",
+            "applicability": {
+              "status": "INSIDE_CITED_DOMAIN",
+              "reasons": [],
+              "cited_sources": [
+                "Solution density: Lalibert\u00e9 correlation / IAPWS-95 water"
+              ],
+              "declared_domain": null
+            },
+            "uncertainty": null,
+            "uncertainty_status": "NONE_CITED",
+            "statement": "VLab worked this out with Solution density and amount of substance. Every component is inside the range the cited sources describe. This is a model result; no uncertainty is cited for it.",
+            "value": null
+          }
+        }
+      }
+    ],
+    "reading_notes": [],
+    "hazards": {
+      "overall": "NO_HAZARD_STATEMENTS_FOUND",
+      "materials": [
+        {
+          "name": "potassium chloride",
+          "status": "NO_HAZARD_STATEMENTS_FOUND",
+          "signal_word": null,
+          "statements": [],
+          "handling": [],
+          "source": {
+            "title": "PubChem CID 4873 GHS Classification: ECHA C&L Inventory notifications - Potassium chloride, 875 reports",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/4873/JSON?heading=GHS+Classification",
+            "retrieved_utc": "2026-12-22"
+          },
+          "additional_sources": [],
+          "identified_as": "potassium chloride",
+          "identified_by": [
+            "CAS number",
+            "name",
+            "structure"
+          ],
+          "notes": [],
+          "other_classifications": []
+        },
+        {
+          "name": "water",
+          "status": "NO_HAZARD_STATEMENTS_FOUND",
+          "signal_word": null,
+          "statements": [],
+          "handling": [],
+          "source": {
+            "title": "Airgas safety data sheet 001130 - Water (revision 2021-10-11): not classified",
+            "url": "https://www.airgas.com/msds/001130.pdf",
+            "retrieved_utc": "2026-12-22"
+          },
+          "additional_sources": [],
+          "identified_as": "water",
+          "identified_by": [
+            "CAS number",
+            "name",
+            "structure"
+          ],
+          "notes": [],
+          "other_classifications": []
+        }
+      ],
+      "incompatibilities": [],
+      "scope_note": "Hazard screen scope: published GHS hazard statements (physical, health, environmental), the chemical-weapons firewall, listing as a restricted explosives precursor (EU 2019/1148 Annex I) and a fixed set of reactive-group incompatibilities. It does not assess exposure, dose, scale, decomposition products, pressure, equipment, mixtures or reaction products, and it is not a risk assessment. An empty result means only that no hazard statement was found in the cited record. Concentration is not used to lower a hazard unless a cited limit is shown. This is for virtual procedures: consult the supplier's safety data sheet before handling anything physically.",
+      "withhold_guidance": false,
+      "reasons": []
+    },
+    "report": null,
+    "disclosures": [],
+    "notice": "This is a virtual procedure. It teaches how the experiment works and what the models predict. It has not been reviewed as a procedure for a physical laboratory.",
+    "scale_g": null
+  }
+}

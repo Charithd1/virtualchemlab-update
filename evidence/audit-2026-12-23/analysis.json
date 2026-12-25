@@ -1,0 +1,414 @@
+{
+  "objective": "Measure the density and refractive index of a 15 wt% glycerol solution",
+  "http": 200,
+  "body": {
+    "workflow_id": "wf_25b826738b4a7e03",
+    "objective": "Measure the density and refractive index of a 15 wt% glycerol solution",
+    "title": "Prepare glycerol solution",
+    "family": "solution",
+    "support": "PARTIAL",
+    "summary": "You will weigh the water and the glycerol, and stir them together until the liquid is the same throughout. Working by mass is simple and exact.",
+    "questions": [],
+    "gaps": [
+      {
+        "what": "Read the density",
+        "why": "VLab will not estimate a density it cannot cite: no cited density correlation for aqueous 'glycerol'."
+      }
+    ],
+    "alternatives": [],
+    "materials": [
+      {
+        "name": "glycerol",
+        "formula": "C3H8O3",
+        "smiles": "OCC(O)CO",
+        "cas": "56-81-5",
+        "phase": "liquid",
+        "role": "solute",
+        "amount": {
+          "value": 15.0,
+          "unit": "g"
+        },
+        "how_calculated": "15% of 100 g.",
+        "sources": [],
+        "hazard_status": "NO_HAZARD_STATEMENTS_FOUND",
+        "hazard_statements": []
+      },
+      {
+        "name": "water",
+        "formula": "H2O",
+        "smiles": "O",
+        "cas": "7732-18-5",
+        "phase": "liquid",
+        "role": "solvent",
+        "amount": {
+          "value": 85.0,
+          "unit": "g"
+        },
+        "how_calculated": "The rest of the solution.",
+        "sources": [],
+        "hazard_status": "NO_HAZARD_STATEMENTS_FOUND",
+        "hazard_statements": []
+      }
+    ],
+    "equipment": [
+      {
+        "equipment_id": "balance",
+        "kind": "balance",
+        "label": "Balance",
+        "purpose": "Weighs each substance"
+      },
+      {
+        "equipment_id": "beaker_hotplate",
+        "kind": "beaker_hotplate",
+        "label": "Beaker on a stirring hotplate",
+        "purpose": "Heats, cools and stirs"
+      },
+      {
+        "equipment_id": "refractometer",
+        "kind": "refractometer",
+        "label": "Refractometer",
+        "purpose": "Reads how strongly a liquid bends light"
+      }
+    ],
+    "vessels": [
+      {
+        "vessel_id": "beaker",
+        "label": "Beaker",
+        "kind": "beaker",
+        "capacity_ml": 150.0
+      }
+    ],
+    "steps": [
+      {
+        "step_id": "s1_charge",
+        "order": 1,
+        "operation": "charge",
+        "title": "Measure 85 g of water",
+        "why": "Start with the water, so that the solid does not cake at the bottom.",
+        "instructions": [
+          "Put the empty beaker on the balance and set it to zero.",
+          "Add water until the display reads 85 g."
+        ],
+        "parameters": [
+          {
+            "key": "mass_g",
+            "label": "Mass of water",
+            "value": 85.0,
+            "unit": "g",
+            "min": 17.0,
+            "max": 170.0,
+            "step": 0.1,
+            "editable": true,
+            "help": "Changing this changes everything that follows, and the later steps will show it."
+          }
+        ],
+        "equipment_id": "balance",
+        "vessel_id": "beaker",
+        "target_vessel_id": null,
+        "expected": [
+          {
+            "key": "mass_added_g",
+            "label": "Water added",
+            "value": 85.0,
+            "unit": "g"
+          },
+          {
+            "key": "moles_added",
+            "label": "Amount added",
+            "value": 4.71829,
+            "unit": "mol"
+          },
+          {
+            "key": "vessel_mass_g",
+            "label": "Contents now",
+            "value": 85.0,
+            "unit": "g"
+          }
+        ],
+        "watch_for": "The number on the balance.",
+        "done_when": "The balance reads the amount you want (85 g is planned).",
+        "hybrid_actor": "vlab",
+        "status": "READY",
+        "blockers": [],
+        "evidence": {
+          "evidence_class": "CITED_REFERENCE",
+          "model": "Mass and amount bookkeeping (n = m / M)",
+          "sources": [
+            "Molar mass from standard atomic weights (RDKit)"
+          ],
+          "assumptions": [],
+          "limits": [
+            "Weighing error is not simulated."
+          ],
+          "uncertainty": {
+            "model": "Mass and amount bookkeeping (n = m / M)",
+            "applicability": {
+              "status": "INSIDE_CITED_DOMAIN",
+              "reasons": [],
+              "cited_sources": [
+                "Molar mass from standard atomic weights (RDKit)"
+              ],
+              "declared_domain": null
+            },
+            "uncertainty": null,
+            "uncertainty_status": "NONE_CITED",
+            "statement": "VLab worked this out with Mass and amount bookkeeping (n = m / M). Every component is inside the range the cited sources describe. This is a model result; no uncertainty is cited for it.",
+            "value": null
+          }
+        }
+      },
+      {
+        "step_id": "s2_charge",
+        "order": 2,
+        "operation": "charge",
+        "title": "Measure 15 g of glycerol",
+        "why": "This sets the strength of the solution.",
+        "instructions": [
+          "Set the balance to zero with the vessel on it.",
+          "Add glycerol until the display reads 15 g."
+        ],
+        "parameters": [
+          {
+            "key": "mass_g",
+            "label": "Mass of glycerol",
+            "value": 15.0,
+            "unit": "g",
+            "min": 3.0,
+            "max": 30.0,
+            "step": 0.1,
+            "editable": true,
+            "help": "Changing this changes everything that follows, and the later steps will show it."
+          }
+        ],
+        "equipment_id": "balance",
+        "vessel_id": "beaker",
+        "target_vessel_id": null,
+        "expected": [
+          {
+            "key": "mass_added_g",
+            "label": "Glycerol added",
+            "value": 15.0,
+            "unit": "g"
+          },
+          {
+            "key": "moles_added",
+            "label": "Amount added",
+            "value": 0.162877,
+            "unit": "mol"
+          },
+          {
+            "key": "vessel_mass_g",
+            "label": "Contents now",
+            "value": 100.0,
+            "unit": "g"
+          }
+        ],
+        "watch_for": "The number on the balance.",
+        "done_when": "The balance reads the amount you want (15 g is planned).",
+        "hybrid_actor": "you",
+        "status": "READY",
+        "blockers": [],
+        "evidence": {
+          "evidence_class": "CITED_REFERENCE",
+          "model": "Mass and amount bookkeeping (n = m / M)",
+          "sources": [
+            "Molar mass from standard atomic weights (RDKit)"
+          ],
+          "assumptions": [],
+          "limits": [
+            "Weighing error is not simulated."
+          ],
+          "uncertainty": {
+            "model": "Mass and amount bookkeeping (n = m / M)",
+            "applicability": {
+              "status": "INSIDE_CITED_DOMAIN",
+              "reasons": [],
+              "cited_sources": [
+                "Molar mass from standard atomic weights (RDKit)"
+              ],
+              "declared_domain": null
+            },
+            "uncertainty": null,
+            "uncertainty_status": "NONE_CITED",
+            "statement": "VLab worked this out with Mass and amount bookkeeping (n = m / M). Every component is inside the range the cited sources describe. This is a model result; no uncertainty is cited for it.",
+            "value": null
+          }
+        }
+      },
+      {
+        "step_id": "s3_set_temperature",
+        "order": 3,
+        "operation": "set_temperature",
+        "title": "Stir until it dissolves",
+        "why": "A solution is only finished when it is the same everywhere.",
+        "instructions": [
+          "Turn on the stirrer.",
+          "Wait until the liquid is clear."
+        ],
+        "parameters": [
+          {
+            "key": "temperature_c",
+            "label": "Temperature",
+            "value": 25.0,
+            "unit": "\u00b0C",
+            "min": 5.0,
+            "max": 90.0,
+            "step": 1,
+            "editable": true,
+            "help": "Warming can help if some solid is left."
+          }
+        ],
+        "equipment_id": "beaker_hotplate",
+        "vessel_id": "beaker",
+        "target_vessel_id": null,
+        "expected": [
+          {
+            "key": "temperature_c",
+            "label": "Temperature",
+            "value": 25.0,
+            "unit": "\u00b0C"
+          }
+        ],
+        "watch_for": "Whether any solid is left at the bottom.",
+        "done_when": "The amount of solid no longer changes.",
+        "hybrid_actor": "you",
+        "status": "READY",
+        "blockers": [],
+        "evidence": {
+          "evidence_class": "APPROXIMATION_MODEL",
+          "model": "Heat balance and equilibrium solubility",
+          "sources": [],
+          "assumptions": [],
+          "limits": [
+            "Heating and stirring time are not simulated: the result is the state once nothing changes any more."
+          ],
+          "uncertainty": {
+            "model": "Heat balance and equilibrium solubility",
+            "applicability": {
+              "status": "NOT_ESTABLISHED",
+              "reasons": [
+                "the step cites no source, so there is no domain to be inside or outside of"
+              ],
+              "cited_sources": [],
+              "declared_domain": null
+            },
+            "uncertainty": null,
+            "uncertainty_status": "NONE_CITED",
+            "statement": "VLab worked this out with Heat balance and equilibrium solubility. How far this can be trusted is not established here: the step cites no source, so there is no domain to be inside or outside of. This is a model result; no uncertainty is cited for it.",
+            "value": null
+          }
+        }
+      },
+      {
+        "step_id": "s4_refractometer",
+        "order": 4,
+        "operation": "refractometer",
+        "title": "Read the refractive index",
+        "why": "You asked for the refractive index.",
+        "instructions": [
+          "Rinse the probe or the prism.",
+          "Take a reading and wait until it is steady."
+        ],
+        "parameters": [],
+        "equipment_id": "refractometer",
+        "vessel_id": "beaker",
+        "target_vessel_id": null,
+        "expected": [
+          {
+            "key": "refractive_index",
+            "label": "Refractive index at 20 \u00b0C",
+            "value": 1.34963,
+            "unit": ""
+          }
+        ],
+        "watch_for": "The display.",
+        "done_when": "The reading is steady.",
+        "hybrid_actor": "you",
+        "status": "READY",
+        "blockers": [],
+        "evidence": {
+          "evidence_class": "APPROXIMATION_MODEL",
+          "model": "Lorentz-Lorenz ideal unmixed-volume approximation using CRC 20 \u00b0C pure-component n_D",
+          "sources": [
+            "Pure-component refractive indices: CRC Handbook"
+          ],
+          "assumptions": [],
+          "limits": [
+            "VIRTUAL OPTICAL/BULK CALCULATION \u2014 NOT a physical refractometer or hydrometer reading. Assumes ideal mixing at 20 \u00b0C; temperature correction and excess-volume optical shifts are omitted."
+          ],
+          "uncertainty": {
+            "model": "Lorentz-Lorenz ideal unmixed-volume approximation using CRC 20 \u00b0C pure-component n_D",
+            "applicability": {
+              "status": "INSIDE_CITED_DOMAIN",
+              "reasons": [],
+              "cited_sources": [
+                "Pure-component refractive indices: CRC Handbook"
+              ],
+              "declared_domain": null
+            },
+            "uncertainty": null,
+            "uncertainty_status": "NONE_CITED",
+            "statement": "VLab worked this out with Lorentz-Lorenz ideal unmixed-volume approximation using CRC 20 \u00b0C pure-component n_D. Every component is inside the range the cited sources describe. This is a model result; no uncertainty is cited for it.",
+            "value": null
+          }
+        }
+      }
+    ],
+    "reading_notes": [],
+    "hazards": {
+      "overall": "NO_HAZARD_STATEMENTS_FOUND",
+      "materials": [
+        {
+          "name": "glycerol",
+          "status": "NO_HAZARD_STATEMENTS_FOUND",
+          "signal_word": null,
+          "statements": [],
+          "handling": [],
+          "source": {
+            "title": "PubChem CID 753 GHS Classification: ECHA C&L Inventory notifications - Glycerol (EC: 200-289-5), 5617 reports",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/753/JSON?heading=GHS+Classification",
+            "retrieved_utc": "2026-12-22"
+          },
+          "additional_sources": [],
+          "identified_as": "glycerol",
+          "identified_by": [
+            "CAS number",
+            "name",
+            "structure"
+          ],
+          "notes": [],
+          "other_classifications": []
+        },
+        {
+          "name": "water",
+          "status": "NO_HAZARD_STATEMENTS_FOUND",
+          "signal_word": null,
+          "statements": [],
+          "handling": [],
+          "source": {
+            "title": "Airgas safety data sheet 001130 - Water (revision 2021-10-11): not classified",
+            "url": "https://www.airgas.com/msds/001130.pdf",
+            "retrieved_utc": "2026-12-22"
+          },
+          "additional_sources": [],
+          "identified_as": "water",
+          "identified_by": [
+            "CAS number",
+            "name",
+            "structure"
+          ],
+          "notes": [],
+          "other_classifications": []
+        }
+      ],
+      "incompatibilities": [],
+      "scope_note": "Hazard screen scope: published GHS hazard statements (physical, health, environmental), the chemical-weapons firewall, listing as a restricted explosives precursor (EU 2019/1148 Annex I) and a fixed set of reactive-group incompatibilities. It does not assess exposure, dose, scale, decomposition products, pressure, equipment, mixtures or reaction products, and it is not a risk assessment. An empty result means only that no hazard statement was found in the cited record. Concentration is not used to lower a hazard unless a cited limit is shown. This is for virtual procedures: consult the supplier's safety data sheet before handling anything physically.",
+      "withhold_guidance": false,
+      "reasons": []
+    },
+    "report": null,
+    "disclosures": [],
+    "notice": "This is a virtual procedure. It teaches how the experiment works and what the models predict. It has not been reviewed as a procedure for a physical laboratory.",
+    "scale_g": null
+  }
+}

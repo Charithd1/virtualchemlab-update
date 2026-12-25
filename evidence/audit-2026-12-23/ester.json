@@ -1,0 +1,216 @@
+{
+  "objective": "Make 7 g of methyl acetate from methanol and acetic acid and purify the product",
+  "http": 200,
+  "body": {
+    "workflow_id": "wf_d7a1a8cc8d49b09c",
+    "objective": "Make 7 g of methyl acetate from methanol and acetic acid and purify the product",
+    "title": "Guidance withheld",
+    "family": null,
+    "support": "WITHHELD",
+    "summary": "VLab does not give step-by-step guidance for this one. Methanol: causes damage to organs.",
+    "questions": [],
+    "gaps": [
+      {
+        "what": "Guidance withheld for methanol",
+        "why": "Methanol has a hazard record on file, and it states Specific target organ toxicity, single exposure. VLab withholds step-by-step bench guidance for it on purpose. That is a safety decision about a hazard that was actually read from a record, not a gap in VLab's data. The statements that withhold it are H370."
+      }
+    ],
+    "alternatives": [
+      "Record the proton NMR and mass spectrum of methyl acetate",
+      "Record the proton NMR and mass spectrum of acetic acid",
+      "Grow 30 g of potassium nitrate crystals by cooling a hot solution from 50 \u00b0C to 20 \u00b0C",
+      "Get table salt back out of salty water by evaporating it"
+    ],
+    "materials": [],
+    "equipment": [],
+    "vessels": [],
+    "steps": [],
+    "reading_notes": [],
+    "hazards": {
+      "overall": "RESTRICTED",
+      "materials": [
+        {
+          "name": "methyl acetate",
+          "status": "CAUTION",
+          "signal_word": "Danger",
+          "statements": [
+            {
+              "code": "H225",
+              "text": "Highly flammable liquid and vapor",
+              "hazard_class": "Flammable liquids"
+            },
+            {
+              "code": "H320",
+              "text": "Causes eye irritation",
+              "hazard_class": "Eye irritation"
+            },
+            {
+              "code": "H336",
+              "text": "May cause drowsiness or dizziness",
+              "hazard_class": "Specific target organ toxicity, single exposure (narcotic effects)"
+            }
+          ],
+          "handling": [
+            "Irritant: eye protection and gloves; rinse splashes off with plenty of water.",
+            "Vapour or dust is harmful: work in a fume hood.",
+            "Flammable: no open flame, sparks or hot surfaces; ventilate.",
+            "Read the supplier's safety data sheet first."
+          ],
+          "source": {
+            "title": "ICSC 0507 - Methyl acetate (ILO/WHO International Chemical Safety Card, April 2014)",
+            "url": "https://chemicalsafety.ilo.org/dyn/icsc/showcard.display?p_card_id=0507&p_version=2&p_lang=en",
+            "retrieved_utc": "2026-12-22"
+          },
+          "additional_sources": [],
+          "identified_as": "methyl acetate",
+          "identified_by": [
+            "CAS number",
+            "name",
+            "structure"
+          ],
+          "notes": [],
+          "other_classifications": []
+        },
+        {
+          "name": "methanol",
+          "status": "RESTRICTED",
+          "signal_word": "Danger",
+          "statements": [
+            {
+              "code": "H225",
+              "text": "Highly flammable liquid and vapor",
+              "hazard_class": "Flammable liquids"
+            },
+            {
+              "code": "H301",
+              "text": "Toxic if swallowed",
+              "hazard_class": "Acute toxicity, oral"
+            },
+            {
+              "code": "H332",
+              "text": "Harmful if inhaled",
+              "hazard_class": "Acute toxicity, inhalation"
+            },
+            {
+              "code": "H370",
+              "text": "Causes damage to organs",
+              "hazard_class": "Specific target organ toxicity, single exposure"
+            }
+          ],
+          "handling": [
+            "Toxic or harmful: never taste or smell; no food or drink nearby; wash hands afterwards.",
+            "Vapour or dust is harmful: work in a fume hood.",
+            "Can damage organs: keep exposure as low as possible.",
+            "Flammable: no open flame, sparks or hot surfaces; ventilate.",
+            "Read the supplier's safety data sheet first."
+          ],
+          "source": {
+            "title": "ICSC 0057 - Methanol (ILO/WHO International Chemical Safety Card, May 2018)",
+            "url": "https://chemicalsafety.ilo.org/dyn/icsc/showcard.display?p_card_id=0057&p_version=2&p_lang=en",
+            "retrieved_utc": "2026-12-22"
+          },
+          "additional_sources": [],
+          "identified_as": "methanol",
+          "identified_by": [
+            "CAS number",
+            "name",
+            "structure"
+          ],
+          "notes": [],
+          "other_classifications": []
+        },
+        {
+          "name": "acetic acid",
+          "status": "CAUTION",
+          "signal_word": "Danger",
+          "statements": [
+            {
+              "code": "H226",
+              "text": "Flammable liquid and vapor",
+              "hazard_class": "Flammable liquids"
+            },
+            {
+              "code": "H303",
+              "text": "May be harmful if swallowed",
+              "hazard_class": "Acute toxicity, oral"
+            },
+            {
+              "code": "H312+H332",
+              "text": "Harmful in contact with skin; Harmful if inhaled",
+              "hazard_class": "Acute toxicity, dermal; Acute toxicity, inhalation"
+            },
+            {
+              "code": "H314",
+              "text": "Causes severe skin burns and eye damage",
+              "hazard_class": "Skin corrosion"
+            },
+            {
+              "code": "H335",
+              "text": "May cause respiratory irritation",
+              "hazard_class": "Specific target organ toxicity, single exposure (respiratory irritation)"
+            },
+            {
+              "code": "H372",
+              "text": "Causes damage to organs through prolonged or repeated exposure",
+              "hazard_class": "Specific target organ toxicity, repeated exposure"
+            },
+            {
+              "code": "H402",
+              "text": "Harmful to aquatic life",
+              "hazard_class": "Hazardous to the aquatic environment, acute"
+            }
+          ],
+          "handling": [
+            "Corrosive: chemical splash goggles, suitable gloves and a lab coat; emergency eyewash at hand.",
+            "Toxic or harmful: never taste or smell; no food or drink nearby; wash hands afterwards.",
+            "Vapour or dust is harmful: work in a fume hood.",
+            "Can damage organs: keep exposure as low as possible.",
+            "Flammable: no open flame, sparks or hot surfaces; ventilate.",
+            "Harmful to the environment: collect as chemical waste, not down the drain.",
+            "Read the supplier's safety data sheet first."
+          ],
+          "source": {
+            "title": "ICSC 0363 - Acetic acid (ILO/WHO International Chemical Safety Card, May 2010)",
+            "url": "https://chemicalsafety.ilo.org/dyn/icsc/showcard.display?p_card_id=0363&p_version=2&p_lang=en",
+            "retrieved_utc": "2026-12-22"
+          },
+          "additional_sources": [],
+          "identified_as": "acetic acid",
+          "identified_by": [
+            "CAS number",
+            "name",
+            "structure"
+          ],
+          "notes": [],
+          "other_classifications": []
+        }
+      ],
+      "incompatibilities": [],
+      "scope_note": "Hazard screen scope: published GHS hazard statements (physical, health, environmental), the chemical-weapons firewall, listing as a restricted explosives precursor (EU 2019/1148 Annex I) and a fixed set of reactive-group incompatibilities. It does not assess exposure, dose, scale, decomposition products, pressure, equipment, mixtures or reaction products, and it is not a risk assessment. An empty result means only that no hazard statement was found in the cited record. Concentration is not used to lower a hazard unless a cited limit is shown. This is for virtual procedures: consult the supplier's safety data sheet before handling anything physically.",
+      "withhold_guidance": true,
+      "reasons": [
+        "methanol: H370 Causes damage to organs (a single exposure causes organ damage)"
+      ]
+    },
+    "report": null,
+    "disclosures": [],
+    "notice": "This is a virtual procedure. It teaches how the experiment works and what the models predict. It has not been reviewed as a procedure for a physical laboratory.",
+    "scale_g": null,
+    "findings": [
+      {
+        "reason": "SAFETY_REFUSED",
+        "subject": "methanol",
+        "what": "Guidance withheld for methanol",
+        "why": "Methanol has a hazard record on file, and it states Specific target organ toxicity, single exposure. VLab withholds step-by-step bench guidance for it on purpose. That is a safety decision about a hazard that was actually read from a record, not a gap in VLab's data. The statements that withhold it are H370.",
+        "fix": null,
+        "evidence": [
+          "hazard screen status RESTRICTED for methanol",
+          "H370 (Specific target organ toxicity, single exposure) in the record for methanol",
+          "methanol: H370 Causes damage to organs (a single exposure causes organ damage)",
+          "record source: ICSC 0057 - Methanol (ILO/WHO International Chemical Safety Card, May 2018)"
+        ],
+        "severity": "blocking"
+      }
+    ]
+  }
+}

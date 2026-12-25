@@ -1,0 +1,65 @@
+{
+  "objective": "Make 10 g of alum crystals",
+  "http": 200,
+  "body": {
+    "workflow_id": "wf_59c83da030c626cc",
+    "objective": "Make 10 g of alum crystals",
+    "title": "VLab does not recognise this substance",
+    "family": null,
+    "support": "UNSUPPORTED",
+    "summary": "The objective gives an amount of \u201calum\u201d, but VLab looked that word up in its chemical database and found no structure for it. Without a structure it has no molar mass and no data at all, so it cannot plan anything that uses it.",
+    "questions": [],
+    "gaps": [
+      {
+        "what": "\u201calum\u201d names no substance VLab knows",
+        "why": "The objective gives an amount of \u201calum\u201d, but VLab looked that word up in its chemical database and found no structure for it. Without a structure it has no molar mass and no data at all, so it cannot plan anything that uses it."
+      },
+      {
+        "what": "This experiment",
+        "why": "VLab could not match this to something its bench can do. It works with crystals, solutions, solubility, acids and bases, heat, drying, distillation, esters and spectra."
+      }
+    ],
+    "alternatives": [
+      "Grow 30 g of potassium nitrate crystals by cooling a hot solution from 50 \u00b0C to 20 \u00b0C",
+      "Get table salt back out of salty water by evaporating it",
+      "Separate a mixture of 20 g salt and 30 g chalk",
+      "Prepare 250 mL of 0.5 M sodium chloride solution"
+    ],
+    "materials": [],
+    "equipment": [],
+    "vessels": [],
+    "steps": [],
+    "reading_notes": [],
+    "hazards": null,
+    "report": null,
+    "disclosures": [],
+    "notice": "This is a virtual procedure. It teaches how the experiment works and what the models predict. It has not been reviewed as a procedure for a physical laboratory.",
+    "scale_g": null,
+    "findings": [
+      {
+        "reason": "IDENTITY_UNKNOWN",
+        "subject": "alum",
+        "what": "\u201calum\u201d names no substance VLab knows",
+        "why": "The objective gives an amount of \u201calum\u201d, but VLab looked that word up in its chemical database and found no structure for it. Without a structure it has no molar mass and no data at all, so it cannot plan anything that uses it.",
+        "fix": "Write a chemical name, a formula or a SMILES string instead (for example \u201csodium chloride\u201d, \u201cNaCl\u201d or \u201c[Na+].[Cl-]\u201d).",
+        "evidence": [
+          "\u201calum\u201d carries an amount in the objective",
+          "\u201calum\u201d resolved to no structure in VLab's chemical database"
+        ],
+        "severity": "blocking"
+      },
+      {
+        "reason": "OPERATION_UNSUPPORTED",
+        "subject": "this objective",
+        "what": "No bench operation does this",
+        "why": "VLab's bench is a fixed list of 21 operations, and none of them performs what this objective asks for. It can weigh a solid or a liquid into a vessel; measure out a ready-made solution of stated strength; heat or cool with stirring until the solid and the solution stop changing; drive water off a solution; filter a solid out of a liquid; dry a wet solid; and 15 more. VLab will not act out a step it has no operation for.",
+        "fix": "Describe the goal in terms of those operations, or ask for the kind of experiment the bench is built from (solutions, solubility, crystallisation, acids and bases, heat, drying, distillation, one ester reaction, proton NMR and mass spectra).",
+        "evidence": [
+          "the objective matched no action family in ACTION_FAMILIES (9 rows)",
+          "the bench operation table holds 21 operations: charge, charge_solution, set_temperature, evaporate, filter, dry, combine, make_up, transfer, measure_ph, add_titrant, distil, esterify, refractometer, nmr, ms, react, blend, wash, measure_density, engine"
+        ],
+        "severity": "blocking"
+      }
+    ]
+  }
+}

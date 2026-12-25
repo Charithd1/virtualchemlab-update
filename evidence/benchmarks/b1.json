@@ -1,0 +1,69 @@
+{
+  "benchmark_id": "B1",
+  "capability_id": "vlab.quantum.single_point_ab_initio",
+  "evidence_sha256": "f9996e34df53ca070855f50c6feccb45136a6dd71b66cc02cb04118ba3ff5cd3",
+  "executed_at": "2026-12-18T19:32:18.802268+00:00",
+  "kernel_lock_sha256": "e1bdfa3fd5e59f7c7996beab3b7db25fb787edf8122f6b4837a0a72c18ed4ae9",
+  "method_key": "hf/cc-pvdz",
+  "metrics": {
+    "cases": [
+      {
+        "abs_error_eh": 3.3461304838056094e-09,
+        "citation": "Psi4 regression test tests/scf4/input.dat (RHF cc-pVDZ water scan, scf_type pk, e_convergence 11, compared to 10 decimals), point R=1.0 A, A=104 deg; corroborated at R=1.0 A, A=104.5 deg by tests/castup1 (-76.02141844515491, 7 decimals) and tests/cbs-xtpl-energy-conv.",
+        "computed_energy_eh": -76.02145796,
+        "doi_or_url": "https://github.com/psi4/psi4/blob/b5f5dea5cc34e51f9b5e3796d9a8eca5e1cb14c2/tests/scf4/input.dat",
+        "integrals": "exact (no density fitting)",
+        "molecule": "water",
+        "reference_energy_eh": -76.02145796334614,
+        "reference_status": "CITED_CROSS_CODE_REFERENCE",
+        "status": "PASS",
+        "tolerance_eh": 1e-06,
+        "units": "angstrom"
+      },
+      {
+        "abs_error_eh": 3.396998238258675e-09,
+        "citation": "NWChem QA test QA/tests/hess_ch4 (hess_ch4.out, NWChem 6.0, 'Total SCF energy = -40.198474976603' at step 0; input hess_ch4.nw: geometry units au, C 0 0 0, H 1.18 1.18 1.18, symmetry Td, basis spherical cc-pvdz).",
+        "computed_energy_eh": -40.19847498,
+        "doi_or_url": "https://github.com/nwchemgit/nwchem/blob/9bc1c0ed05bf7701198af9153cb1ba40ab4c3d6d/QA/tests/hess_ch4/hess_ch4.out",
+        "integrals": "exact (no density fitting)",
+        "molecule": "methane",
+        "reference_energy_eh": -40.198474976603,
+        "reference_status": "CITED_CROSS_CODE_REFERENCE",
+        "status": "PASS",
+        "tolerance_eh": 1e-06,
+        "units": "angstrom"
+      },
+      {
+        "abs_error_eh": 1.0999983146575687e-09,
+        "citation": "MPQC 2.3 validation suite src/bin/mpqc/validate/ref/basis1_nh3scfccpvdzcs.out ('total scf energy = -56.1946740889', CLHF cc-pVDZ); repository qsnake/mpqc is an import of the MPQC 2.3.1 release tarball.",
+        "computed_energy_eh": -56.19467409,
+        "doi_or_url": "https://github.com/qsnake/mpqc/blob/b2a8378996c4184ea10eef09168091c88fc87491/src/bin/mpqc/validate/ref/basis1_nh3scfccpvdzcs.out",
+        "integrals": "exact (no density fitting)",
+        "molecule": "ammonia",
+        "reference_energy_eh": -56.1946740889,
+        "reference_status": "CITED_CROSS_CODE_REFERENCE",
+        "status": "PASS",
+        "tolerance_eh": 1e-06,
+        "units": "angstrom"
+      }
+    ],
+    "tolerance_eh": 1e-06
+  },
+  "qualification_status": "QUALIFIED",
+  "reason": "all 3 cases within 1e-06 Eh of independent-code references",
+  "reference": {
+    "citation": "Per case: Psi4 scf4 (water), NWChem hess_ch4 (methane), MPQC 2.3 basis1_nh3scfccpvdzcs (ammonia); all exact-integral HF/cc-pVDZ at fixed geometries",
+    "doi_or_url": null,
+    "file": "tests/scientific/reference_data/vlab2/b1_hf_cc_pvdz.json",
+    "licence": "N/A",
+    "retrieved_at": "2026-12-10T00:00:00Z"
+  },
+  "source_head": "25bcc2028d45095d3cfad7ac598ed054c7b9569e",
+  "source_tree_clean": true,
+  "status": "PASS",
+  "tolerance": {
+    "basis": "Spec 16 \u00a74 B1 cross-code HF tolerance with exact integrals",
+    "max_abs_error_eh": 1e-06
+  },
+  "version": "1.0.0"
+}

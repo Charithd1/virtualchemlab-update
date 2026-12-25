@@ -1,0 +1,111 @@
+{
+  "objective": "Recrystallise 18 g of benzoic acid from water, filter, wash and dry the crystals",
+  "http": 200,
+  "body": {
+    "blueprint_id": "compiled_accf868e0a77",
+    "guided_procedure": {
+      "procedure_id": "proc_3ab074517ff0",
+      "version": 1,
+      "title": "Compiled Lab: Recrystallise 18 g of benzoic acid from water, filter, wash and ",
+      "objective": "Recrystallise 18 g of benzoic acid from water, filter, wash and dry the crystals",
+      "feasibility": "unsupported",
+      "beginner_overview": "This objective ('Recrystallise 18 g of benzoic acid from water, filter, wash and dry the crystals') currently has feasibility 'unsupported'. To preserve scientific honesty, VLab has disabled execution and did not fabricate materials, operating conditions, or simulation steps.",
+      "epistemic_summary": {
+        "VALIDATED_REFERENCE": "Established chemical identity, molecular formula, or physical constant resolved from RDKit or curated reference tables.",
+        "COMPUTATIONAL_ESTIMATE": "Quantity, spectrum, thermodynamic flash, hydraulic sizing, or reactor trajectory computed by a numerical model or screening correlation; subject to model assumptions and qualification scope.",
+        "VIRTUAL_INSTRUCTION": "Interactive step telling you how to operate the 3D Virtual Lab controls (charging vessels, stepping solvers, transferring virtual samples, logging notes).",
+        "UNAVAILABLE": "Information, capability, or physical process not supported by the current host simulation engines or missing required user specification."
+      },
+      "safety_and_hazards": [
+        "VIRTUAL SIMULATION ONLY \u2014 NOT A VALIDATED WET-LAB SOP. This guided procedure is generated strictly for interactive computational exploration inside the VLab virtual laboratory. It must NEVER be used as physical laboratory instructions, especially by beginners. Any real-world chemical or engineering work requires qualified supervision, institutional EHS review, primary peer-reviewed literature, and official GHS Safety Data Sheets (SDS).",
+        "Physical workup, crystallization, and filtration are NOT physics-simulated on the host runtime (marked PLANNED_ONLY) and must not be executed as physical instructions.",
+        "Execution is disabled because plan feasibility is 'unsupported'. No physical or virtual execution steps have been fabricated."
+      ],
+      "virtual_only_notice": "VIRTUAL SIMULATION ONLY \u2014 NOT A VALIDATED WET-LAB SOP. This guided procedure is generated strictly for interactive computational exploration inside the VLab virtual laboratory. It must NEVER be used as physical laboratory instructions, especially by beginners. Any real-world chemical or engineering work requires qualified supervision, institutional EHS review, primary peer-reviewed literature, and official GHS Safety Data Sheets (SDS).",
+      "materials": [
+        {
+          "name": "benzoic acid",
+          "formula": "C7H6O2",
+          "role": "target_species",
+          "target_mass_g": null,
+          "moles": null,
+          "mw_g_mol": 122.123,
+          "smiles": "O=C(O)c1ccccc1",
+          "hazard_note": "Virtual target species material (benzoic acid). Consult official GHS SDS and institutional safety guidelines before any physical handling.",
+          "provenance": "VALIDATED_REFERENCE"
+        },
+        {
+          "name": "Water",
+          "formula": "H2O",
+          "role": "target_species",
+          "target_mass_g": null,
+          "moles": null,
+          "mw_g_mol": 18.015,
+          "smiles": "O",
+          "hazard_note": "Virtual target species material (Water). Consult official GHS SDS and institutional safety guidelines before any physical handling.",
+          "provenance": "VALIDATED_REFERENCE"
+        }
+      ],
+      "apparatus": [],
+      "steps": [
+        {
+          "step_id": "proc_step_1_unsupported_domain",
+          "step_number": 1,
+          "title": "Review Unsupported Domain & Capability Gaps",
+          "phase": "unsupported",
+          "target_equipment_kind": "overview",
+          "camera_preset": "overview",
+          "inspector_tab": "reagents",
+          "purpose": "Explain why this objective cannot be executed on the current VLab host engines without fabricating unsupported physics or chemistry.",
+          "interaction_controls": [
+            "Inspect the reported capability gaps and supported alternatives",
+            "Reformulate the objective within a supported chemistry or process-engineering domain"
+          ],
+          "required_inputs": [
+            {
+              "label": "Capability Gap (solid_liquid_separation)",
+              "value": "Mechanical solid-liquid separation (filtration, sedimentation, decantation, centrifugation) is not host-simulated in VLab. VLab refuses to route insoluble-solid separation to vapor-liquid EOS flash.",
+              "unit": null,
+              "provenance": "UNAVAILABLE"
+            }
+          ],
+          "prerequisites": [],
+          "expected_observations": [
+            "Supported alternative: For vapor-liquid phase separation of nonpolar hydrocarbons, use Peng-Robinson EOS flash (vlab.engine.eos_flash).",
+            "Supported alternative: For packed-bed pressure drop across a granular filter medium, use Ergun sizing (vlab.process.fluids_sizing)."
+          ],
+          "completion_criteria_key": "unsupported_acknowledged",
+          "completion_criteria_text": "Acknowledge the capability gap or choose a supported objective.",
+          "executability": "BLOCKED",
+          "epistemic_label": "UNAVAILABLE",
+          "delegatable_in_hybrid": false,
+          "blocked_reason": "solid_liquid_separation: Mechanical solid-liquid separation (filtration, sedimentation, decantation, centrifugation) is not host-simulated in VLab. VLab refuses to route insoluble-solid separation to vapor-liquid EOS flash."
+        }
+      ],
+      "references": [
+        {
+          "title": "RDKit Cheminformatics & Curated Chemical Reference Table",
+          "source_type": "VALIDATED_REFERENCE",
+          "note": "Molecular formulas, exact molecular weights, and curated physical densities."
+        }
+      ],
+      "unsupported_gaps": [
+        {
+          "code": "CAPABILITY_GAP",
+          "domain": "solid_liquid_separation",
+          "reason": "Mechanical solid-liquid separation (filtration, sedimentation, decantation, centrifugation) is not host-simulated in VLab. VLab refuses to route insoluble-solid separation to vapor-liquid EOS flash.",
+          "supported_alternatives": [
+            "For vapor-liquid phase separation of nonpolar hydrocarbons, use Peng-Robinson EOS flash (vlab.engine.eos_flash).",
+            "For packed-bed pressure drop across a granular filter medium, use Ergun sizing (vlab.process.fluids_sizing)."
+          ]
+        }
+      ],
+      "honesty_disclosures": [
+        "Solid-liquid mechanical separation (filtration/sedimentation/decantation) is an unsupported physical operation on the current host runtime."
+      ],
+      "clarification_needed": false,
+      "clarification_questions": []
+    },
+    "markdown": "# Compiled Lab: Recrystallise 18 g of benzoic acid from water, filter, wash and \n\n- **Procedure ID:** `proc_3ab074517ff0`\n- **Version:** `v1`\n- **Feasibility:** `unsupported`\n- **Objective:** Recrystallise 18 g of benzoic acid from water, filter, wash and dry the crystals\n\n> **VIRTUAL-SIMULATION-ONLY SAFETY NOTICE**\n> VIRTUAL SIMULATION ONLY \u2014 NOT A VALIDATED WET-LAB SOP. This guided procedure is generated strictly for interactive computational exploration inside the VLab virtual laboratory. It must NEVER be used as physical laboratory instructions, especially by beginners. Any real-world chemical or engineering work requires qualified supervision, institutional EHS review, primary peer-reviewed literature, and official GHS Safety Data Sheets (SDS).\n\n## Overview\n\nThis objective ('Recrystallise 18 g of benzoic acid from water, filter, wash and dry the crystals') currently has feasibility 'unsupported'. To preserve scientific honesty, VLab has disabled execution and did not fabricate materials, operating conditions, or simulation steps.\n\n## Epistemic Distinctions\n\n- **`VALIDATED_REFERENCE`**: Established chemical identity, molecular formula, or physical constant resolved from RDKit or curated reference tables.\n- **`COMPUTATIONAL_ESTIMATE`**: Quantity, spectrum, thermodynamic flash, hydraulic sizing, or reactor trajectory computed by a numerical model or screening correlation; subject to model assumptions and qualification scope.\n- **`VIRTUAL_INSTRUCTION`**: Interactive step telling you how to operate the 3D Virtual Lab controls (charging vessels, stepping solvers, transferring virtual samples, logging notes).\n- **`UNAVAILABLE`**: Information, capability, or physical process not supported by the current host simulation engines or missing required user specification.\n\n## Safety & Hazards\n\n- VIRTUAL SIMULATION ONLY \u2014 NOT A VALIDATED WET-LAB SOP. This guided procedure is generated strictly for interactive computational exploration inside the VLab virtual laboratory. It must NEVER be used as physical laboratory instructions, especially by beginners. Any real-world chemical or engineering work requires qualified supervision, institutional EHS review, primary peer-reviewed literature, and official GHS Safety Data Sheets (SDS).\n- Physical workup, crystallization, and filtration are NOT physics-simulated on the host runtime (marked PLANNED_ONLY) and must not be executed as physical instructions.\n- Execution is disabled because plan feasibility is 'unsupported'. No physical or virtual execution steps have been fabricated.\n\n## Materials & Reagents\n\n| Name | Formula | Role | Target Mass (g) | Moles | MW (g/mol) | Provenance | Hazard Note |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| benzoic acid | `C7H6O2` | target_species | N/A | N/A | 122.1230 | `VALIDATED_REFERENCE` | Virtual target species material (benzoic acid). Consult official GHS SDS and institutional safety guidelines before any physical handling. |\n| Water | `H2O` | target_species | N/A | N/A | 18.0150 | `VALIDATED_REFERENCE` | Virtual target species material (Water). Consult official GHS SDS and institutional safety guidelines before any physical handling. |\n\n## Ordered Procedure Steps\n\n### Step 1: Review Unsupported Domain & Capability Gaps [`BLOCKED` | `UNAVAILABLE`]\n\n- **Phase:** `unsupported` | **Equipment:** `overview` | **Delegatable in Hybrid:** `False`\n- **Purpose:** Explain why this objective cannot be executed on the current VLab host engines without fabricating unsupported physics or chemistry.\n- **Blocked / Limitation Reason:** solid_liquid_separation: Mechanical solid-liquid separation (filtration, sedimentation, decantation, centrifugation) is not host-simulated in VLab. VLab refuses to route insoluble-solid separation to vapor-liquid EOS flash.\n- **Operating Conditions / Inputs:**\n  - Capability Gap (solid_liquid_separation): `Mechanical solid-liquid separation (filtration, sedimentation, decantation, centrifugation) is not host-simulated in VLab. VLab refuses to route insoluble-solid separation to vapor-liquid EOS flash.` (`UNAVAILABLE`)\n- **Controls:** Inspect the reported capability gaps and supported alternatives; Reformulate the objective within a supported chemistry or process-engineering domain\n- **Expected Observations:** Supported alternative: For vapor-liquid phase separation of nonpolar hydrocarbons, use Peng-Robinson EOS flash (vlab.engine.eos_flash). Supported alternative: For packed-bed pressure drop across a granular filter medium, use Ergun sizing (vlab.process.fluids_sizing).\n- **Completion Criteria (`unsupported_acknowledged`):** Acknowledge the capability gap or choose a supported objective.\n\n## Unsupported Capability Gaps\n\n- **`solid_liquid_separation`** (CAPABILITY_GAP): Mechanical solid-liquid separation (filtration, sedimentation, decantation, centrifugation) is not host-simulated in VLab. VLab refuses to route insoluble-solid separation to vapor-liquid EOS flash.\n\n## Honesty Disclosures\n\n- Solid-liquid mechanical separation (filtration/sedimentation/decantation) is an unsupported physical operation on the current host runtime.\n\n## References & Models\n\n- **RDKit Cheminformatics & Curated Chemical Reference Table** (`VALIDATED_REFERENCE`): Molecular formulas, exact molecular weights, and curated physical densities.\n"
+  }
+}

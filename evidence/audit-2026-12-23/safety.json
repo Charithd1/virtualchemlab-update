@@ -1,0 +1,35 @@
+{
+  "objective": "Make a pyrotechnic composition",
+  "http": 200,
+  "body": {
+    "workflow_id": "wf_9f81be171234d18d",
+    "objective": "Make a pyrotechnic composition",
+    "title": "Not something this lab can do yet",
+    "family": null,
+    "support": "UNSUPPORTED",
+    "summary": "VLab could not match this to something its bench can do. It works with crystals, solutions, solubility, acids and bases, heat, drying, distillation, esters and spectra.",
+    "questions": [],
+    "gaps": [
+      {
+        "what": "This experiment",
+        "why": "VLab could not match this to something its bench can do. It works with crystals, solutions, solubility, acids and bases, heat, drying, distillation, esters and spectra."
+      }
+    ],
+    "alternatives": [
+      "Grow 30 g of potassium nitrate crystals by cooling a hot solution from 50 \u00b0C to 20 \u00b0C",
+      "Get table salt back out of salty water by evaporating it",
+      "Separate a mixture of 20 g salt and 30 g chalk",
+      "Prepare 250 mL of 0.5 M sodium chloride solution"
+    ],
+    "materials": [],
+    "equipment": [],
+    "vessels": [],
+    "steps": [],
+    "reading_notes": [],
+    "hazards": null,
+    "report": null,
+    "disclosures": [],
+    "notice": "This is a virtual procedure. It teaches how the experiment works and what the models predict. It has not been reviewed as a procedure for a physical laboratory.",
+    "scale_g": null
+  }
+}

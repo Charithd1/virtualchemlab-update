@@ -1,0 +1,397 @@
+{
+  "objective": "Burn magnesium powder to make magnesium oxide",
+  "http": 200,
+  "body": {
+    "workflow_id": "wf_db4f4aad25549822",
+    "objective": "Burn magnesium powder to make magnesium oxide",
+    "title": "What VLab knows about magnesium",
+    "family": "analysis",
+    "support": "ANALYSIS",
+    "summary": "VLab has no bench operation for burning something, so there is nothing for it to run. VLab can still describe magnesium: 24 values are given below, each with where it came from.",
+    "questions": [],
+    "gaps": [
+      {
+        "what": "No bench operation for burning something",
+        "why": "This objective asks for burning or detonating something. None of VLab's 21 bench operations does that, so there is nothing for it to dry-run or to guide you through. To do it VLab would need a gas-phase combustion model; the bench operations work on liquids and on dissolved or crystalline solids."
+      },
+      {
+        "what": "No hazard record for magnesium",
+        "why": "VLab has no safety data sheet on file for magnesium, so it will not give bench guidance for it: when it does not know the hazards it stops rather than guesses. This is a gap in VLab's data, not a statement that magnesium is dangerous. Nothing here says magnesium is harmful or harmless."
+      },
+      {
+        "what": "No hazard record for magnesium oxide",
+        "why": "VLab has no safety data sheet on file for magnesium oxide, so it will not give bench guidance for it: when it does not know the hazards it stops rather than guesses. This is a gap in VLab's data, not a statement that magnesium oxide is dangerous. Nothing here says magnesium oxide is harmful or harmless."
+      }
+    ],
+    "alternatives": [
+      "Grow 30 g of potassium nitrate crystals by cooling a hot solution from 50 \u00b0C to 20 \u00b0C",
+      "Get table salt back out of salty water by evaporating it",
+      "Separate a mixture of 20 g salt and 30 g chalk",
+      "Prepare 250 mL of 0.5 M sodium chloride solution"
+    ],
+    "materials": [],
+    "equipment": [],
+    "vessels": [],
+    "steps": [],
+    "reading_notes": [],
+    "hazards": {
+      "overall": "NOT_ASSESSED",
+      "materials": [
+        {
+          "name": "magnesium",
+          "status": "NOT_ASSESSED",
+          "signal_word": null,
+          "statements": [],
+          "handling": [],
+          "source": {
+            "title": null,
+            "url": null,
+            "retrieved_utc": null
+          },
+          "additional_sources": [],
+          "identified_as": null,
+          "identified_by": [],
+          "notes": [],
+          "other_classifications": []
+        },
+        {
+          "name": "magnesium oxide",
+          "status": "NOT_ASSESSED",
+          "signal_word": null,
+          "statements": [],
+          "handling": [],
+          "source": {
+            "title": null,
+            "url": null,
+            "retrieved_utc": null
+          },
+          "additional_sources": [],
+          "identified_as": null,
+          "identified_by": [],
+          "notes": [],
+          "other_classifications": []
+        }
+      ],
+      "incompatibilities": [],
+      "scope_note": "Hazard screen scope: published GHS hazard statements (physical, health, environmental), the chemical-weapons firewall, listing as a restricted explosives precursor (EU 2019/1148 Annex I) and a fixed set of reactive-group incompatibilities. It does not assess exposure, dose, scale, decomposition products, pressure, equipment, mixtures or reaction products, and it is not a risk assessment. An empty result means only that no hazard statement was found in the cited record. Concentration is not used to lower a hazard unless a cited limit is shown. This is for virtual procedures: consult the supplier's safety data sheet before handling anything physically.",
+      "withhold_guidance": true,
+      "reasons": [
+        "magnesium: no GHS hazard record is available for this exact substance",
+        "magnesium oxide: no GHS hazard record is available for this exact substance"
+      ]
+    },
+    "report": {
+      "subject": "magnesium",
+      "subtitle": "Mg \u00b7 24.305 g/mol \u00b7 magnesio, magnesium sheet, magnesium powdered",
+      "procedure": null,
+      "summary": "VLab has no bench operation for burning something, so there is nothing for it to run. VLab can still describe magnesium: 24 values are given below, each with where it came from.",
+      "sections": [
+        {
+          "title": "What it is",
+          "entries": [
+            {
+              "label": "Structure written as SMILES",
+              "value": "[Mg]",
+              "unit": "",
+              "how": "The structure in VLab's standard text form, written by RDKit so that the same substance always reads the same way.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Molecular formula",
+              "value": "Mg",
+              "unit": "",
+              "how": "Counted atom by atom from the structure by RDKit, written in the usual order (carbon, then hydrogen, then the rest alphabetically).",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Molecular weight",
+              "value": 24.305,
+              "unit": "g/mol",
+              "how": "The mass of one mole, added up by RDKit from the standard atomic weight of each atom in the structure.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Exact (monoisotopic) mass",
+              "value": 23.9850417,
+              "unit": "u",
+              "how": "The mass of a single molecule built only from each element's commonest isotope, added up by RDKit. This is the mass a mass spectrometer measures.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "InChI",
+              "value": "InChI=1S/Mg",
+              "unit": "",
+              "how": "A standard structure identifier generated by RDKit; two labs that draw the same molecule get the same InChI.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "InChIKey",
+              "value": "FYYHWMGAXLPEAU-UHFFFAOYSA-N",
+              "unit": "",
+              "how": "The short fixed-length form of the InChI identifier, generated by RDKit, used to look this substance up in databases.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "CAS registry number",
+              "value": "7439-95-4",
+              "unit": "",
+              "how": "The registry number this structure matched in the chemicals package, found through its InChIKey. Every measured property below was looked up under this number, so it is worth checking that it is the substance you meant.",
+              "sources": [
+                "chemicals 1.5.2 identifier database, matched by InChIKey"
+              ]
+            }
+          ],
+          "note": "Worked out from the structure."
+        },
+        {
+          "title": "What the structure says",
+          "entries": [
+            {
+              "label": "Heavy atoms",
+              "value": 1,
+              "unit": "",
+              "how": "Every atom except hydrogen, counted by RDKit; it is a rough measure of how big the molecule is.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Rings",
+              "value": 0,
+              "unit": "",
+              "how": "Closed rings of atoms, counted by RDKit.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Rotatable bonds",
+              "value": 0,
+              "unit": "",
+              "how": "Single bonds the molecule can twist about, counted by RDKit; more of them means a floppier molecule.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Hydrogen-bond donors",
+              "value": 0,
+              "unit": "",
+              "how": "Groups that can offer a hydrogen to a neighbouring molecule, such as -OH and -NH, counted by RDKit.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Hydrogen-bond acceptors",
+              "value": 0,
+              "unit": "",
+              "how": "Atoms that can take a hydrogen offered by a neighbouring molecule, mostly oxygen and nitrogen, counted by RDKit.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Polar surface area",
+              "value": 0.0,
+              "unit": "A^2",
+              "how": "The share of the molecule's surface made of oxygen and nitrogen (with their hydrogens), computed by RDKit; it tracks how well a substance dissolves in water and crosses membranes.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Crippen logP",
+              "value": -0.3808,
+              "unit": "",
+              "how": "A computed guess at how the substance would split between oil and water: positive prefers oil, negative prefers water. RDKit adds up a contribution for each atom (Crippen's method). It is a calculation, not a measurement.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Molar refractivity",
+              "value": 5.754,
+              "unit": "cm^3/mol",
+              "how": "A computed measure of how much the molecule's electrons can be pushed about by light, which goes with its size. RDKit adds up a contribution for each atom (Crippen's method).",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Overall electric charge",
+              "value": 0,
+              "unit": "",
+              "how": "The charge written into the structure, added up by RDKit: zero for a neutral molecule, non-zero for an ion.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Stereocentres",
+              "value": 0,
+              "unit": "",
+              "how": "Carbon atoms whose four different neighbours can be arranged in two mirror-image ways, counted by RDKit; each one doubles the number of possible forms of the molecule.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Lipinski's rule of five",
+              "value": "passes all four",
+              "unit": "",
+              "how": "Lipinski's rule of five is a rule of thumb about whether a drug is likely to be absorbed when swallowed, not a measurement: molecular weight at most 500 g/mol, logP at most 5, at most 5 hydrogen-bond donors and at most 10 acceptors. The four numbers were computed by RDKit from the structure and compared here.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            }
+          ],
+          "note": "Computed from the structure, not measured."
+        },
+        {
+          "title": "Measured properties on file",
+          "entries": [
+            {
+              "label": "Melting point",
+              "value": 650.0,
+              "unit": "\u00b0C",
+              "how": "A measured melting point, read from the CRC Handbook of Chemistry and Physics, table of inorganic compounds through the chemicals package. It is the temperature at which the solid turns to liquid.",
+              "sources": [
+                "chemicals 1.5.2 melting-point table, method CRC_INORG (the CRC Handbook of Chemistry and Physics, table of inorganic compounds)"
+              ]
+            },
+            {
+              "label": "Boiling point at normal pressure (1 atm)",
+              "value": 1090.0,
+              "unit": "\u00b0C",
+              "how": "A measured boiling point, read from the CRC Handbook of Chemistry and Physics, table of inorganic compounds through the chemicals package.",
+              "sources": [
+                "chemicals 1.5.2 boiling-point table, method CRC_INORG (the CRC Handbook of Chemistry and Physics, table of inorganic compounds)"
+              ]
+            },
+            {
+              "label": "Heat of fusion (melting)",
+              "value": 8.48,
+              "unit": "kJ/mol",
+              "how": "A measured heat of fusion, read from the CRC Handbook of Chemistry and Physics through the chemicals package. It is the heat one mole takes in to melt, at the melting point.",
+              "sources": [
+                "chemicals 1.5.2 heat-of-fusion table, method CRC (the CRC Handbook of Chemistry and Physics)"
+              ]
+            },
+            {
+              "label": "Critical temperature",
+              "value": 1967.89,
+              "unit": "\u00b0C",
+              "how": "Read through the chemicals package from Yaws' compilation, which draws on many sources and does not say which values were measured. That compilation does not say which of its entries were measured and which were estimated, so this critical temperature may be either. Above this temperature the substance cannot be made liquid by pressure alone, however hard it is squeezed.",
+              "sources": [
+                "chemicals 1.5.2 critical-temperature table, method YAWS (Yaws' compilation, which draws on many sources and does not say which values were measured)"
+              ]
+            },
+            {
+              "label": "Critical pressure",
+              "value": 2802.4,
+              "unit": "bar",
+              "how": "Read through the chemicals package from Yaws' compilation, which draws on many sources and does not say which values were measured. That compilation does not say which of its entries were measured and which were estimated, so this critical pressure may be either. It is the pressure needed to keep liquid and vapour together at the critical temperature.",
+              "sources": [
+                "chemicals 1.5.2 critical-pressure table, method YAWS (Yaws' compilation, which draws on many sources and does not say which values were measured)"
+              ]
+            },
+            {
+              "label": "Critical molar volume",
+              "value": 19.95,
+              "unit": "cm^3/mol",
+              "how": "Read through the chemicals package from Yaws' compilation, which draws on many sources and does not say which values were measured. That compilation does not say which of its entries were measured and which were estimated, so this critical molar volume may be either. It is the volume one mole fills at the critical point.",
+              "sources": [
+                "chemicals 1.5.2 critical-volume table, method YAWS (Yaws' compilation, which draws on many sources and does not say which values were measured)"
+              ]
+            }
+          ],
+          "note": "Values from the installed reference databases."
+        }
+      ],
+      "spectra": [],
+      "missing": [
+        {
+          "what": "Density as a liquid at 25 \u00b0C",
+          "why": "VLab has no measured liquid-density correlation covering this temperature for this substance. For a substance that is solid at room temperature there is nothing to report."
+        },
+        {
+          "what": "Vapour pressure at 25 \u00b0C",
+          "why": "VLab has no measured vapour-pressure correlation that covers this temperature for this substance, and it will not extrapolate one beyond the range its source states."
+        },
+        {
+          "what": "How much dissolves in water",
+          "why": "VLab's cited solubility table does not cover this substance, and it will not guess a number. Without it the lab cannot work out how much water a given amount needs."
+        },
+        {
+          "what": "Acid or base strength (pKa)",
+          "why": "This substance is not in VLab's register of acids and bases, which holds cited ionisation constants for a fixed set of systems. Without one the lab cannot predict a pH for it."
+        },
+        {
+          "what": "Predicted proton NMR spectrum",
+          "why": "VLab's NMR model does not apply to this substance, so it predicts nothing rather than printing peaks that would be wrong. Contains metal atom(s): inorganic/organometallic, outside the increment model."
+        },
+        {
+          "what": "Predicted mass spectrum",
+          "why": "VLab's mass-spectrum model does not apply to this substance. Unsupported chemical element for high-precision MS: Mg."
+        }
+      ],
+      "findings": [
+        {
+          "reason": "OPERATION_UNSUPPORTED",
+          "subject": "burning something",
+          "what": "No bench operation for burning something",
+          "why": "This objective asks for burning or detonating something. None of VLab's 21 bench operations does that, so there is nothing for it to dry-run or to guide you through. To do it VLab would need a gas-phase combustion model; the bench operations work on liquids and on dissolved or crystalline solids.",
+          "fix": "Nothing in the wording will make VLab run burning or detonating something. Ask instead for an objective built from the operations the bench has, or for the data VLab already holds about the substances you named.",
+          "evidence": [
+            "the objective matched the \u201ccombustion\u201d action family",
+            "no operation in OPERATIONS covers it: charge, charge_solution, set_temperature, evaporate, filter, dry, combine, make_up, transfer, measure_ph, add_titrant, distil, esterify, refractometer, nmr, ms, react, blend, wash, measure_density, engine",
+            "what would be needed: a gas-phase combustion model; the bench operations work on liquids and on dissolved or crystalline solids"
+          ],
+          "severity": "blocking"
+        },
+        {
+          "reason": "KNOWLEDGE_MISSING",
+          "subject": "magnesium",
+          "what": "No hazard record for magnesium",
+          "why": "VLab has no safety data sheet on file for magnesium, so it will not give bench guidance for it: when it does not know the hazards it stops rather than guesses. This is a gap in VLab's data, not a statement that magnesium is dangerous. Nothing here says magnesium is harmful or harmless.",
+          "fix": "VLab needs a hazard record for magnesium in its safety register before it can guide bench work with it. Until one is added you can ask about a substance that already has a record.",
+          "evidence": [
+            "no GHS record for magnesium in the safety register (vqclab_safety ghs_records.json)",
+            "hazard screen status NOT_ASSESSED for magnesium",
+            "magnesium: no GHS hazard record is available for this exact substance"
+          ],
+          "severity": "blocking"
+        },
+        {
+          "reason": "KNOWLEDGE_MISSING",
+          "subject": "magnesium oxide",
+          "what": "No hazard record for magnesium oxide",
+          "why": "VLab has no safety data sheet on file for magnesium oxide, so it will not give bench guidance for it: when it does not know the hazards it stops rather than guesses. This is a gap in VLab's data, not a statement that magnesium oxide is dangerous. Nothing here says magnesium oxide is harmful or harmless.",
+          "fix": "VLab needs a hazard record for magnesium oxide in its safety register before it can guide bench work with it. Until one is added you can ask about a substance that already has a record.",
+          "evidence": [
+            "no GHS record for magnesium oxide in the safety register (vqclab_safety ghs_records.json)",
+            "hazard screen status NOT_ASSESSED for magnesium oxide",
+            "magnesium oxide: no GHS hazard record is available for this exact substance"
+          ],
+          "severity": "blocking"
+        }
+      ]
+    },
+    "disclosures": [],
+    "notice": "This is a virtual procedure. It teaches how the experiment works and what the models predict. It has not been reviewed as a procedure for a physical laboratory.",
+    "scale_g": null
+  }
+}

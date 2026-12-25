@@ -1,0 +1,278 @@
+{
+  "objective": "Dilute 60 g of 20 wt% sucrose solution to 8 wt%",
+  "http": 200,
+  "body": {
+    "workflow_id": "wf_45bc1708cd4ce79e",
+    "objective": "Dilute 60 g of 20 wt% sucrose solution to 8 wt%",
+    "title": "Dilute sucrose solution",
+    "family": "dilution",
+    "support": "SUPPORTED",
+    "summary": "Diluting adds water but no more solid. Because the amount of solid stays the same, you can work out exactly how much water brings the strength down to your target.",
+    "questions": [],
+    "gaps": [],
+    "alternatives": [],
+    "materials": [
+      {
+        "name": "sucrose",
+        "formula": "C12H22O11",
+        "smiles": "OC[C@H]1O[C@@](CO)(O[C@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@@H]1O",
+        "cas": "57-50-1",
+        "phase": "liquid",
+        "role": "in the 20% stock",
+        "amount": {
+          "value": 12.0,
+          "unit": "g"
+        },
+        "how_calculated": "20% of 60 g of stock.",
+        "sources": [],
+        "hazard_status": "NO_HAZARD_STATEMENTS_FOUND",
+        "hazard_statements": []
+      },
+      {
+        "name": "water",
+        "formula": "H2O",
+        "smiles": "O",
+        "cas": "7732-18-5",
+        "phase": "liquid",
+        "role": "to dilute with",
+        "amount": {
+          "value": 90.0,
+          "unit": "g"
+        },
+        "how_calculated": "The solid stays the same, so the total must grow from 60 g to 60 \u00d7 20 \u00f7 8 = 150 g.",
+        "sources": [],
+        "hazard_status": "NO_HAZARD_STATEMENTS_FOUND",
+        "hazard_statements": []
+      }
+    ],
+    "equipment": [
+      {
+        "equipment_id": "balance",
+        "kind": "balance",
+        "label": "Balance",
+        "purpose": "Weighs each substance"
+      }
+    ],
+    "vessels": [
+      {
+        "vessel_id": "beaker",
+        "label": "Beaker",
+        "kind": "beaker",
+        "capacity_ml": 250.0
+      }
+    ],
+    "steps": [
+      {
+        "step_id": "s1_charge_solution",
+        "order": 1,
+        "operation": "charge_solution",
+        "title": "Measure 60 g of 20% sucrose",
+        "why": "This is the strong solution you start from.",
+        "instructions": [
+          "Set the balance to zero with the beaker on it.",
+          "Pour in the stock until it reads 60 g."
+        ],
+        "parameters": [
+          {
+            "key": "mass_g",
+            "label": "Mass of stock",
+            "value": 60.0,
+            "unit": "g",
+            "min": 12.0,
+            "max": 120.0,
+            "step": 0.1,
+            "editable": true,
+            "help": ""
+          }
+        ],
+        "equipment_id": "balance",
+        "vessel_id": "beaker",
+        "target_vessel_id": null,
+        "expected": [
+          {
+            "key": "solution_g",
+            "label": "Solution measured out",
+            "value": 60.0,
+            "unit": "g"
+          },
+          {
+            "key": "solute_mol",
+            "label": "Sucrose in it",
+            "value": 0.0350573,
+            "unit": "mol"
+          }
+        ],
+        "watch_for": "The number on the balance.",
+        "done_when": "The balance reads the planned mass.",
+        "hybrid_actor": "vlab",
+        "status": "READY",
+        "blockers": [],
+        "evidence": {
+          "evidence_class": "CITED_REFERENCE",
+          "model": "Solution density and amount of substance",
+          "sources": [
+            "CRC Handbook of Chemistry and Physics (aqueous sucrose solubility in g/100 g H2O) (linear interpolation)"
+          ],
+          "assumptions": [],
+          "limits": [
+            "The stock solution is taken to be exactly the stated strength."
+          ],
+          "uncertainty": {
+            "model": "Solution density and amount of substance",
+            "applicability": {
+              "status": "NOT_ESTABLISHED",
+              "reasons": [
+                "The stock solution is taken to be exactly the stated strength."
+              ],
+              "cited_sources": [
+                "CRC Handbook of Chemistry and Physics (aqueous sucrose solubility in g/100 g H2O) (linear interpolation)"
+              ],
+              "declared_domain": null
+            },
+            "uncertainty": null,
+            "uncertainty_status": "NONE_CITED",
+            "statement": "VLab worked this out with Solution density and amount of substance. How far this can be trusted is not established here: the stock solution is taken to be exactly the stated strength.. This is a model result; no uncertainty is cited for it.",
+            "value": null
+          }
+        }
+      },
+      {
+        "step_id": "s2_charge",
+        "order": 2,
+        "operation": "charge",
+        "title": "Measure 90 g of water",
+        "why": "Water spreads the same amount of solid through more liquid, so the solution gets weaker.",
+        "instructions": [
+          "Set the balance to zero with the vessel on it.",
+          "Add water until the display reads 90 g.",
+          "Stir until it is even."
+        ],
+        "parameters": [
+          {
+            "key": "mass_g",
+            "label": "Mass of water",
+            "value": 90.0,
+            "unit": "g",
+            "min": 18.0,
+            "max": 180.0,
+            "step": 0.1,
+            "editable": true,
+            "help": "Changing this changes everything that follows, and the later steps will show it."
+          }
+        ],
+        "equipment_id": "balance",
+        "vessel_id": "beaker",
+        "target_vessel_id": null,
+        "expected": [
+          {
+            "key": "mass_added_g",
+            "label": "Water added",
+            "value": 90.0,
+            "unit": "g"
+          },
+          {
+            "key": "moles_added",
+            "label": "Amount added",
+            "value": 4.99584,
+            "unit": "mol"
+          },
+          {
+            "key": "vessel_mass_g",
+            "label": "Contents now",
+            "value": 150.0,
+            "unit": "g"
+          }
+        ],
+        "watch_for": "The number on the balance.",
+        "done_when": "The balance reads the amount you want (90 g is planned).",
+        "hybrid_actor": "you",
+        "status": "READY",
+        "blockers": [],
+        "evidence": {
+          "evidence_class": "CITED_REFERENCE",
+          "model": "Mass and amount bookkeeping (n = m / M)",
+          "sources": [
+            "Molar mass from standard atomic weights (RDKit)"
+          ],
+          "assumptions": [],
+          "limits": [
+            "Weighing error is not simulated."
+          ],
+          "uncertainty": {
+            "model": "Mass and amount bookkeeping (n = m / M)",
+            "applicability": {
+              "status": "INSIDE_CITED_DOMAIN",
+              "reasons": [],
+              "cited_sources": [
+                "Molar mass from standard atomic weights (RDKit)"
+              ],
+              "declared_domain": null
+            },
+            "uncertainty": null,
+            "uncertainty_status": "NONE_CITED",
+            "statement": "VLab worked this out with Mass and amount bookkeeping (n = m / M). Every component is inside the range the cited sources describe. This is a model result; no uncertainty is cited for it.",
+            "value": null
+          }
+        }
+      }
+    ],
+    "reading_notes": [],
+    "hazards": {
+      "overall": "NO_HAZARD_STATEMENTS_FOUND",
+      "materials": [
+        {
+          "name": "sucrose",
+          "status": "NO_HAZARD_STATEMENTS_FOUND",
+          "signal_word": null,
+          "statements": [],
+          "handling": [],
+          "source": {
+            "title": "PubChem CID 5988 GHS Classification: ECHA C&L Inventory notifications - Sucrose, 442 reports",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/5988/JSON?heading=GHS+Classification",
+            "retrieved_utc": "2026-12-22"
+          },
+          "additional_sources": [],
+          "identified_as": "sucrose",
+          "identified_by": [
+            "CAS number",
+            "name",
+            "structure"
+          ],
+          "notes": [
+            "Concentration '20 % w/w' was not used to lower any hazard: no cited concentration limit applies, so it is screened as the listed substance."
+          ],
+          "other_classifications": []
+        },
+        {
+          "name": "water",
+          "status": "NO_HAZARD_STATEMENTS_FOUND",
+          "signal_word": null,
+          "statements": [],
+          "handling": [],
+          "source": {
+            "title": "Airgas safety data sheet 001130 - Water (revision 2021-10-11): not classified",
+            "url": "https://www.airgas.com/msds/001130.pdf",
+            "retrieved_utc": "2026-12-22"
+          },
+          "additional_sources": [],
+          "identified_as": "water",
+          "identified_by": [
+            "CAS number",
+            "name",
+            "structure"
+          ],
+          "notes": [],
+          "other_classifications": []
+        }
+      ],
+      "incompatibilities": [],
+      "scope_note": "Hazard screen scope: published GHS hazard statements (physical, health, environmental), the chemical-weapons firewall, listing as a restricted explosives precursor (EU 2019/1148 Annex I) and a fixed set of reactive-group incompatibilities. It does not assess exposure, dose, scale, decomposition products, pressure, equipment, mixtures or reaction products, and it is not a risk assessment. An empty result means only that no hazard statement was found in the cited record. Concentration is not used to lower a hazard unless a cited limit is shown. This is for virtual procedures: consult the supplier's safety data sheet before handling anything physically.",
+      "withhold_guidance": false,
+      "reasons": []
+    },
+    "report": null,
+    "disclosures": [],
+    "notice": "This is a virtual procedure. It teaches how the experiment works and what the models predict. It has not been reviewed as a procedure for a physical laboratory.",
+    "scale_g": null
+  }
+}

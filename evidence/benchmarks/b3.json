@@ -1,0 +1,230 @@
+{
+  "benchmark_id": "B3",
+  "capability_id": "vlab.quantum.tddft_excitations",
+  "evidence_sha256": "fbebcc3d8582f31b0f28b5a8d4ab570269a19215e81a2014a74595dd61712582",
+  "executed_at": "2026-12-18T19:32:59.381570+00:00",
+  "kernel_lock_sha256": "e1bdfa3fd5e59f7c7996beab3b7db25fb787edf8122f6b4837a0a72c18ed4ae9",
+  "method_key": "b3lyp/def2-svp",
+  "metrics": {
+    "cases": [
+      {
+        "mode": "tda",
+        "molecule": "formaldehyde",
+        "states": [
+          {
+            "abs_error_ev": 7.701857375863597e-06,
+            "abs_error_f": 4.617446277680499e-17,
+            "computed_ev": 4.077679,
+            "computed_f": 0.0,
+            "reference_ev": 4.077671298142624,
+            "reference_f": 4.617446277680499e-17,
+            "state": 1,
+            "status": "PASS"
+          },
+          {
+            "abs_error_ev": 0.00012675672498829726,
+            "abs_error_f": 7.359855632244061e-06,
+            "computed_ev": 8.213096,
+            "computed_f": 0.169985,
+            "reference_ev": 8.212969243275012,
+            "reference_f": 0.16997764014436775,
+            "state": 2,
+            "status": "PASS"
+          },
+          {
+            "abs_error_ev": 9.923414435064615e-06,
+            "abs_error_f": 3.8262940982997096e-07,
+            "computed_ev": 9.256527,
+            "computed_f": 0.002076,
+            "reference_ev": 9.256517076585565,
+            "reference_f": 0.00207561737059017,
+            "state": 3,
+            "status": "PASS"
+          },
+          {
+            "abs_error_ev": 1.3911664940025048e-05,
+            "abs_error_f": 2.8699161929574e-07,
+            "computed_ev": 9.708902,
+            "computed_f": 0.006794,
+            "reference_ev": 9.70891591166494,
+            "reference_f": 0.006793713008380704,
+            "state": 4,
+            "status": "PASS"
+          }
+        ],
+        "status": "PASS"
+      },
+      {
+        "mode": "tddft",
+        "molecule": "formaldehyde",
+        "states": [
+          {
+            "abs_error_ev": 7.915485484843998e-06,
+            "abs_error_f": 3.608591215868985e-17,
+            "computed_ev": 4.055311,
+            "computed_f": 0.0,
+            "reference_ev": 4.055303084514515,
+            "reference_f": 3.608591215868985e-17,
+            "state": 1,
+            "status": "PASS"
+          },
+          {
+            "abs_error_ev": 0.00012475406770207087,
+            "abs_error_f": 5.262229361119308e-06,
+            "computed_ev": 8.177533,
+            "computed_f": 0.152039,
+            "reference_ev": 8.177408245932298,
+            "reference_f": 0.1520337377706389,
+            "state": 2,
+            "status": "PASS"
+          },
+          {
+            "abs_error_ev": 1.0167569458374714e-05,
+            "abs_error_f": 4.025112428345662e-07,
+            "computed_ev": 9.171701,
+            "computed_f": 0.001441,
+            "reference_ev": 9.171690832430542,
+            "reference_f": 0.0014414025112428346,
+            "state": 3,
+            "status": "PASS"
+          },
+          {
+            "abs_error_ev": 1.3795481700995538e-05,
+            "abs_error_f": 7.466815293906343e-08,
+            "computed_ev": 9.528392,
+            "computed_f": 0.0,
+            "reference_ev": 9.528405795481701,
+            "reference_f": 7.466815293906343e-08,
+            "state": 4,
+            "status": "PASS"
+          }
+        ],
+        "status": "PASS"
+      },
+      {
+        "mode": "tda",
+        "molecule": "ethylene",
+        "states": [
+          {
+            "abs_error_ev": 8.104865884206447e-06,
+            "abs_error_f": 9.244285396986713e-21,
+            "computed_ev": 8.196339,
+            "computed_f": 0.0,
+            "reference_ev": 8.196347104865884,
+            "reference_f": 9.244285396986713e-21,
+            "state": 1,
+            "status": "PASS"
+          },
+          {
+            "abs_error_ev": 3.096227894339165e-05,
+            "abs_error_f": 4.6766915145829077e-07,
+            "computed_ev": 8.500299,
+            "computed_f": 0.003464,
+            "reference_ev": 8.500329962278943,
+            "reference_f": 0.0034644676691514584,
+            "state": 2,
+            "status": "PASS"
+          },
+          {
+            "abs_error_ev": 2.1683291048901765e-05,
+            "abs_error_f": 4.466216784848598e-06,
+            "computed_ev": 8.853885,
+            "computed_f": 0.592535,
+            "reference_ev": 8.853906683291049,
+            "reference_f": 0.5925394662167849,
+            "state": 3,
+            "status": "PASS"
+          },
+          {
+            "abs_error_ev": 1.224847471803514e-05,
+            "abs_error_f": 4.1926323465122514e-20,
+            "computed_ev": 8.875898,
+            "computed_f": 0.0,
+            "reference_ev": 8.875910248474717,
+            "reference_f": 4.1926323465122514e-20,
+            "state": 4,
+            "status": "PASS"
+          }
+        ],
+        "status": "PASS"
+      },
+      {
+        "mode": "tddft",
+        "molecule": "ethylene",
+        "states": [
+          {
+            "abs_error_ev": 2.3140349929562376e-05,
+            "abs_error_f": 3.0656669751105703e-06,
+            "computed_ev": 8.148658,
+            "computed_f": 0.374938,
+            "reference_ev": 8.148681140349929,
+            "reference_f": 0.3749410656669751,
+            "state": 1,
+            "status": "PASS"
+          },
+          {
+            "abs_error_ev": 7.888932989530417e-06,
+            "abs_error_f": 1.033502813516753e-20,
+            "computed_ev": 8.182499,
+            "computed_f": 0.0,
+            "reference_ev": 8.18250688893299,
+            "reference_f": 1.033502813516753e-20,
+            "state": 2,
+            "status": "PASS"
+          },
+          {
+            "abs_error_ev": 3.133066472926771e-05,
+            "abs_error_f": 3.9015811969557446e-07,
+            "computed_ev": 8.490227,
+            "computed_f": 0.004243,
+            "reference_ev": 8.49025833066473,
+            "reference_f": 0.004243390158119696,
+            "state": 3,
+            "status": "PASS"
+          },
+          {
+            "abs_error_ev": 1.2150093731122524e-05,
+            "abs_error_f": 1.4121900551086605e-21,
+            "computed_ev": 8.8713,
+            "computed_f": 0.0,
+            "reference_ev": 8.87131215009373,
+            "reference_f": 1.4121900551086605e-21,
+            "state": 4,
+            "status": "PASS"
+          }
+        ],
+        "status": "PASS"
+      }
+    ],
+    "engine_versions": {
+      "platform": "Windows-11-10.0.26300-SP0",
+      "pyscf_engine_that_ran": "2.14.0",
+      "pyscf_in_this_interpreter": null,
+      "python": "3.13.15"
+    },
+    "method_error_reporting": {
+      "reason": "Thiel-set CC3/CASPT2 best estimates (Schreiber et al., J. Chem. Phys. 128, 134110 (2008)) could not be read from a primary source in this session; no value is transcribed from memory. Reporting only, not gated.",
+      "status": "NOT_REPORTED"
+    }
+  },
+  "qualification_status": "QUALIFIED",
+  "reason": "lowest 4 states of 4 molecule/mode runs within 0.001 eV and f 0.001",
+  "reference": {
+    "citation": "Psi4 1.11 (conda-forge build; qcengine 0.52.0, qcelemental 0.51.4) run by scripts/reference/psi4_reference_values.py in the owner-approved A2/A2b Psi4 environment on 2026-12-14; raw output tests/scientific/reference_data/vlab2/psi4_reference_values_2026-12-14.json. Psi4: D. G. A. Smith et al., J. Chem. Phys. 152, 184108 (2020)",
+    "doi_or_url": "https://doi.org/10.1063/5.0006002",
+    "file": "tests/scientific/reference_data/vlab2/b3_tddft_b3lyp_def2svp.json",
+    "licence": "Psi4 LGPL-3.0 (program); values computed by VLab qualification",
+    "retrieved_at": "2026-12-14T11:39:00Z"
+  },
+  "source_head": "25bcc2028d45095d3cfad7ac598ed054c7b9569e",
+  "source_tree_clean": true,
+  "status": "PASS",
+  "tolerance": {
+    "basis": "Spec 16 \u00a74 B3 correctness tolerance vs Psi4 cross-code; the lowest four singlet states are compared (six computed in both codes so no compared root sits at the Davidson boundary). They contain formaldehyde n->pi* (S1) and ethylene pi->pi* (bright state).",
+    "max_abs_excitation_ev": 0.001,
+    "max_abs_oscillator_strength": 0.001,
+    "nstates_computed": 6,
+    "states_compared": 4
+  },
+  "version": "2.0.0"
+}

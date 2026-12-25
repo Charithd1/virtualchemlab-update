@@ -1,0 +1,30 @@
+{
+  "http": 200,
+  "body": {
+    "host_probe": {
+      "total_physical_mb": 16074,
+      "non_vlab_used_mb": 9719,
+      "logical_cpus": 12,
+      "available_physical_mb": 6355,
+      "measured_at": "2026-12-23T03:15:23.889048+00:00",
+      "probe_source": "win32_GlobalMemoryStatusEx"
+    },
+    "host_reserve_mb": 4096,
+    "cpu_reserve_threads": 1,
+    "host_pool_mb": 2259,
+    "allocated_host_mb": 0,
+    "host_pool_remaining_mb": 2259,
+    "wsl_limit_mb": 7782,
+    "wsl_subpool_mb": 2259,
+    "allocated_wsl_mb": 0,
+    "wsl_subpool_remaining_mb": 2259,
+    "cpu_pool_threads": 11,
+    "allocated_cpu_threads": 0,
+    "cpu_pool_remaining_threads": 11,
+    "held_tokens": {},
+    "active_reservations": [],
+    "queued_jobs": [],
+    "overruns": [],
+    "admission_disclaimer": "Admission scheduling lowers out-of-memory risk on shared Windows/WSL hosts but does not eliminate OOM risk from external processes, estimation error, or WSL memory ballooning."
+  }
+}

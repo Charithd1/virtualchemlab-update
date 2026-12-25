@@ -1,0 +1,973 @@
+{
+  "objective": "Recrystallise 18 g of benzoic acid from water, filter, wash and dry the crystals",
+  "http": 200,
+  "body": {
+    "workflow_id": "wf_f1cbc5767d154314",
+    "objective": "Recrystallise 18 g of benzoic acid from water, filter, wash and dry the crystals",
+    "title": "How benzoic acid would be made, and what VLab knows about it",
+    "family": "drying",
+    "support": "ANALYSIS",
+    "summary": "VLab has the operation for this but its cited model does not reach the case asked for, for the plan. VLab can still describe benzoic acid: 26 values are given below, each with where it came from. A procedure for it is set out below: 1 of its 8 steps can be run on this bench, and each of the rest says what it rests on.",
+    "questions": [],
+    "gaps": [
+      {
+        "what": "A step could not run",
+        "why": "VLab built the step and ran it through the very operation that would carry it out, and the model turned it down: To know how much of the solid is dissolved in its own moisture, VLab needs cited solubility data for benzoic acid, which it does not have."
+      },
+      {
+        "what": "No solubility data for benzoic acid",
+        "why": "To say how much benzoic acid dissolves, or how much comes back out when a solution is cooled or boiled down, VLab needs solubilities measured in water at several temperatures. Its register has none for benzoic acid, and it has no record saying it is insoluble either, so it will not guess a number."
+      }
+    ],
+    "alternatives": [
+      "Record the proton NMR and mass spectrum of benzoic acid",
+      "Grow 30 g of potassium nitrate crystals by cooling a hot solution from 50 \u00b0C to 20 \u00b0C",
+      "Get table salt back out of salty water by evaporating it",
+      "Separate a mixture of 20 g salt and 30 g chalk"
+    ],
+    "materials": [],
+    "equipment": [],
+    "vessels": [],
+    "steps": [],
+    "reading_notes": [],
+    "hazards": {
+      "overall": "CAUTION",
+      "materials": [
+        {
+          "name": "benzoic acid",
+          "status": "CAUTION",
+          "signal_word": "Warning",
+          "statements": [
+            {
+              "code": "H318",
+              "text": "Causes serious eye damage",
+              "hazard_class": "Serious eye damage"
+            },
+            {
+              "code": "H371",
+              "text": "May cause damage to organs",
+              "hazard_class": "Specific target organ toxicity, single exposure"
+            },
+            {
+              "code": "H402",
+              "text": "Harmful to aquatic life",
+              "hazard_class": "Hazardous to the aquatic environment, acute"
+            }
+          ],
+          "handling": [
+            "Corrosive: chemical splash goggles, suitable gloves and a lab coat; emergency eyewash at hand.",
+            "Can damage organs: keep exposure as low as possible.",
+            "Harmful to the environment: collect as chemical waste, not down the drain.",
+            "Read the supplier's safety data sheet first."
+          ],
+          "source": {
+            "title": "ICSC 0103 - Benzoic acid (ILO/WHO International Chemical Safety Card, November 2023)",
+            "url": "https://chemicalsafety.ilo.org/dyn/icsc/showcard.display?p_card_id=0103&p_version=2&p_lang=en",
+            "retrieved_utc": "2026-12-22"
+          },
+          "additional_sources": [],
+          "identified_as": "benzoic acid",
+          "identified_by": [
+            "CAS number",
+            "name",
+            "structure"
+          ],
+          "notes": [],
+          "other_classifications": []
+        },
+        {
+          "name": "water",
+          "status": "NO_HAZARD_STATEMENTS_FOUND",
+          "signal_word": null,
+          "statements": [],
+          "handling": [],
+          "source": {
+            "title": "Airgas safety data sheet 001130 - Water (revision 2021-10-11): not classified",
+            "url": "https://www.airgas.com/msds/001130.pdf",
+            "retrieved_utc": "2026-12-22"
+          },
+          "additional_sources": [],
+          "identified_as": "water",
+          "identified_by": [
+            "CAS number",
+            "name",
+            "structure"
+          ],
+          "notes": [],
+          "other_classifications": []
+        }
+      ],
+      "incompatibilities": [],
+      "scope_note": "Hazard screen scope: published GHS hazard statements (physical, health, environmental), the chemical-weapons firewall, listing as a restricted explosives precursor (EU 2019/1148 Annex I) and a fixed set of reactive-group incompatibilities. It does not assess exposure, dose, scale, decomposition products, pressure, equipment, mixtures or reaction products, and it is not a risk assessment. An empty result means only that no hazard statement was found in the cited record. Concentration is not used to lower a hazard unless a cited limit is shown. This is for virtual procedures: consult the supplier's safety data sheet before handling anything physically.",
+      "withhold_guidance": false,
+      "reasons": []
+    },
+    "report": {
+      "subject": "benzoic acid",
+      "subtitle": "C7H6O2 \u00b7 122.123 g/mol \u00b7 dracylic acid, benzeneformic acid, benzenecarboxylic acid",
+      "procedure": {
+        "kind": "virtual_procedure",
+        "title": "Purifying benzoic acid",
+        "objective": "Recrystallise 18 g of benzoic acid from water, filter, wash and dry the crystals",
+        "intent": "PURIFICATION",
+        "family": "drying",
+        "target": "benzoic acid",
+        "summary": "This procedure walks through what it takes to purify benzoic acid, in the order you would do it. Nothing new is made here: you start with benzoic acid and the steps below separate it from what it came with, so every amount follows either from what you said or from the cited solubility data. 1 of the steps can actually be run and scored by this installation; the rest are there so the account is complete, and each one says what VLab would need in order to run it.",
+        "route": null,
+        "routes_not_used": [],
+        "materials": [
+          {
+            "name": "benzoic acid",
+            "formula": "C7H6O2",
+            "smiles": "O=C(O)c1ccccc1",
+            "cas": "65-85-0",
+            "mw_g_mol": 122.1,
+            "phase": "solid",
+            "role": "crude material to purify",
+            "amount": {
+              "value": 18.0,
+              "unit": "g"
+            },
+            "amount_mol": 0.1474,
+            "how_calculated": "You asked for 18 g.",
+            "sources": [
+              "Molar mass computed from the structure (RDKit standard atomic weights)."
+            ],
+            "hazard_status": "CAUTION",
+            "hazard_statements": [
+              {
+                "code": "H318",
+                "text": "Causes serious eye damage"
+              },
+              {
+                "code": "H371",
+                "text": "May cause damage to organs"
+              },
+              {
+                "code": "H402",
+                "text": "Harmful to aquatic life"
+              }
+            ],
+            "cited_facts": [
+              {
+                "label": "Melting point",
+                "value": 122.4,
+                "unit": "\u00b0C",
+                "source": "chemicals 1.5.2 melting-point table, method OPEN_NTBKM (the Jean-Claude Bradley Open Melting Point Dataset (median of the reported points))"
+              },
+              {
+                "label": "Boiling point at normal pressure (1 atm)",
+                "value": 250.2,
+                "unit": "\u00b0C",
+                "source": "chemicals 1.5.2 boiling-point table, method CRC_ORG (the CRC Handbook of Chemistry and Physics, table of organic compounds)"
+              },
+              {
+                "label": "Acid strength (pKa) of the benzoic acid group",
+                "value": 4.204,
+                "unit": "at 25 \u00b0C",
+                "source": "pKa 4.204 at 25 C: CRC Handbook 91st ed., p. 8-47, via PubChem CID 243 / HSDB"
+              }
+            ]
+          }
+        ],
+        "equipment": [
+          {
+            "equipment_id": "balance",
+            "kind": "balance",
+            "label": "Balance",
+            "purpose": "Weighs each substance",
+            "chosen_for": "Weigh out 18 g of benzoic acid"
+          },
+          {
+            "equipment_id": "beaker_hotplate",
+            "kind": "beaker_hotplate",
+            "label": "Beaker on a stirring hotplate",
+            "purpose": "Heats, cools and stirs",
+            "chosen_for": "Purify the crude benzoic acid by recrystallisation"
+          },
+          {
+            "equipment_id": "filter_funnel",
+            "kind": "filter_funnel",
+            "label": "Filter funnel",
+            "purpose": "Catches solid and lets liquid through",
+            "chosen_for": "Filter the mixture to catch the solid benzoic acid"
+          },
+          {
+            "equipment_id": "drying_oven",
+            "kind": "drying_oven",
+            "label": "Drying oven",
+            "purpose": "Removes the last of the water",
+            "chosen_for": "Dry the collected benzoic acid"
+          },
+          {
+            "equipment_id": "sample_vial",
+            "kind": "sample_vial",
+            "label": "Instrument sample tube",
+            "purpose": "Holds the sample for the spectrometer",
+            "chosen_for": "Record the proton NMR spectrum of the product"
+          },
+          {
+            "equipment_id": "ph_meter",
+            "kind": "ph_meter",
+            "label": "pH meter",
+            "purpose": "Reads how acidic a solution is",
+            "chosen_for": "Measure the pH of a solution of the product"
+          }
+        ],
+        "steps": [
+          {
+            "step_id": "p1",
+            "order": 1,
+            "stage": "prepare",
+            "title": "Weigh out 18 g of benzoic acid",
+            "why": "This is the crude material to purify the procedure starts from.",
+            "instructions": [
+              "Stand the clean vessel on the balance and set the balance to zero.",
+              "Add benzoic acid until the display reads 18 g."
+            ],
+            "grounding": "EXECUTABLE",
+            "operation": "charge",
+            "proposed_operation": "charge",
+            "equipment_id": "balance",
+            "observations_to_expect": "The balance reading rising to the planned amount and then holding steady.",
+            "done_when": "The balance reads the planned amount and the substance is in the vessel.",
+            "sources": [
+              "Molar mass computed from the structure (RDKit standard atomic weights).",
+              "Bench operation \u201ccharge\u201d: mass and amount bookkeeping (n = m / M)."
+            ],
+            "cited_values": [],
+            "derived_values": [],
+            "missing": [],
+            "equation": null
+          },
+          {
+            "step_id": "p2",
+            "order": 2,
+            "stage": "purify",
+            "title": "Purify the crude benzoic acid by recrystallisation",
+            "why": "Dissolving the solid and letting it come back out of solution leaves the impurities behind in the liquid, because they are present in too small an amount to come out with it.",
+            "instructions": [
+              "Dissolve the crude solid in the smallest amount of hot solvent that takes it all up.",
+              "Let the solution cool undisturbed, then filter off the crystals."
+            ],
+            "grounding": "ILLUSTRATIVE",
+            "operation": null,
+            "proposed_operation": null,
+            "equipment_id": "beaker_hotplate",
+            "observations_to_expect": "Crystals forming as the solution cools, and a coloured or cloudy liquid left behind.",
+            "done_when": "No more crystals form and the liquid above them has stopped changing.",
+            "sources": [],
+            "cited_values": [],
+            "derived_values": [],
+            "missing": [
+              {
+                "kind": "KNOWLEDGE",
+                "what": "How much solvent and at what temperature",
+                "why": "VLab has no cited solubility curve for benzoic acid, so it cannot work out how much solvent to use or how much would be recovered. No amount is invented here."
+              }
+            ],
+            "equation": null
+          },
+          {
+            "step_id": "p3",
+            "order": 3,
+            "stage": "separate",
+            "title": "Filter the mixture to catch the solid benzoic acid",
+            "why": "Benzoic acid is a solid at room temperature \u2014 it melts far above room temperature, as the cited melting point with this step shows \u2014 so pouring the mixture through a filter leaves it on the paper while the liquid runs through.",
+            "instructions": [
+              "Fit the filter paper into the funnel and stand the funnel over a clean flask.",
+              "Pour the mixture through, letting the liquid drain before adding more."
+            ],
+            "grounding": "ILLUSTRATIVE",
+            "operation": null,
+            "proposed_operation": "filter",
+            "equipment_id": "filter_funnel",
+            "observations_to_expect": "Solid building up on the paper while clear liquid collects underneath.",
+            "done_when": "No more liquid drips through and the solid on the paper no longer looks wet on top.",
+            "sources": [
+              "chemicals 1.5.2 melting-point table, method OPEN_NTBKM (the Jean-Claude Bradley Open Melting Point Dataset (median of the reported points))"
+            ],
+            "cited_values": [
+              {
+                "label": "Melting point",
+                "value": 122.4,
+                "unit": "\u00b0C",
+                "source": "chemicals 1.5.2 melting-point table, method OPEN_NTBKM (the Jean-Claude Bradley Open Melting Point Dataset (median of the reported points))"
+              }
+            ],
+            "derived_values": [],
+            "missing": [
+              {
+                "kind": "MODEL_LIMIT",
+                "what": "Running the filtration on the bench",
+                "why": "Slurry has no liquid phase to separate."
+              }
+            ],
+            "equation": null
+          },
+          {
+            "step_id": "p4",
+            "order": 4,
+            "stage": "purify",
+            "title": "Dry the collected benzoic acid",
+            "why": "The solid leaves the filter still wet, and the liquid clinging to it would be weighed as product.",
+            "instructions": [
+              "Spread the solid out and leave it to dry in the oven, well below the melting point cited with this step.",
+              "Weigh it, dry it again, and weigh it once more."
+            ],
+            "grounding": "ILLUSTRATIVE",
+            "operation": null,
+            "proposed_operation": "dry",
+            "equipment_id": "drying_oven",
+            "observations_to_expect": "The mass falling between weighings and then staying the same.",
+            "done_when": "Two weighings in a row agree, which means no more liquid is leaving.",
+            "sources": [
+              "chemicals 1.5.2 melting-point table, method OPEN_NTBKM (the Jean-Claude Bradley Open Melting Point Dataset (median of the reported points))"
+            ],
+            "cited_values": [
+              {
+                "label": "Melting point",
+                "value": 122.4,
+                "unit": "\u00b0C",
+                "source": "chemicals 1.5.2 melting-point table, method OPEN_NTBKM (the Jean-Claude Bradley Open Melting Point Dataset (median of the reported points))"
+              }
+            ],
+            "derived_values": [],
+            "missing": [
+              {
+                "kind": "MODEL_LIMIT",
+                "what": "Running the drying on the bench",
+                "why": "The filter paper is empty, so there is nothing to work with."
+              }
+            ],
+            "equation": null
+          },
+          {
+            "step_id": "p5",
+            "order": 5,
+            "stage": "characterise",
+            "title": "Check the melting point against the cited value",
+            "why": "A pure substance melts at its own temperature, and impurities drag that temperature down and spread it out. It is the quickest honest check that you have what you think you have.",
+            "instructions": [
+              "Take a small, dry sample of the product.",
+              "Melt it and compare the temperature with the cited melting point of 122.4 \u00b0C shown with this step."
+            ],
+            "grounding": "REFERENCE_GROUNDED",
+            "operation": null,
+            "proposed_operation": null,
+            "equipment_id": null,
+            "observations_to_expect": "A sharp change from solid to liquid if the sample is pure, a gradual softening if it is not.",
+            "done_when": "You have a measured melting range to compare with the cited value.",
+            "sources": [
+              "chemicals 1.5.2 melting-point table, method OPEN_NTBKM (the Jean-Claude Bradley Open Melting Point Dataset (median of the reported points))"
+            ],
+            "cited_values": [
+              {
+                "label": "Melting point",
+                "value": 122.4,
+                "unit": "\u00b0C",
+                "source": "chemicals 1.5.2 melting-point table, method OPEN_NTBKM (the Jean-Claude Bradley Open Melting Point Dataset (median of the reported points))"
+              }
+            ],
+            "derived_values": [],
+            "missing": [
+              {
+                "kind": "CAPABILITY",
+                "what": "Measuring the melting point here",
+                "why": "This installation has no melting-point operation, so the comparison value is cited but the measurement itself cannot be simulated."
+              }
+            ],
+            "equation": null
+          },
+          {
+            "step_id": "p6",
+            "order": 6,
+            "stage": "characterise",
+            "title": "Record the proton NMR spectrum of the product",
+            "why": "The spectrum counts the hydrogen atoms in each distinct position, which is direct evidence of the structure rather than of the mass alone.",
+            "instructions": [
+              "Dissolve a little of the dry product in the instrument's sample tube.",
+              "Record the proton NMR spectrum and compare it with the one VLab predicts from the structure."
+            ],
+            "grounding": "ILLUSTRATIVE",
+            "operation": null,
+            "proposed_operation": "nmr",
+            "equipment_id": "sample_vial",
+            "observations_to_expect": "Peaks where the predicted spectrum puts them, and no large extra peaks.",
+            "done_when": "The recorded spectrum can be set beside the predicted one.",
+            "sources": [],
+            "cited_values": [],
+            "derived_values": [],
+            "missing": [
+              {
+                "kind": "MODEL_LIMIT",
+                "what": "Running the proton NMR spectrum on the bench",
+                "why": "The watch glass is empty, so there is nothing to work with."
+              }
+            ],
+            "equation": null
+          },
+          {
+            "step_id": "p7",
+            "order": 7,
+            "stage": "characterise",
+            "title": "Record the mass spectrum of the product",
+            "why": "The heaviest peak gives the molecular mass, which tells you whether the formula is right.",
+            "instructions": [
+              "Dissolve a little of the dry product in the instrument's sample tube.",
+              "Record the mass spectrum and compare it with the one VLab predicts from the structure."
+            ],
+            "grounding": "ILLUSTRATIVE",
+            "operation": null,
+            "proposed_operation": "ms",
+            "equipment_id": "sample_vial",
+            "observations_to_expect": "Peaks where the predicted spectrum puts them, and no large extra peaks.",
+            "done_when": "The recorded spectrum can be set beside the predicted one.",
+            "sources": [],
+            "cited_values": [],
+            "derived_values": [],
+            "missing": [
+              {
+                "kind": "MODEL_LIMIT",
+                "what": "Running the mass spectrum on the bench",
+                "why": "The watch glass is empty, so there is nothing to work with."
+              }
+            ],
+            "equation": null
+          },
+          {
+            "step_id": "p8",
+            "order": 8,
+            "stage": "characterise",
+            "title": "Measure the pH of a solution of the product",
+            "why": "This substance takes part in acid-base equilibria, and its pH in water follows from its cited ionisation constant, so a reading that disagrees points at the wrong substance or at an impurity.",
+            "instructions": [
+              "Dissolve a weighed sample in water.",
+              "Read the pH and compare it with what the cited constant of 4.204 predicts."
+            ],
+            "grounding": "REFERENCE_GROUNDED",
+            "operation": null,
+            "proposed_operation": "measure_ph",
+            "equipment_id": "ph_meter",
+            "observations_to_expect": "A steady reading once the meter settles.",
+            "done_when": "The reading has stopped drifting and can be compared with the predicted value.",
+            "sources": [
+              "pKa 4.204 at 25 C: CRC Handbook 91st ed., p. 8-47, via PubChem CID 243 / HSDB"
+            ],
+            "cited_values": [
+              {
+                "label": "Acid strength (pKa) of the benzoic acid group",
+                "value": 4.204,
+                "unit": "at 25 \u00b0C",
+                "source": "pKa 4.204 at 25 C: CRC Handbook 91st ed., p. 8-47, via PubChem CID 243 / HSDB"
+              }
+            ],
+            "derived_values": [],
+            "missing": [],
+            "equation": null
+          }
+        ],
+        "quality": {
+          "summary": "Judge the result on material conservation and on agreement with cited values. VLab states no purity or yield specification, because it has none for this product.",
+          "checks": [
+            {
+              "what": "Agreement with a cited value: Melting point",
+              "how": "Compare your measurement with the cited value shown here. They should agree within the spread the source itself reports.",
+              "grounding": "REFERENCE_GROUNDED",
+              "basis": "a value read from an installed reference register",
+              "cited_values": [
+                {
+                  "label": "Melting point",
+                  "value": 122.4,
+                  "unit": "\u00b0C",
+                  "source": "chemicals 1.5.2 melting-point table, method OPEN_NTBKM (the Jean-Claude Bradley Open Melting Point Dataset (median of the reported points))"
+                }
+              ],
+              "derived_values": [],
+              "sources": [
+                "chemicals 1.5.2 melting-point table, method OPEN_NTBKM (the Jean-Claude Bradley Open Melting Point Dataset (median of the reported points))"
+              ]
+            },
+            {
+              "what": "Agreement with a cited value: Acid strength (pKa) of the benzoic acid group",
+              "how": "Compare your measurement with the cited value shown here. They should agree within the spread the source itself reports.",
+              "grounding": "REFERENCE_GROUNDED",
+              "basis": "a value read from an installed reference register",
+              "cited_values": [
+                {
+                  "label": "Acid strength (pKa) of the benzoic acid group",
+                  "value": 4.204,
+                  "unit": "at 25 \u00b0C",
+                  "source": "pKa 4.204 at 25 C: CRC Handbook 91st ed., p. 8-47, via PubChem CID 243 / HSDB"
+                }
+              ],
+              "derived_values": [],
+              "sources": [
+                "pKa 4.204 at 25 C: CRC Handbook 91st ed., p. 8-47, via PubChem CID 243 / HSDB"
+              ]
+            },
+            {
+              "what": "What the bench computes as you go",
+              "how": "The steps marked executable keep their own mass balance, so the figures they report can be checked against what you weigh at each stage.",
+              "grounding": "EXECUTABLE",
+              "basis": "the bench's own bookkeeping",
+              "cited_values": [],
+              "derived_values": [],
+              "sources": [
+                "VLab bench operations: mass and amount bookkeeping."
+              ]
+            }
+          ],
+          "missing": [
+            {
+              "kind": "KNOWLEDGE",
+              "what": "Purity, appearance and particle size",
+              "why": "VLab holds no specification for this product, so it will not state one. A purity figure, a colour or a crystal size given here would be invented."
+            }
+          ]
+        },
+        "notice": "This is a virtual teaching procedure. It shows how the objective would be approached and which parts of it VLab can actually compute. It is not a validated physical manufacturing SOP, it has not been run in a laboratory, and it must not be used as one without a qualified review and a full risk assessment.",
+        "grounding_summary": {
+          "EXECUTABLE": 1,
+          "REFERENCE_GROUNDED": 2,
+          "ILLUSTRATIVE": 5,
+          "UNSUPPORTED": 0
+        },
+        "hazards": {
+          "overall": "CAUTION",
+          "materials": [
+            {
+              "name": "benzoic acid",
+              "status": "CAUTION",
+              "signal_word": "Warning",
+              "statements": [
+                {
+                  "code": "H318",
+                  "text": "Causes serious eye damage",
+                  "hazard_class": "Serious eye damage"
+                },
+                {
+                  "code": "H371",
+                  "text": "May cause damage to organs",
+                  "hazard_class": "Specific target organ toxicity, single exposure"
+                },
+                {
+                  "code": "H402",
+                  "text": "Harmful to aquatic life",
+                  "hazard_class": "Hazardous to the aquatic environment, acute"
+                }
+              ],
+              "handling": [
+                "Corrosive: chemical splash goggles, suitable gloves and a lab coat; emergency eyewash at hand.",
+                "Can damage organs: keep exposure as low as possible.",
+                "Harmful to the environment: collect as chemical waste, not down the drain.",
+                "Read the supplier's safety data sheet first."
+              ],
+              "source": {
+                "title": "ICSC 0103 - Benzoic acid (ILO/WHO International Chemical Safety Card, November 2023)",
+                "url": "https://chemicalsafety.ilo.org/dyn/icsc/showcard.display?p_card_id=0103&p_version=2&p_lang=en",
+                "retrieved_utc": "2026-12-22"
+              },
+              "additional_sources": [],
+              "identified_as": "benzoic acid",
+              "identified_by": [
+                "CAS number",
+                "name",
+                "structure"
+              ],
+              "notes": [],
+              "other_classifications": []
+            },
+            {
+              "name": "water",
+              "status": "NO_HAZARD_STATEMENTS_FOUND",
+              "signal_word": null,
+              "statements": [],
+              "handling": [],
+              "source": {
+                "title": "Airgas safety data sheet 001130 - Water (revision 2021-10-11): not classified",
+                "url": "https://www.airgas.com/msds/001130.pdf",
+                "retrieved_utc": "2026-12-22"
+              },
+              "additional_sources": [],
+              "identified_as": "water",
+              "identified_by": [
+                "CAS number",
+                "name",
+                "structure"
+              ],
+              "notes": [],
+              "other_classifications": []
+            }
+          ],
+          "incompatibilities": [],
+          "scope_note": "Hazard screen scope: published GHS hazard statements (physical, health, environmental), the chemical-weapons firewall, listing as a restricted explosives precursor (EU 2019/1148 Annex I) and a fixed set of reactive-group incompatibilities. It does not assess exposure, dose, scale, decomposition products, pressure, equipment, mixtures or reaction products, and it is not a risk assessment. An empty result means only that no hazard statement was found in the cited record. Concentration is not used to lower a hazard unless a cited limit is shown. This is for virtual procedures: consult the supplier's safety data sheet before handling anything physically.",
+          "withhold_guidance": false,
+          "reasons": []
+        }
+      },
+      "summary": "VLab has the operation for this but its cited model does not reach the case asked for, for the plan. VLab can still describe benzoic acid: 26 values are given below, each with where it came from.",
+      "sections": [
+        {
+          "title": "What it is",
+          "entries": [
+            {
+              "label": "Structure written as SMILES",
+              "value": "O=C(O)c1ccccc1",
+              "unit": "",
+              "how": "The structure in VLab's standard text form, written by RDKit so that the same substance always reads the same way.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Molecular formula",
+              "value": "C7H6O2",
+              "unit": "",
+              "how": "Counted atom by atom from the structure by RDKit, written in the usual order (carbon, then hydrogen, then the rest alphabetically).",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Molecular weight",
+              "value": 122.123,
+              "unit": "g/mol",
+              "how": "The mass of one mole, added up by RDKit from the standard atomic weight of each atom in the structure.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Exact (monoisotopic) mass",
+              "value": 122.0367794,
+              "unit": "u",
+              "how": "The mass of a single molecule built only from each element's commonest isotope, added up by RDKit. This is the mass a mass spectrometer measures.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "InChI",
+              "value": "InChI=1S/C7H6O2/c8-7(9)6-4-2-1-3-5-6/h1-5H,(H,8,9)",
+              "unit": "",
+              "how": "A standard structure identifier generated by RDKit; two labs that draw the same molecule get the same InChI.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "InChIKey",
+              "value": "WPYMKLBDIGXBTP-UHFFFAOYSA-N",
+              "unit": "",
+              "how": "The short fixed-length form of the InChI identifier, generated by RDKit, used to look this substance up in databases.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "CAS registry number",
+              "value": "65-85-0",
+              "unit": "",
+              "how": "The registry number this structure matched in the chemicals package, found through its InChIKey. Every measured property below was looked up under this number, so it is worth checking that it is the substance you meant.",
+              "sources": [
+                "chemicals 1.5.2 identifier database, matched by InChIKey"
+              ]
+            }
+          ],
+          "note": "Worked out from the structure."
+        },
+        {
+          "title": "What the structure says",
+          "entries": [
+            {
+              "label": "Heavy atoms",
+              "value": 9,
+              "unit": "",
+              "how": "Every atom except hydrogen, counted by RDKit; it is a rough measure of how big the molecule is.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Rings",
+              "value": 1,
+              "unit": "",
+              "how": "Closed rings of atoms, counted by RDKit.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Rotatable bonds",
+              "value": 1,
+              "unit": "",
+              "how": "Single bonds the molecule can twist about, counted by RDKit; more of them means a floppier molecule.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Hydrogen-bond donors",
+              "value": 1,
+              "unit": "",
+              "how": "Groups that can offer a hydrogen to a neighbouring molecule, such as -OH and -NH, counted by RDKit.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Hydrogen-bond acceptors",
+              "value": 1,
+              "unit": "",
+              "how": "Atoms that can take a hydrogen offered by a neighbouring molecule, mostly oxygen and nitrogen, counted by RDKit.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Polar surface area",
+              "value": 37.3,
+              "unit": "A^2",
+              "how": "The share of the molecule's surface made of oxygen and nitrogen (with their hydrogens), computed by RDKit; it tracks how well a substance dissolves in water and crosses membranes.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Crippen logP",
+              "value": 1.3848,
+              "unit": "",
+              "how": "A computed guess at how the substance would split between oil and water: positive prefers oil, negative prefers water. RDKit adds up a contribution for each atom (Crippen's method). It is a calculation, not a measurement.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Molar refractivity",
+              "value": 33.4013,
+              "unit": "cm^3/mol",
+              "how": "A computed measure of how much the molecule's electrons can be pushed about by light, which goes with its size. RDKit adds up a contribution for each atom (Crippen's method).",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Overall electric charge",
+              "value": 0,
+              "unit": "",
+              "how": "The charge written into the structure, added up by RDKit: zero for a neutral molecule, non-zero for an ion.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Stereocentres",
+              "value": 0,
+              "unit": "",
+              "how": "Carbon atoms whose four different neighbours can be arranged in two mirror-image ways, counted by RDKit; each one doubles the number of possible forms of the molecule.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Lipinski's rule of five",
+              "value": "passes all four",
+              "unit": "",
+              "how": "Lipinski's rule of five is a rule of thumb about whether a drug is likely to be absorbed when swallowed, not a measurement: molecular weight at most 500 g/mol, logP at most 5, at most 5 hydrogen-bond donors and at most 10 acceptors. The four numbers were computed by RDKit from the structure and compared here.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            }
+          ],
+          "note": "Computed from the structure, not measured."
+        },
+        {
+          "title": "Measured properties on file",
+          "entries": [
+            {
+              "label": "Melting point",
+              "value": 122.4,
+              "unit": "\u00b0C",
+              "how": "A measured melting point, read from the Jean-Claude Bradley Open Melting Point Dataset (median of the reported points) through the chemicals package. It is the temperature at which the solid turns to liquid.",
+              "sources": [
+                "chemicals 1.5.2 melting-point table, method OPEN_NTBKM (the Jean-Claude Bradley Open Melting Point Dataset (median of the reported points))"
+              ]
+            },
+            {
+              "label": "Boiling point at normal pressure (1 atm)",
+              "value": 250.2,
+              "unit": "\u00b0C",
+              "how": "A measured boiling point, read from the CRC Handbook of Chemistry and Physics, table of organic compounds through the chemicals package.",
+              "sources": [
+                "chemicals 1.5.2 boiling-point table, method CRC_ORG (the CRC Handbook of Chemistry and Physics, table of organic compounds)"
+              ]
+            },
+            {
+              "label": "Heat of fusion (melting)",
+              "value": 18.02,
+              "unit": "kJ/mol",
+              "how": "A measured heat of fusion, read from the CRC Handbook of Chemistry and Physics through the chemicals package. It is the heat one mole takes in to melt, at the melting point.",
+              "sources": [
+                "chemicals 1.5.2 heat-of-fusion table, method CRC (the CRC Handbook of Chemistry and Physics)"
+              ]
+            },
+            {
+              "label": "Vapour pressure at 25 \u00b0C",
+              "value": 0.4988395286,
+              "unit": "Pa",
+              "how": "Read at 25 \u00b0C from the vapour-pressure correlation fitted to measurements that the thermo package ships for this substance (method LANDOLT), used only inside the temperature range that correlation covers.",
+              "sources": [
+                "thermo 0.6.1 vapour-pressure correlation, method LANDOLT"
+              ]
+            },
+            {
+              "label": "Critical temperature",
+              "value": 478.85,
+              "unit": "\u00b0C",
+              "how": "Read through the chemicals package from the PSRK compilation, which mixes experimental and estimated values. That compilation does not say which of its entries were measured and which were estimated, so this critical temperature may be either. Above this temperature the substance cannot be made liquid by pressure alone, however hard it is squeezed.",
+              "sources": [
+                "chemicals 1.5.2 critical-temperature table, method PSRK (the PSRK compilation, which mixes experimental and estimated values)"
+              ]
+            },
+            {
+              "label": "Critical pressure",
+              "value": 45.59625,
+              "unit": "bar",
+              "how": "Read through the chemicals package from the PSRK compilation, which mixes experimental and estimated values. That compilation does not say which of its entries were measured and which were estimated, so this critical pressure may be either. It is the pressure needed to keep liquid and vapour together at the critical temperature.",
+              "sources": [
+                "chemicals 1.5.2 critical-pressure table, method PSRK (the PSRK compilation, which mixes experimental and estimated values)"
+              ]
+            },
+            {
+              "label": "Critical molar volume",
+              "value": 341.0,
+              "unit": "cm^3/mol",
+              "how": "Read through the chemicals package from the PSRK compilation, which mixes experimental and estimated values. That compilation does not say which of its entries were measured and which were estimated, so this critical molar volume may be either. It is the volume one mole fills at the critical point.",
+              "sources": [
+                "chemicals 1.5.2 critical-volume table, method PSRK (the PSRK compilation, which mixes experimental and estimated values)"
+              ]
+            }
+          ],
+          "note": "Values from the installed reference databases."
+        },
+        {
+          "title": "In water",
+          "entries": [
+            {
+              "label": "Acid strength (pKa) of the benzoic acid group",
+              "value": 4.204,
+              "unit": "at 25 \u00b0C",
+              "how": "A cited ionisation constant from VLab's acid-base register, the same value its pH and titration steps use. pKa is the pH at which half of that group has given its proton away; the lower the number, the stronger the acid. This step is C6H5COOH losing a proton to give C6H5COO-. The source notes: the source gives no enthalpy of ionisation: the pK is used unchanged within 5 C of its temperature (an enthalpy of 5 kJ/mol would shift it by less than 0.02).",
+              "sources": [
+                "pKa 4.204 at 25 C: CRC Handbook 91st ed., p. 8-47, via PubChem CID 243 / HSDB"
+              ]
+            }
+          ],
+          "note": "What VLab has cited for this substance in water."
+        }
+      ],
+      "spectra": [
+        {
+          "name": "Predicted proton (1H) NMR spectrum at 400 MHz",
+          "x_label": "Chemical shift",
+          "y_label": "Protons",
+          "x_unit": "ppm",
+          "y_unit": "H",
+          "points": [
+            [
+              11.45,
+              1.0
+            ],
+            [
+              8.09,
+              2.0
+            ],
+            [
+              7.55,
+              1.0
+            ],
+            [
+              7.39,
+              2.0
+            ]
+          ],
+          "how": "Predicted from the structure by the same NMR model the bench's NMR step uses, which adds up a shift contribution for each neighbouring group. It is a prediction, not a spectrum measured on an instrument.",
+          "limits": [
+            "First-order N+1 weak coupling approximation assumes Delta nu / J > 10. Protic OH/NH protons are modeled under rapid chemical exchange collapsing multiplets to singlets. Strong coupling (AB, ABX) requires full quantum spin density Hamiltonian.",
+            "Screening-level empirical 1H-NMR additivity model (parameterized for CDCl3); not a reference or quantum-chemical spectrum.",
+            "Strong coupling regime (Delta_nu / J < 10) detected at 7.39/7.55 ppm (Delta_nu/J=8.2); first-order N+1 multiplets omit roofing and higher-order spin effects.",
+            "Protic -OH/-NH chemical shifts depend strongly on solvent, temperature, and concentration (modeled as rapid-exchange singlets)."
+          ]
+        },
+        {
+          "name": "Predicted mass spectrum",
+          "x_label": "Mass to charge",
+          "y_label": "Relative height",
+          "x_unit": "m/z",
+          "y_unit": "%",
+          "points": [
+            [
+              123.0441,
+              100.0
+            ],
+            [
+              124.0474,
+              7.72
+            ],
+            [
+              125.0493,
+              0.67
+            ],
+            [
+              126.052,
+              0.04
+            ]
+          ],
+          "how": "Worked out from the structure by the same model the bench's mass-spectrum step uses, from the exact masses of the isotopes and how common each one is in nature. It is a prediction, not a measurement.",
+          "limits": [
+            "Fragmentation is not predicted: only the whole molecule and its isotopes appear."
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "what": "Density as a liquid at 25 \u00b0C",
+          "why": "VLab has no measured liquid-density correlation covering this temperature for this substance. For a substance that is solid at room temperature there is nothing to report."
+        },
+        {
+          "what": "How much dissolves in water",
+          "why": "VLab's cited solubility table does not cover this substance, and it will not guess a number. Without it the lab cannot work out how much water a given amount needs."
+        }
+      ],
+      "findings": [
+        {
+          "reason": "MODEL_LIMIT",
+          "subject": "the plan",
+          "what": "A step could not run",
+          "why": "VLab built the step and ran it through the very operation that would carry it out, and the model turned it down: To know how much of the solid is dissolved in its own moisture, VLab needs cited solubility data for benzoic acid, which it does not have.",
+          "fix": "Change the step's settings so the model is inside its cited range, or supply the measurement it asks for.",
+          "evidence": [
+            "the operation that would run this step refused it: To know how much of the solid is dissolved in its own moisture, VLab needs cited solubility data for benzoic acid, which it does not have."
+          ],
+          "severity": "blocking"
+        },
+        {
+          "reason": "KNOWLEDGE_MISSING",
+          "subject": "benzoic acid",
+          "what": "No solubility data for benzoic acid",
+          "why": "To say how much benzoic acid dissolves, or how much comes back out when a solution is cooled or boiled down, VLab needs solubilities measured in water at several temperatures. Its register has none for benzoic acid, and it has no record saying it is insoluble either, so it will not guess a number.",
+          "fix": "Supply a measured solubility curve for benzoic acid in water (grams per 100 g of water at several temperatures) with the source it came from, or ask about one of the 12 substances already in the register: ammonium chloride, citric acid, d-glucose, glucose, potassium bromide, potassium chloride.",
+          "evidence": [
+            "\u201cbenzoic acid\u201d is not in the aqueous-solubility register (vqclab_formulation.unit_ops.AQUEOUS_SOLUBILITY_G_PER_100G, 12 substances)",
+            "\u201cbenzoic acid\u201d is not in the insoluble-solids register behind bench_physics.lookup_insoluble"
+          ],
+          "severity": "note"
+        }
+      ]
+    },
+    "disclosures": [],
+    "notice": "This is a virtual procedure. It teaches how the experiment works and what the models predict. It has not been reviewed as a procedure for a physical laboratory.",
+    "scale_g": null
+  }
+}

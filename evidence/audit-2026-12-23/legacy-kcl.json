@@ -1,0 +1,150 @@
+{
+  "objective": "Prepare 125 mL of 0.20 mol/L potassium chloride solution",
+  "http": 200,
+  "body": {
+    "blueprint_id": "compiled_9dc37a3a0d7c",
+    "guided_procedure": {
+      "procedure_id": "proc_11749d8a2ed4",
+      "version": 1,
+      "title": "Compiled Lab: Prepare 125 mL of 0.20 mol/L potassium chloride solution",
+      "objective": "Prepare 125 mL of 0.20 mol/L potassium chloride solution",
+      "feasibility": "clarification_needed",
+      "beginner_overview": "This objective ('Prepare 125 mL of 0.20 mol/L potassium chloride solution') currently has feasibility 'clarification_needed'. To preserve scientific honesty, VLab has disabled execution and did not fabricate materials, operating conditions, or simulation steps.",
+      "epistemic_summary": {
+        "VALIDATED_REFERENCE": "Established chemical identity, molecular formula, or physical constant resolved from RDKit or curated reference tables.",
+        "COMPUTATIONAL_ESTIMATE": "Quantity, spectrum, thermodynamic flash, hydraulic sizing, or reactor trajectory computed by a numerical model or screening correlation; subject to model assumptions and qualification scope.",
+        "VIRTUAL_INSTRUCTION": "Interactive step telling you how to operate the 3D Virtual Lab controls (charging vessels, stepping solvers, transferring virtual samples, logging notes).",
+        "UNAVAILABLE": "Information, capability, or physical process not supported by the current host simulation engines or missing required user specification."
+      },
+      "safety_and_hazards": [
+        "VIRTUAL SIMULATION ONLY \u2014 NOT A VALIDATED WET-LAB SOP. This guided procedure is generated strictly for interactive computational exploration inside the VLab virtual laboratory. It must NEVER be used as physical laboratory instructions, especially by beginners. Any real-world chemical or engineering work requires qualified supervision, institutional EHS review, primary peer-reviewed literature, and official GHS Safety Data Sheets (SDS).",
+        "Automated virtual chemical safety audit (vlab.task.chemical_safety_audit) is scheduled to flag known structural or process hazards before downstream steps.",
+        "Physical workup, crystallization, and filtration are NOT physics-simulated on the host runtime (marked PLANNED_ONLY) and must not be executed as physical instructions.",
+        "Execution is disabled because plan feasibility is 'clarification_needed'. No physical or virtual execution steps have been fabricated."
+      ],
+      "virtual_only_notice": "VIRTUAL SIMULATION ONLY \u2014 NOT A VALIDATED WET-LAB SOP. This guided procedure is generated strictly for interactive computational exploration inside the VLab virtual laboratory. It must NEVER be used as physical laboratory instructions, especially by beginners. Any real-world chemical or engineering work requires qualified supervision, institutional EHS review, primary peer-reviewed literature, and official GHS Safety Data Sheets (SDS).",
+      "materials": [
+        {
+          "name": "Potassium chloride",
+          "formula": "ClK",
+          "role": "target_species",
+          "target_mass_g": null,
+          "moles": null,
+          "mw_g_mol": 74.551,
+          "smiles": "[Cl-].[K+]",
+          "hazard_note": "Virtual target species material (Potassium chloride). Consult official GHS SDS and institutional safety guidelines before any physical handling. Automated virtual chemical safety firewall screening is included in this procedure.",
+          "provenance": "VALIDATED_REFERENCE"
+        }
+      ],
+      "apparatus": [
+        {
+          "equipment_kind": "property-analyzer",
+          "label": "Molecular Properties & Safety Screening (Potassium chloride)",
+          "role": "Safety & Property Screening Bench",
+          "purpose": "Hosts virtual station 'safety' backed by capability 'vlab.task.chemical_safety_audit' (EXECUTABLE_NOW).",
+          "camera_preset": "reagent-rack",
+          "capability_id": "vlab.task.chemical_safety_audit",
+          "status": "EXECUTABLE_NOW"
+        }
+      ],
+      "steps": [
+        {
+          "step_id": "proc_step_1_clarification_needed",
+          "step_number": 1,
+          "title": "Clarify Objective Parameters Before Execution",
+          "phase": "clarification",
+          "target_equipment_kind": "overview",
+          "camera_preset": "overview",
+          "inspector_tab": "reagents",
+          "purpose": "Resolve ambiguous chemical species, mixture composition, or operating conditions so the compiler can ground the workflow without guessing.",
+          "interaction_controls": [
+            "Review clarification questions in the Guided Procedure panel",
+            "Edit the objective prompt with explicit chemical names and conditions",
+            "Re-compile the virtual laboratory blueprint"
+          ],
+          "required_inputs": [
+            {
+              "label": "Clarification Question 1",
+              "value": "The requested product '/L potassium chloride solution' is not a single registered substance: the closest identity, potassium chloride (ClK), does not account for the whole name. Give the product as a chemical name, formula or SMILES, or state its composition (component names with mass or volume fractions) if it is a formulation or a mixture.",
+              "unit": null,
+              "provenance": "UNAVAILABLE"
+            },
+            {
+              "label": "Clarification Question 2",
+              "value": "Specify at least one concentration (e.g., 10 wt% or 20 mol%) or a second component for mixture preparation.",
+              "unit": null,
+              "provenance": "UNAVAILABLE"
+            }
+          ],
+          "prerequisites": [],
+          "expected_observations": [
+            "Once missing species/conditions are supplied, the compiler will generate an executable virtual workflow."
+          ],
+          "completion_criteria_key": "clarification_required",
+          "completion_criteria_text": "Provide the requested clarifications and re-compile the objective.",
+          "executability": "BLOCKED",
+          "epistemic_label": "UNAVAILABLE",
+          "delegatable_in_hybrid": false,
+          "blocked_reason": "Execution is disabled until the objective is clarified. Missing details: (1) The requested product '/L potassium chloride solution' is not a single registered substance: the closest identity, potassium chloride (ClK), does not account for the whole name. Give the product as a chemical name, formula or SMILES, or state its composition (component names with mass or volume fractions) if it is a formulation or a mixture. (2) Specify at least one concentration (e.g., 10 wt% or 20 mol%) or a second component for mixture preparation."
+        }
+      ],
+      "references": [
+        {
+          "title": "Scientific Principle 1",
+          "source_type": "VALIDATED_REFERENCE",
+          "note": "Ideal gravimetric and molar solution bookkeeping (mass conservation: sum(m_i) = m_total); all non-mass bases (mol%, vol%) converted via verified MW or unmixed pure-constituent 20 \u00b0C densities. Does not model solubility limits, enthalpy of dissolution, or activity non-ideality."
+        },
+        {
+          "title": "RDKit Cheminformatics & Curated Chemical Reference Table",
+          "source_type": "VALIDATED_REFERENCE",
+          "note": "Molecular formulas, exact molecular weights, and curated physical densities."
+        },
+        {
+          "title": "VLab Analytical Predictors (1H-NMR & ESI-TOF Mass Spec)",
+          "source_type": "COMPUTATIONAL_ESTIMATE",
+          "note": "In-silico proton shift/multiplet prediction and monoisotopic isotopic distribution from SMILES."
+        }
+      ],
+      "unsupported_gaps": [
+        {
+          "code": "CAPABILITY_GAP",
+          "domain": "objective_understanding",
+          "reason": "The requested product '/L potassium chloride solution' was not identified as a single registered substance (PRODUCT_DISCORDANT). VLab refuses to treat a starting material, solvent or partial name match as the product.",
+          "supported_alternatives": [
+            "Name the product as a chemical name, formula or SMILES (e.g. 'sodium acetate trihydrate', 'CuSO4.5H2O', 'CC(=O)Oc1ccccc1C(=O)O').",
+            "If it is a formulation, material or mixture, state its components with mass or volume fractions (e.g. '70 wt% ethanol, 29 wt% water, 1 wt% carbomer')."
+          ]
+        },
+        {
+          "code": "CAPABILITY_GAP",
+          "domain": "dissolution_and_concentration_measurement",
+          "reason": "Physical dissolution kinetics, electrolyte solubility equilibrium, and physical concentration sensor measurement (e.g., conductivity, refractometry, titration) are not yet host-simulated. Exact ideal gravimetric/molar mass bookkeeping is provided in the Bill of Materials.",
+          "supported_alternatives": [
+            "Use the computed Bill of Materials to dispense and track gravimetric vessel charges.",
+            "Use POST /lab/manufacturing/analyze-sample after charging to compute sample-specific gravimetric/molar concentration from vessel state.",
+            "For aqueous glycerol mixtures, use vlab.engine.formulation_benchmark for viscosity and density evaluation."
+          ]
+        },
+        {
+          "code": "CAPABILITY_GAP",
+          "domain": "requested_operation",
+          "reason": "None of these steps carries out what the objective asks for: they only screen or characterise a molecule it names. This is not a workflow for the objective.",
+          "supported_alternatives": [
+            "Open the guided laboratory (/lab/experiment), which plans the operation itself or says why it cannot."
+          ]
+        }
+      ],
+      "honesty_disclosures": [
+        "No total batch mass was specified; using ESTIMATED reference scale of 100 g for gravimetric BOM bookkeeping.",
+        "Solution preparation BOM represents ideal gravimetric mass conservation before purity or hydration corrections; physical dissolution and concentration sensor readout are not host-simulated.",
+        "VLab refuses to treat potassium chloride as the product of '/L potassium chloride solution': concordance violations [\"Resolved identity 'potassium chloride' does not account for requested word(s) ['/l']; the request names more than this single substance.\"]."
+      ],
+      "clarification_needed": true,
+      "clarification_questions": [
+        "The requested product '/L potassium chloride solution' is not a single registered substance: the closest identity, potassium chloride (ClK), does not account for the whole name. Give the product as a chemical name, formula or SMILES, or state its composition (component names with mass or volume fractions) if it is a formulation or a mixture.",
+        "Specify at least one concentration (e.g., 10 wt% or 20 mol%) or a second component for mixture preparation."
+      ]
+    },
+    "markdown": "# Compiled Lab: Prepare 125 mL of 0.20 mol/L potassium chloride solution\n\n- **Procedure ID:** `proc_11749d8a2ed4`\n- **Version:** `v1`\n- **Feasibility:** `clarification_needed`\n- **Objective:** Prepare 125 mL of 0.20 mol/L potassium chloride solution\n\n> **VIRTUAL-SIMULATION-ONLY SAFETY NOTICE**\n> VIRTUAL SIMULATION ONLY \u2014 NOT A VALIDATED WET-LAB SOP. This guided procedure is generated strictly for interactive computational exploration inside the VLab virtual laboratory. It must NEVER be used as physical laboratory instructions, especially by beginners. Any real-world chemical or engineering work requires qualified supervision, institutional EHS review, primary peer-reviewed literature, and official GHS Safety Data Sheets (SDS).\n\n## Overview\n\nThis objective ('Prepare 125 mL of 0.20 mol/L potassium chloride solution') currently has feasibility 'clarification_needed'. To preserve scientific honesty, VLab has disabled execution and did not fabricate materials, operating conditions, or simulation steps.\n\n## Epistemic Distinctions\n\n- **`VALIDATED_REFERENCE`**: Established chemical identity, molecular formula, or physical constant resolved from RDKit or curated reference tables.\n- **`COMPUTATIONAL_ESTIMATE`**: Quantity, spectrum, thermodynamic flash, hydraulic sizing, or reactor trajectory computed by a numerical model or screening correlation; subject to model assumptions and qualification scope.\n- **`VIRTUAL_INSTRUCTION`**: Interactive step telling you how to operate the 3D Virtual Lab controls (charging vessels, stepping solvers, transferring virtual samples, logging notes).\n- **`UNAVAILABLE`**: Information, capability, or physical process not supported by the current host simulation engines or missing required user specification.\n\n## Safety & Hazards\n\n- VIRTUAL SIMULATION ONLY \u2014 NOT A VALIDATED WET-LAB SOP. This guided procedure is generated strictly for interactive computational exploration inside the VLab virtual laboratory. It must NEVER be used as physical laboratory instructions, especially by beginners. Any real-world chemical or engineering work requires qualified supervision, institutional EHS review, primary peer-reviewed literature, and official GHS Safety Data Sheets (SDS).\n- Automated virtual chemical safety audit (vlab.task.chemical_safety_audit) is scheduled to flag known structural or process hazards before downstream steps.\n- Physical workup, crystallization, and filtration are NOT physics-simulated on the host runtime (marked PLANNED_ONLY) and must not be executed as physical instructions.\n- Execution is disabled because plan feasibility is 'clarification_needed'. No physical or virtual execution steps have been fabricated.\n\n## Materials & Reagents\n\n| Name | Formula | Role | Target Mass (g) | Moles | MW (g/mol) | Provenance | Hazard Note |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Potassium chloride | `ClK` | target_species | N/A | N/A | 74.5510 | `VALIDATED_REFERENCE` | Virtual target species material (Potassium chloride). Consult official GHS SDS and institutional safety guidelines before any physical handling. Automated virtual chemical safety firewall screening is included in this procedure. |\n\n## Apparatus & Virtual Stations\n\n- **Molecular Properties & Safety Screening (Potassium chloride)** (`property-analyzer`, status: `EXECUTABLE_NOW`, capability: `vlab.task.chemical_safety_audit`) \u2014 Hosts virtual station 'safety' backed by capability 'vlab.task.chemical_safety_audit' (EXECUTABLE_NOW).\n\n## Ordered Procedure Steps\n\n### Step 1: Clarify Objective Parameters Before Execution [`BLOCKED` | `UNAVAILABLE`]\n\n- **Phase:** `clarification` | **Equipment:** `overview` | **Delegatable in Hybrid:** `False`\n- **Purpose:** Resolve ambiguous chemical species, mixture composition, or operating conditions so the compiler can ground the workflow without guessing.\n- **Blocked / Limitation Reason:** Execution is disabled until the objective is clarified. Missing details: (1) The requested product '/L potassium chloride solution' is not a single registered substance: the closest identity, potassium chloride (ClK), does not account for the whole name. Give the product as a chemical name, formula or SMILES, or state its composition (component names with mass or volume fractions) if it is a formulation or a mixture. (2) Specify at least one concentration (e.g., 10 wt% or 20 mol%) or a second component for mixture preparation.\n- **Operating Conditions / Inputs:**\n  - Clarification Question 1: `The requested product '/L potassium chloride solution' is not a single registered substance: the closest identity, potassium chloride (ClK), does not account for the whole name. Give the product as a chemical name, formula or SMILES, or state its composition (component names with mass or volume fractions) if it is a formulation or a mixture.` (`UNAVAILABLE`)\n  - Clarification Question 2: `Specify at least one concentration (e.g., 10 wt% or 20 mol%) or a second component for mixture preparation.` (`UNAVAILABLE`)\n- **Controls:** Review clarification questions in the Guided Procedure panel; Edit the objective prompt with explicit chemical names and conditions; Re-compile the virtual laboratory blueprint\n- **Expected Observations:** Once missing species/conditions are supplied, the compiler will generate an executable virtual workflow.\n- **Completion Criteria (`clarification_required`):** Provide the requested clarifications and re-compile the objective.\n\n## Clarification Needed\n\n- The requested product '/L potassium chloride solution' is not a single registered substance: the closest identity, potassium chloride (ClK), does not account for the whole name. Give the product as a chemical name, formula or SMILES, or state its composition (component names with mass or volume fractions) if it is a formulation or a mixture.\n- Specify at least one concentration (e.g., 10 wt% or 20 mol%) or a second component for mixture preparation.\n\n## Unsupported Capability Gaps\n\n- **`objective_understanding`** (CAPABILITY_GAP): The requested product '/L potassium chloride solution' was not identified as a single registered substance (PRODUCT_DISCORDANT). VLab refuses to treat a starting material, solvent or partial name match as the product.\n- **`dissolution_and_concentration_measurement`** (CAPABILITY_GAP): Physical dissolution kinetics, electrolyte solubility equilibrium, and physical concentration sensor measurement (e.g., conductivity, refractometry, titration) are not yet host-simulated. Exact ideal gravimetric/molar mass bookkeeping is provided in the Bill of Materials.\n- **`requested_operation`** (CAPABILITY_GAP): None of these steps carries out what the objective asks for: they only screen or characterise a molecule it names. This is not a workflow for the objective.\n\n## Honesty Disclosures\n\n- No total batch mass was specified; using ESTIMATED reference scale of 100 g for gravimetric BOM bookkeeping.\n- Solution preparation BOM represents ideal gravimetric mass conservation before purity or hydration corrections; physical dissolution and concentration sensor readout are not host-simulated.\n- VLab refuses to treat potassium chloride as the product of '/L potassium chloride solution': concordance violations [\"Resolved identity 'potassium chloride' does not account for requested word(s) ['/l']; the request names more than this single substance.\"].\n\n## References & Models\n\n- **Scientific Principle 1** (`VALIDATED_REFERENCE`): Ideal gravimetric and molar solution bookkeeping (mass conservation: sum(m_i) = m_total); all non-mass bases (mol%, vol%) converted via verified MW or unmixed pure-constituent 20 \u00b0C densities. Does not model solubility limits, enthalpy of dissolution, or activity non-ideality.\n- **RDKit Cheminformatics & Curated Chemical Reference Table** (`VALIDATED_REFERENCE`): Molecular formulas, exact molecular weights, and curated physical densities.\n- **VLab Analytical Predictors (1H-NMR & ESI-TOF Mass Spec)** (`COMPUTATIONAL_ESTIMATE`): In-silico proton shift/multiplet prediction and monoisotopic isotopic distribution from SMILES.\n"
+  }
+}

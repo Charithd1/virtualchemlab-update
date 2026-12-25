@@ -1,0 +1,109 @@
+{
+  "benchmark_id": "B7",
+  "capability_id": "vlab.instrument.ms_isotope",
+  "evidence_sha256": "caa9fb8895f6a012f949842e8410d739e7c9378256f6f87144c59d2591543669",
+  "executed_at": "2026-12-18T19:33:38.375110+00:00",
+  "kernel_lock_sha256": "e1bdfa3fd5e59f7c7996beab3b7db25fb787edf8122f6b4837a0a72c18ed4ae9",
+  "method_key": "vlab.method.ms_isotope_convolution",
+  "metrics": {
+    "case_checks": [
+      {
+        "abs_diff_pct": 0.0025,
+        "actual_pct": 1.13,
+        "expected_pct": 1.1275,
+        "formula": "CH4",
+        "metric": "[M+1]+/[M]+",
+        "name": "Methane_C_pattern",
+        "passed": true,
+        "tolerance_pct": 0.1
+      },
+      {
+        "abs_diff_pct": 0.0224,
+        "actual_pct": 32.17,
+        "expected_pct": 32.1924,
+        "formula": "C6H5Cl",
+        "metric": "[M+2]+/[M]+",
+        "name": "Chlorobenzene_Cl_pattern",
+        "passed": true,
+        "tolerance_pct": 0.1
+      },
+      {
+        "abs_diff_pct": 0.0144,
+        "actual_pct": 97.46,
+        "expected_pct": 97.4744,
+        "formula": "C6H5Br",
+        "metric": "[M+2]+/[M]+",
+        "name": "Bromobenzene_Br_pattern",
+        "passed": true,
+        "tolerance_pct": 0.1
+      }
+    ],
+    "elemental_checks": [
+      {
+        "abs_diff_pct": 0.0,
+        "actual_pct": 98.93,
+        "element": "C",
+        "expected_pct": 98.93,
+        "mass_number": 12,
+        "passed": true
+      },
+      {
+        "abs_diff_pct": 0.0,
+        "actual_pct": 1.07,
+        "element": "C",
+        "expected_pct": 1.07,
+        "mass_number": 13,
+        "passed": true
+      },
+      {
+        "abs_diff_pct": 0.0,
+        "actual_pct": 75.76,
+        "element": "Cl",
+        "expected_pct": 75.76,
+        "mass_number": 35,
+        "passed": true
+      },
+      {
+        "abs_diff_pct": 0.0,
+        "actual_pct": 24.24,
+        "element": "Cl",
+        "expected_pct": 24.24,
+        "mass_number": 37,
+        "passed": true
+      },
+      {
+        "abs_diff_pct": 0.0,
+        "actual_pct": 50.69,
+        "element": "Br",
+        "expected_pct": 50.69,
+        "mass_number": 79,
+        "passed": true
+      },
+      {
+        "abs_diff_pct": 0.0,
+        "actual_pct": 49.31,
+        "element": "Br",
+        "expected_pct": 49.31,
+        "mass_number": 81,
+        "passed": true
+      }
+    ]
+  },
+  "qualification_status": "QUALIFIED",
+  "reason": "All B7 IUPAC CIAAW 2021 isotope checks passed",
+  "reference": {
+    "citation": "IUPAC Commission on Isotopic Abundances and Atomic Weights (CIAAW 2021), Standard Natural Isotopic Compositions",
+    "doi_or_url": "https://www.ciaaw.org/isotopic-abundances.htm",
+    "file": "tests/scientific/reference_data/vlab2/b7_ms_iupac_references.json",
+    "licence": "CC BY-SA 4.0 / IUPAC CIAAW",
+    "retrieved_at": "2026-12-10T00:00:00Z"
+  },
+  "source_head": "25bcc2028d45095d3cfad7ac598ed054c7b9569e",
+  "source_tree_clean": true,
+  "status": "PASS",
+  "tolerance": {
+    "basis": "Spec 16 \u00a74 B7 <= 0.1% relative abundance against IUPAC CIAAW 2021 isotopic abundances",
+    "max_abs_diff_pct": 0.1
+  },
+  "version": "2.0.0"
+}

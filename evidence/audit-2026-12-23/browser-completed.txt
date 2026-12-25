@@ -1,0 +1,245 @@
+Window: "Lab – VLab - Google Chrome", App: chrome.exe.
+	0 window Lab – VLab - Google Chrome Secondary Actions: Raise
+		1 pane (disabled)
+		2 pane (region) Lab – VLab - Google Chrome - Dasari
+			3 pane (region)
+				4 pane (region)
+					5 pane (region)
+						6 button Minimize ID: view_1
+						7 button Restore ID: view_3
+						8 button Close ID: view_4
+					9 pane (region)
+						10 pane (region)
+							11 toolbar (tool bar) ID: view_1000
+								12 button Back ID: view_1001
+								13 button (disabled) Forward ID: view_1002
+								14 button Reload ID: view_1003
+								15 group
+									16 button View site information ID: view_1011
+									17 text field (edit) (settable, string) Address and search bar Description: Ask Google or type a URL Value: 127.0.0.1:3100/lab/experiment/vx_42dfc4b128ff4781 ID: view_1012
+									18 pane (region)
+										19 button Bookmark this tab
+								20 pane (region)
+									21 button Extensions ID: view_1006
+								22 pane (region)
+								23 button Dasari ID: view_1018
+								24 button Chrome ID: view_1007
+						25 pane (region)
+							26 pane (region)
+								27 pane (region)
+								28 document Lab – VLab Value: http://127.0.0.1:3100/lab/experiment/vx_42dfc4b128ff4781 ID: RootWebArea
+									29 hyperlink (link) Skip to content Value: http://127.0.0.1:3100/lab/experiment#main-content
+									30 group (header)
+										31 button (toggle button) Toggle workspaces navigation
+										32 hyperlink (link) VLab Value: http://127.0.0.1:3100/
+										33 group (navigation) Primary
+											34 hyperlink (link) Lab Description: Say what you want to do, then do it at the bench with a guide Value: http://127.0.0.1:3100/lab/experiment
+											35 hyperlink (link) Project Description: Questions, experiments, recent runs, interrupted work Value: http://127.0.0.1:3100/
+											36 hyperlink (link) Manufacturing Description: Reactors, separations and instruments for making a product at scale Value: http://127.0.0.1:3100/lab/manufacturing
+											37 hyperlink (link) Procedure Description: Complete guided scientific procedures, saved protocols, and comparison Value: http://127.0.0.1:3100/lab/procedure
+											38 hyperlink (link) Stations Description: Every station by domain; set up, run, look, compare, keep Value: http://127.0.0.1:3100/station
+											39 hyperlink (link) Workflows Description: Prepare, check, run, monitor, cancel Value: http://127.0.0.1:3100/workflows
+											40 hyperlink (link) Compare Description: Compare 2 to 12 runs Value: http://127.0.0.1:3100/compare
+											41 hyperlink (link) Notebook Description: Write, keep values, report, export Value: http://127.0.0.1:3100/notebook
+											42 hyperlink (link) Library Description: All runs and provenance records Value: http://127.0.0.1:3100/results
+											43 hyperlink (link) System Description: Packs, approvals, qualification, memory Value: http://127.0.0.1:3100/capabilities
+										44 button Find or run a command
+										45 button Theme: system. Switch colour theme Description: Switch colour theme (system, light, dark)
+										46 button Density: dense. Switch row density Description: Switch row density (28 px dense / 36 px comfortable)
+									47 group (main) ID: main-content
+										146 text (heading) Prepare potassium chloride solution Description: Prepare 125 mL of 0.20 mol/L potassium chloride solution
+										159 text 4
+										160 text of
+										161 text 4
+										162 text steps done
+										163 button Record
+										164 hyperlink (link) Leave Value: http://127.0.0.1:3100/lab/experiment
+										165 status bar (status)
+											166 text Experiment finished. 4 of 4 steps done.
+										209 image (graphic) Laboratory bench. The same information is given as text after this picture.
+										168 list
+											383 list item 125 mL volumetric flask: 125 mL of liquid, at 25 °C.
+										210 button (toggle button) Balance
+										267 button (toggle button) Volumetric flask
+										211 button (toggle button) Whole bench
+										172 button (toggle button) As text
+										173 group (details)
+											174 button (disclosure triangle) Drawn for orientation
+												175 text Drawn for orientation
+										176 group (region) Guide
+											177 button Step 4 of 4 All steps
+											178 text (heading) Fill to the mark
+											385 text The flask is filled to 125 mL and the solution is 0.2 mol/L.
+											386 table Readings from this step compared with what was expected
+												387 text Readings from this step compared with what was expected
+												388 data item (row)
+													389 data item (column header) Reading
+													390 data item (column header) Observed
+													391 data item (column header) Expected
+												392 data item (row)
+													393 data item (row header) Volume as expected
+													394 data item (item) 125 mL Description: 125 mL
+													395 data item (item) 125 mL
+												396 data item (row)
+													397 data item (row header) Potassium chloride concentration as expected
+													398 data item (item) 0.2 mol/L Description: 0.200001 mol/L
+													399 data item (item) 0.2 mol/L
+											400 list
+												401 list item (term) Water to add, as set
+													402 text Water to add, as set
+												403 text 37.18 g
+											404 text You did this step.
+											204 group (details)
+												205 button (disclosure triangle) Where these numbers come from
+													206 text Where these numbers come from
+											405 button See the result
+									113 group (footer) System status
+										114 status bar (status)
+											115 text Backend:
+											116 text ok
+											117 text AI mode:
+											118 text on
+											119 text Egress:
+											120 text offline
+											121 text Jobs:
+											122 text 0 running · 0 queued
+											123 group Description: Source: win32_GlobalMemoryStatusEx | Total: 16,074 MiB | Available: 6,058 MiB | Runnable pool above reserve: 1,962 MiB | Measured: 2026-12-23T03:14:20.358720+00:00 (just now)
+												124 text Memory:
+												125 text OS avail 6,058 MiB · Runnable 1,962 MiB above 4,096 MiB reserve
+									126 text (alert)
+							127 pane (region)
+						128 pane (region)
+							129 pane (region)
+								130 button Tab search
+							131 pane (region) ID: view_21
+								132 tab
+									133 tab item (selectable) Lab – VLab ID: view_20
+										134 button Close
+									135 tab item (selectable) Lab – VLab ID: view_20
+										136 button Close
+								137 pane (region)
+							138 button New Tab
+							139 pane (region)
+							140 pane (region)
+								141 button Open Gemini in Chrome
+								142 pane (region)
+						143 pane (region)
+
+Document text: ```
+Skip to content
+Toggle workspaces navigation
+VLab
+Lab
+Project
+Manufacturing
+Procedure
+Stations
+Workflows
+Compare
+Notebook
+Library
+System
+Find or run
+Ctrl K
+Theme: system
+Density: dense
+Prepare potassium chloride solution
+4 of 4 steps done
+Record
+Leave
+Experiment finished. 4 of 4 steps done.
+￼
+125 mL volumetric flask: 125 mL of liquid, at 25 °C.
+Balance
+Volumetric flask
+Whole bench
+As text
+Drawn for orientation
+Step 4 of 4
+All steps
+Fill to the mark
+The flask is filled to 125 mL and the solution is 0.2 mol/L.
+Readings from this step compared with what was expected
+Reading
+Observed
+Expected
+Volume
+as expected
+125 mL
+125 mL
+Potassium chloride concentration
+as expected
+0.2 mol/L
+0.2 mol/L
+Water to add, as set
+37.18 g
+You did this step.
+Where these numbers come from
+See the result
+Backend: ok
+AI mode: on
+Egress: offline
+Jobs: 0 running · 0 queued
+Memory: OS avail 6,058 MiB · Runnable 1,962 MiB above 4,096 MiB reserve
+￼
+```
+
+Focused element: 17 text field (edit) (settable, string) Address and search bar Description: Ask Google or type a URL Value: 127.0.0.1:3100/lab/experiment/vx_42dfc4b128ff4781 ID: view_1012
+
+Document text:
+Skip to content
+Toggle workspaces navigation
+VLab
+Lab
+Project
+Manufacturing
+Procedure
+Stations
+Workflows
+Compare
+Notebook
+Library
+System
+Find or run
+Ctrl K
+Theme: system
+Density: dense
+Prepare potassium chloride solution
+4 of 4 steps done
+Record
+Leave
+Experiment finished. 4 of 4 steps done.
+￼
+125 mL volumetric flask: 125 mL of liquid, at 25 °C.
+Balance
+Volumetric flask
+Whole bench
+As text
+Drawn for orientation
+Step 4 of 4
+All steps
+Fill to the mark
+The flask is filled to 125 mL and the solution is 0.2 mol/L.
+Readings from this step compared with what was expected
+Reading
+Observed
+Expected
+Volume
+as expected
+125 mL
+125 mL
+Potassium chloride concentration
+as expected
+0.2 mol/L
+0.2 mol/L
+Water to add, as set
+37.18 g
+You did this step.
+Where these numbers come from
+See the result
+Backend: ok
+AI mode: on
+Egress: offline
+Jobs: 0 running · 0 queued
+Memory: OS avail 6,058 MiB · Runnable 1,962 MiB above 4,096 MiB reserve
+￼

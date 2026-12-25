@@ -1,0 +1,531 @@
+{
+  "objective": "Purify 14 g of lactose by recrystallization from water",
+  "http": 200,
+  "body": {
+    "workflow_id": "wf_7b8cc4e4c446ab59",
+    "objective": "Purify 14 g of lactose by recrystallization from water",
+    "title": "Guidance withheld",
+    "family": null,
+    "support": "WITHHELD",
+    "summary": "VLab does not give step-by-step guidance for this one. (+)-Lactose: VLab has no hazard record for it, so it cannot say what the dangers are.",
+    "questions": [],
+    "gaps": [
+      {
+        "what": "No hazard record for (+)-Lactose",
+        "why": "VLab has no safety data sheet on file for (+)-Lactose, so it will not give bench guidance for it: when it does not know the hazards it stops rather than guesses. This is a gap in VLab's data, not a statement that (+)-Lactose is dangerous. Nothing here says (+)-Lactose is harmful or harmless."
+      },
+      {
+        "what": "No solubility data for (+)-Lactose",
+        "why": "To say how much (+)-Lactose dissolves, or how much comes back out when a solution is cooled or boiled down, VLab needs solubilities measured in water at several temperatures. Its register has none for (+)-Lactose, and it has no record saying it is insoluble either, so it will not guess a number."
+      }
+    ],
+    "alternatives": [
+      "Grow 30 g of potassium nitrate crystals by cooling a hot solution from 50 \u00b0C to 20 \u00b0C",
+      "Get table salt back out of salty water by evaporating it",
+      "Separate a mixture of 20 g salt and 30 g chalk",
+      "Prepare 250 mL of 0.5 M sodium chloride solution"
+    ],
+    "materials": [],
+    "equipment": [],
+    "vessels": [],
+    "steps": [],
+    "reading_notes": [],
+    "hazards": {
+      "overall": "NOT_ASSESSED",
+      "materials": [
+        {
+          "name": "(+)-Lactose",
+          "status": "NOT_ASSESSED",
+          "signal_word": null,
+          "statements": [],
+          "handling": [],
+          "source": {
+            "title": null,
+            "url": null,
+            "retrieved_utc": null
+          },
+          "additional_sources": [],
+          "identified_as": null,
+          "identified_by": [],
+          "notes": [],
+          "other_classifications": []
+        },
+        {
+          "name": "water",
+          "status": "NO_HAZARD_STATEMENTS_FOUND",
+          "signal_word": null,
+          "statements": [],
+          "handling": [],
+          "source": {
+            "title": "Airgas safety data sheet 001130 - Water (revision 2021-10-11): not classified",
+            "url": "https://www.airgas.com/msds/001130.pdf",
+            "retrieved_utc": "2026-12-22"
+          },
+          "additional_sources": [],
+          "identified_as": "water",
+          "identified_by": [
+            "CAS number",
+            "name",
+            "structure"
+          ],
+          "notes": [],
+          "other_classifications": []
+        }
+      ],
+      "incompatibilities": [],
+      "scope_note": "Hazard screen scope: published GHS hazard statements (physical, health, environmental), the chemical-weapons firewall, listing as a restricted explosives precursor (EU 2019/1148 Annex I) and a fixed set of reactive-group incompatibilities. It does not assess exposure, dose, scale, decomposition products, pressure, equipment, mixtures or reaction products, and it is not a risk assessment. An empty result means only that no hazard statement was found in the cited record. Concentration is not used to lower a hazard unless a cited limit is shown. This is for virtual procedures: consult the supplier's safety data sheet before handling anything physically.",
+      "withhold_guidance": true,
+      "reasons": [
+        "(+)-Lactose: no GHS hazard record is available for this exact substance"
+      ]
+    },
+    "report": {
+      "subject": "(+)-Lactose",
+      "subtitle": "C12H22O11 \u00b7 342.297 g/mol \u00b7 4-o-\u03b2-d-galactopyranosyl-d-glucose, ahl, aletobiose",
+      "procedure": null,
+      "summary": "VLab stops short of guidance here because something it needs is not on file for (+)-Lactose, which is a gap in its data and not a verdict on the substance. VLab can still describe (+)-Lactose: 24 values are given below, each with where it came from.",
+      "sections": [
+        {
+          "title": "What it is",
+          "entries": [
+            {
+              "label": "Structure written as SMILES",
+              "value": "O=C[C@H](O)[C@@H](O)[C@H](O[C@@H]1O[C@H](CO)[C@H](O)[C@H](O)[C@H]1O)[C@H](O)CO",
+              "unit": "",
+              "how": "The structure in VLab's standard text form, written by RDKit so that the same substance always reads the same way.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Molecular formula",
+              "value": "C12H22O11",
+              "unit": "",
+              "how": "Counted atom by atom from the structure by RDKit, written in the usual order (carbon, then hydrogen, then the rest alphabetically).",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Molecular weight",
+              "value": 342.297,
+              "unit": "g/mol",
+              "how": "The mass of one mole, added up by RDKit from the standard atomic weight of each atom in the structure.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Exact (monoisotopic) mass",
+              "value": 342.1162115,
+              "unit": "u",
+              "how": "The mass of a single molecule built only from each element's commonest isotope, added up by RDKit. This is the mass a mass spectrometer measures.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "InChI",
+              "value": "InChI=1S/C12H22O11/c13-1-4(16)7(18)11(5(17)2-14)23-12-10(21)9(20)8(19)6(3-15)22-12/h1,4-12,14-21H,2-3H2/t4-,5+,6+,7+,8-,9-,10+,11+,12-/m0/s1",
+              "unit": "",
+              "how": "A standard structure identifier generated by RDKit; two labs that draw the same molecule get the same InChI.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "InChIKey",
+              "value": "DKXNBNKWCZZMJT-JVCRWLNRSA-N",
+              "unit": "",
+              "how": "The short fixed-length form of the InChI identifier, generated by RDKit, used to look this substance up in databases.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "CAS registry number",
+              "value": "63-42-3",
+              "unit": "",
+              "how": "The registry number this structure matched in the chemicals package, found through its InChIKey. Every measured property below was looked up under this number, so it is worth checking that it is the substance you meant.",
+              "sources": [
+                "chemicals 1.5.2 identifier database, matched by InChIKey"
+              ]
+            }
+          ],
+          "note": "Worked out from the structure."
+        },
+        {
+          "title": "What the structure says",
+          "entries": [
+            {
+              "label": "Heavy atoms",
+              "value": 23,
+              "unit": "",
+              "how": "Every atom except hydrogen, counted by RDKit; it is a rough measure of how big the molecule is.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Rings",
+              "value": 1,
+              "unit": "",
+              "how": "Closed rings of atoms, counted by RDKit.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Rotatable bonds",
+              "value": 8,
+              "unit": "",
+              "how": "Single bonds the molecule can twist about, counted by RDKit; more of them means a floppier molecule.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Hydrogen-bond donors",
+              "value": 8,
+              "unit": "",
+              "how": "Groups that can offer a hydrogen to a neighbouring molecule, such as -OH and -NH, counted by RDKit.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Hydrogen-bond acceptors",
+              "value": 11,
+              "unit": "",
+              "how": "Atoms that can take a hydrogen offered by a neighbouring molecule, mostly oxygen and nitrogen, counted by RDKit.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Polar surface area",
+              "value": 197.37,
+              "unit": "A^2",
+              "how": "The share of the molecule's surface made of oxygen and nitrogen (with their hydrogens), computed by RDKit; it tracks how well a substance dissolves in water and crosses membranes.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Crippen logP",
+              "value": -5.5546,
+              "unit": "",
+              "how": "A computed guess at how the substance would split between oil and water: positive prefers oil, negative prefers water. RDKit adds up a contribution for each atom (Crippen's method). It is a calculation, not a measurement.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Molar refractivity",
+              "value": 69.8104,
+              "unit": "cm^3/mol",
+              "how": "A computed measure of how much the molecule's electrons can be pushed about by light, which goes with its size. RDKit adds up a contribution for each atom (Crippen's method).",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Overall electric charge",
+              "value": 0,
+              "unit": "",
+              "how": "The charge written into the structure, added up by RDKit: zero for a neutral molecule, non-zero for an ion.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Stereocentres",
+              "value": 9,
+              "unit": "",
+              "how": "Carbon atoms whose four different neighbours can be arranged in two mirror-image ways, counted by RDKit; each one doubles the number of possible forms of the molecule.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            },
+            {
+              "label": "Lipinski's rule of five",
+              "value": "breaks 8 hydrogen-bond donors is more than 5 and 11 hydrogen-bond acceptors is more than 10",
+              "unit": "",
+              "how": "Lipinski's rule of five is a rule of thumb about whether a drug is likely to be absorbed when swallowed, not a measurement: molecular weight at most 500 g/mol, logP at most 5, at most 5 hydrogen-bond donors and at most 10 acceptors. The four numbers were computed by RDKit from the structure and compared here.",
+              "sources": [
+                "RDKit 2026.09.1, computed from the structure"
+              ]
+            }
+          ],
+          "note": "Computed from the structure, not measured."
+        },
+        {
+          "title": "Measured properties on file",
+          "entries": [
+            {
+              "label": "Melting point",
+              "value": 201.5,
+              "unit": "\u00b0C",
+              "how": "A measured melting point, read from CAS Common Chemistry through the chemicals package. It is the temperature at which the solid turns to liquid.",
+              "sources": [
+                "chemicals 1.5.2 melting-point table, method COMMON_CHEMISTRY (CAS Common Chemistry)"
+              ]
+            },
+            {
+              "label": "Boiling point at normal pressure (1 atm)",
+              "value": 1035.59,
+              "unit": "\u00b0C",
+              "how": "Not a measured value: the boiling point was estimated from the structure by the Joback group-contribution method, which adds up a contribution for each group of atoms, as implemented in the chemicals boiling-point table.",
+              "sources": [
+                "chemicals 1.5.2 boiling-point table, method JOBACK"
+              ]
+            },
+            {
+              "label": "Heat of fusion (melting)",
+              "value": 53.023,
+              "unit": "kJ/mol",
+              "how": "Not a measured value: the heat of fusion was estimated from the structure by the Joback group-contribution method, which adds up a contribution for each group of atoms, as implemented in the chemicals heat-of-fusion table. It is the heat one mole takes in to melt, at the melting point.",
+              "sources": [
+                "chemicals 1.5.2 heat-of-fusion table, method JOBACK"
+              ]
+            },
+            {
+              "label": "Critical temperature",
+              "value": 1591.8172,
+              "unit": "\u00b0C",
+              "how": "Not a measured value: the critical temperature was estimated from the structure by the Joback group-contribution method, which adds up a contribution for each group of atoms, as implemented in the chemicals critical-temperature table. Above this temperature the substance cannot be made liquid by pressure alone, however hard it is squeezed.",
+              "sources": [
+                "chemicals 1.5.2 critical-temperature table, method JOBACK"
+              ]
+            },
+            {
+              "label": "Critical pressure",
+              "value": 45.59213,
+              "unit": "bar",
+              "how": "Not a measured value: the critical pressure was estimated from the structure by the Joback group-contribution method, which adds up a contribution for each group of atoms, as implemented in the chemicals critical-pressure table. It is the pressure needed to keep liquid and vapour together at the critical temperature.",
+              "sources": [
+                "chemicals 1.5.2 critical-pressure table, method JOBACK"
+              ]
+            },
+            {
+              "label": "Critical molar volume",
+              "value": 820.5,
+              "unit": "cm^3/mol",
+              "how": "Not a measured value: the critical molar volume was estimated from the structure by the Joback group-contribution method, which adds up a contribution for each group of atoms, as implemented in the chemicals critical-volume table. It is the volume one mole fills at the critical point.",
+              "sources": [
+                "chemicals 1.5.2 critical-volume table, method JOBACK"
+              ]
+            }
+          ],
+          "note": "Values from the installed reference databases."
+        }
+      ],
+      "spectra": [
+        {
+          "name": "Predicted proton (1H) NMR spectrum at 400 MHz",
+          "x_label": "Chemical shift",
+          "y_label": "Protons",
+          "x_unit": "ppm",
+          "y_unit": "H",
+          "points": [
+            [
+              9.75,
+              1.0
+            ],
+            [
+              6.64,
+              1.0
+            ],
+            [
+              5.59,
+              1.0
+            ],
+            [
+              4.88,
+              1.0
+            ],
+            [
+              4.71,
+              1.0
+            ],
+            [
+              4.61,
+              1.0
+            ],
+            [
+              4.58,
+              1.0
+            ],
+            [
+              4.58,
+              1.0
+            ],
+            [
+              4.56,
+              1.0
+            ],
+            [
+              4.53,
+              1.0
+            ],
+            [
+              4.02,
+              2.0
+            ],
+            [
+              3.99,
+              2.0
+            ],
+            [
+              2.65,
+              1.0
+            ],
+            [
+              2.65,
+              1.0
+            ],
+            [
+              2.65,
+              1.0
+            ],
+            [
+              2.65,
+              1.0
+            ],
+            [
+              2.65,
+              1.0
+            ],
+            [
+              2.65,
+              1.0
+            ],
+            [
+              2.65,
+              1.0
+            ],
+            [
+              2.65,
+              1.0
+            ]
+          ],
+          "how": "Predicted from the structure by the same NMR model the bench's NMR step uses, which adds up a shift contribution for each neighbouring group. It is a prediction, not a spectrum measured on an instrument.",
+          "limits": [
+            "First-order N+1 weak coupling approximation assumes Delta nu / J > 10. Protic OH/NH protons are modeled under rapid chemical exchange collapsing multiplets to singlets. Strong coupling (AB, ABX) requires full quantum spin density Hamiltonian.",
+            "Screening-level empirical 1H-NMR additivity model (parameterized for CDCl3); not a reference or quantum-chemical spectrum.",
+            "Strong coupling regime (Delta_nu / J < 10) detected at 4.71/4.58 ppm (Delta_nu/J=7.3), 4.58/4.56 ppm (Delta_nu/J=1.1), 4.53/4.61 ppm (Delta_nu/J=4.5), 4.61/4.58 ppm (Delta_nu/J=1.7); first-order N+1 multiplets omit roofing and higher-order spin effects.",
+            "Protic -OH/-NH chemical shifts depend strongly on solvent, temperature, and concentration (modeled as rapid-exchange singlets)."
+          ]
+        },
+        {
+          "name": "Predicted mass spectrum",
+          "x_label": "Mass to charge",
+          "y_label": "Relative height",
+          "x_unit": "m/z",
+          "y_unit": "%",
+          "points": [
+            [
+              343.1235,
+              100.0
+            ],
+            [
+              344.1269,
+              13.65
+            ],
+            [
+              345.1285,
+              3.12
+            ],
+            [
+              346.1314,
+              0.34
+            ],
+            [
+              347.1333,
+              0.04
+            ]
+          ],
+          "how": "Worked out from the structure by the same model the bench's mass-spectrum step uses, from the exact masses of the isotopes and how common each one is in nature. It is a prediction, not a measurement.",
+          "limits": [
+            "Fragmentation is not predicted: only the whole molecule and its isotopes appear."
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "what": "Density as a liquid at 25 \u00b0C",
+          "why": "VLab has no measured liquid-density correlation covering this temperature for this substance. For a substance that is solid at room temperature there is nothing to report."
+        },
+        {
+          "what": "Vapour pressure at 25 \u00b0C",
+          "why": "VLab has no measured vapour-pressure correlation that covers this temperature for this substance, and it will not extrapolate one beyond the range its source states."
+        },
+        {
+          "what": "How much dissolves in water",
+          "why": "VLab's cited solubility table does not cover this substance, and it will not guess a number. Without it the lab cannot work out how much water a given amount needs."
+        },
+        {
+          "what": "Acid or base strength (pKa)",
+          "why": "This substance is not in VLab's register of acids and bases, which holds cited ionisation constants for a fixed set of systems. Without one the lab cannot predict a pH for it."
+        }
+      ],
+      "findings": [
+        {
+          "reason": "KNOWLEDGE_MISSING",
+          "subject": "(+)-Lactose",
+          "what": "No hazard record for (+)-Lactose",
+          "why": "VLab has no safety data sheet on file for (+)-Lactose, so it will not give bench guidance for it: when it does not know the hazards it stops rather than guesses. This is a gap in VLab's data, not a statement that (+)-Lactose is dangerous. Nothing here says (+)-Lactose is harmful or harmless.",
+          "fix": "VLab needs a hazard record for (+)-Lactose in its safety register before it can guide bench work with it. Until one is added you can ask about a substance that already has a record.",
+          "evidence": [
+            "no GHS record for (+)-Lactose in the safety register (vqclab_safety ghs_records.json)",
+            "hazard screen status NOT_ASSESSED for (+)-Lactose",
+            "(+)-Lactose: no GHS hazard record is available for this exact substance"
+          ],
+          "severity": "blocking"
+        },
+        {
+          "reason": "KNOWLEDGE_MISSING",
+          "subject": "(+)-Lactose",
+          "what": "No solubility data for (+)-Lactose",
+          "why": "To say how much (+)-Lactose dissolves, or how much comes back out when a solution is cooled or boiled down, VLab needs solubilities measured in water at several temperatures. Its register has none for (+)-Lactose, and it has no record saying it is insoluble either, so it will not guess a number.",
+          "fix": "Supply a measured solubility curve for (+)-Lactose in water (grams per 100 g of water at several temperatures) with the source it came from, or ask about one of the 12 substances already in the register: ammonium chloride, citric acid, d-glucose, glucose, potassium bromide, potassium chloride.",
+          "evidence": [
+            "\u201c(+)-Lactose\u201d is not in the aqueous-solubility register (vqclab_formulation.unit_ops.AQUEOUS_SOLUBILITY_G_PER_100G, 12 substances)",
+            "\u201c(+)-Lactose\u201d is not in the insoluble-solids register behind bench_physics.lookup_insoluble"
+          ],
+          "severity": "blocking"
+        }
+      ]
+    },
+    "disclosures": [],
+    "notice": "This is a virtual procedure. It teaches how the experiment works and what the models predict. It has not been reviewed as a procedure for a physical laboratory.",
+    "scale_g": null,
+    "findings": [
+      {
+        "reason": "KNOWLEDGE_MISSING",
+        "subject": "(+)-Lactose",
+        "what": "No hazard record for (+)-Lactose",
+        "why": "VLab has no safety data sheet on file for (+)-Lactose, so it will not give bench guidance for it: when it does not know the hazards it stops rather than guesses. This is a gap in VLab's data, not a statement that (+)-Lactose is dangerous. Nothing here says (+)-Lactose is harmful or harmless.",
+        "fix": "VLab needs a hazard record for (+)-Lactose in its safety register before it can guide bench work with it. Until one is added you can ask about a substance that already has a record.",
+        "evidence": [
+          "no GHS record for (+)-Lactose in the safety register (vqclab_safety ghs_records.json)",
+          "hazard screen status NOT_ASSESSED for (+)-Lactose",
+          "(+)-Lactose: no GHS hazard record is available for this exact substance"
+        ],
+        "severity": "blocking"
+      },
+      {
+        "reason": "KNOWLEDGE_MISSING",
+        "subject": "(+)-Lactose",
+        "what": "No solubility data for (+)-Lactose",
+        "why": "To say how much (+)-Lactose dissolves, or how much comes back out when a solution is cooled or boiled down, VLab needs solubilities measured in water at several temperatures. Its register has none for (+)-Lactose, and it has no record saying it is insoluble either, so it will not guess a number.",
+        "fix": "Supply a measured solubility curve for (+)-Lactose in water (grams per 100 g of water at several temperatures) with the source it came from, or ask about one of the 12 substances already in the register: ammonium chloride, citric acid, d-glucose, glucose, potassium bromide, potassium chloride.",
+        "evidence": [
+          "\u201c(+)-Lactose\u201d is not in the aqueous-solubility register (vqclab_formulation.unit_ops.AQUEOUS_SOLUBILITY_G_PER_100G, 12 substances)",
+          "\u201c(+)-Lactose\u201d is not in the insoluble-solids register behind bench_physics.lookup_insoluble"
+        ],
+        "severity": "blocking"
+      }
+    ]
+  }
+}
